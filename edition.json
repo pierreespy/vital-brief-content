@@ -1,85 +1,87 @@
 {
-  "dateLong": "Sam. 28 nov.",
+  "dateLong": "Dim. 29 nov.",
   "essentiel": [
-    { "text": "Un " },
-    { "text": "arrêté", "strong": true },
-    { "text": " paru au JO du 27 novembre ouvre la prescription de " },
-    { "text": "transport bariatrique", "strong": true },
-    { "text": " dès 110 kg, l'" },
+    { "text": "La " },
+    { "text": "HAS", "strong": true },
+    { "text": " et la " },
+    { "text": "CNIL", "strong": true },
+    { "text": " publient leur guide commun sur le bon usage de l'" },
+    { "text": "IA en contexte de soins", "strong": true },
+    { "text": ", l'" },
     { "text": "ANSM", "strong": true },
-    { "text": " rappelle deux lots d'" },
-    { "text": "Humexlib État grippal", "strong": true },
-    { "text": " pour un braille erroné, et le capteur " },
-    { "text": "Dexcom G7", "strong": true },
-    { "text": " couplé à CamAPS FX sera remboursé dès 2 ans à partir du 10 décembre." }
+    { "text": " signale le rappel du réchauffeur de sang " },
+    { "text": "Warrior Lite", "strong": true },
+    { "text": ", et les " },
+    { "text": "IBODE de l'AP-HP", "strong": true },
+    { "text": ", en grève illimitée depuis le 12 novembre, préparent une action unitaire le 14 décembre." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Arrêté du 15 novembre 2026 modifiant le référentiel de prescription des transports",
-      "summary": "Publié au JO du 27 novembre, le texte permet de mentionner un transport bariatrique sur la prescription pour les patients d'au moins 110 kg avec un IMC ≥ 30, le niveau 1 couvrant les poids de 110 à 240 kg, en application du décret n° 2026-787 du 13 août 2026.",
-      "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150608"
+      "title": "IA en santé : la HAS et la CNIL publient un guide de bonnes pratiques destiné aux professionnels de santé",
+      "summary": "Publié le 27 novembre après une consultation publique close le 16 avril, le guide « IA en contexte de soins : accompagner le bon usage » réunit 11 fiches et 25 principes prioritaires pour tous les déployeurs et utilisateurs d'outils d'IA ayant un impact direct sur la prise en charge du patient.",
+      "source": "Acuité",
+      "url": "https://www.acuite.fr/actualites/sante-et-innovations/ia-en-sante-la-has-et-la-cnil-publient-un-guide-a338753"
     },
     {
       "category": "alertes",
-      "title": "Humexlib État grippal (paracétamol/vitamine C/phéniramine) – Urgo Healthcare : rappel de lots",
-      "summary": "Les lots 1316 (exp. 05/2029) et 1317 (exp. 06/2029) des boîtes de 8 sachets sont rappelés par précaution auprès des pharmacies : le braille indique à tort « sans sucre » alors que la poudre contient du sucre, un point à signaler aux patients diabétiques malvoyants.",
+      "title": "Albumine humaine iodée [125I] Cis bio international, solution injectable (SERALB-125) : rappel de lot",
+      "summary": "Publié le 24 novembre, le rappel vise le lot Z011 (péremption 17/12/2026) de ce radiopharmaceutique utilisé pour mesurer le volume plasmatique, retiré directement auprès des établissements clients par le laboratoire Cis bio international.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/humexlib-etat-grippal-paracetamol-vitamine-c-pheniramine-500-mg-200-mg-25-mg-poudre-pour-solution-buvable-en-sachet-laboratoires-urgo-healthcare"
+      "url": "https://ansm.sante.fr/informations-de-securite/albumine-humaine-iodee-125i-cis-bio-international-solution-injectable-ref-seralb-125-laboratoire-cis-bio-international"
     },
     {
       "category": "science",
-      "title": "Enquête nationale CAPA : l'autonomie clinique des infirmiers en pratique avancée",
-      "summary": "Menée auprès de 594 IPA, l'étude de la SoFRIPA décrit une autonomie clinique « en consolidation progressive », plus élevée dans les structures pluriprofessionnelles, et un accès direct à la prescription vu comme la reconnaissance d'un raisonnement clinique déjà exercé.",
-      "source": "SoFRIPA",
-      "url": "https://www.sofripa.org/actualites/enquete-national-capa-produire-des-donnees-scientifiques-pour-eclairer-levolution-de-la-pratique-avancee-infirmiere/"
+      "title": "Réduire les ruptures de parcours en instituts de formation en soins infirmiers : le guide pratique de l'ARS Île-de-France",
+      "summary": "Issu de trois ans d'expérimentation dans quatre IFSI franciliens financée à hauteur de 600 000 € par le FIR, le guide tire 21 fiches actions de l'évaluation menée auprès de la promotion 2023-2026, et pointe les stages comme l'un des principaux facteurs d'abandon.",
+      "source": "ARS Île-de-France",
+      "url": "https://www.iledefrance.ars.sante.fr/reduire-les-ruptures-de-parcours-en-instituts-de-formation-en-soins-infirmiers-le-guide-pratique-de"
     },
     {
       "category": "profession",
-      "title": "Les infirmiers en situation de handicap : favoriser l'inclusion, l'accès à la profession et l'évolution des parcours",
-      "summary": "Le Conseil national de l'Ordre des infirmiers publie le 27 novembre une prise de position sur l'inclusion des infirmiers en situation de handicap, le jour même de l'ouverture des candidatures aux élections (inter)régionales ordinales, jusqu'au 30 décembre 16 h.",
-      "source": "Ordre infirmier",
-      "url": "https://www.ordre-infirmiers.fr/publications"
+      "title": "« Ce ne sont pas des conditions normales de prise en charge des patients » : les infirmiers de blocs opératoires de l'AP-HP intensifient leur mobilisation",
+      "summary": "En grève illimitée depuis le 12 novembre, les IBODE de l'AP-HP dénoncent leurs conditions de travail et le manque de professionnels spécialisés, et annoncent une action unitaire le 14 décembre.",
+      "source": "France 3 Paris Île-de-France",
+      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/ce-ne-sont-pas-des-conditions-normales-de-prise-en-charge-des-patients-les-infirmiers-de-blocs-operatoires-de-l-ap-hp-intensifient-leur-mobilisation-3454458.html"
     },
     {
       "category": "technique",
-      "title": "Diabète de type 1 : un nouveau capteur de glucose remboursé dès l'âge de 2 ans",
-      "summary": "Deux arrêtés du 26 novembre élargissent la prise en charge de la boucle semi-fermée Mylife CamAPS FX : associé au capteur Dexcom G7, le système sera remboursable dès le 10 décembre chez l'adulte et l'enfant dès 2 ans sous pompe, avec au moins 8 UI d'insuline par jour.",
-      "source": "Le Moniteur des pharmacies",
-      "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/diabete-de-type-1-un-nouveau-capteur-de-glucose-rembourse-des-lage-de-2-ans"
+      "title": "Réchauffeur de sang Warrior Lite Base Unit – Quality In Flow Ltd : rappel de produit",
+      "summary": "Publié le 26 novembre (n° R2635016), le rappel du réchauffeur de sang et de solutés QinFlow fait suite à un écran mécanique interne mal assemblé sur la carte électronique, susceptible de se détacher après un choc et de provoquer un court-circuit ; les établissements concernés ont reçu un courrier.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/informations-de-securite/rechauffeur-de-sang-warrior-lite-base-unit-quality-in-flow-ltd"
     },
     {
       "category": "formation",
-      "title": "Formation prescription vaccinale infirmier (DPC)",
-      "summary": "IDEESANTE programme des sessions DPC sur la prescription vaccinale infirmière le 3 décembre à Clermont-Ferrand et le 14 décembre à Lyon, avec des inscriptions ouvertes jusqu'à 5 jours avant le début de la formation.",
-      "source": "IDEESANTE",
-      "url": "https://www.ideesante.fr/formations/formation-prescription-vaccinale-infirmier/"
+      "title": "JDI Rennes 2026 – Journées des Infirmiers",
+      "summary": "Les 2 et 3 décembre à Rennes, conférences sur la santé au travail, la sécurité des soins, le numérique et une table ronde sur les soignants face à la mort, avec ateliers d'orientation et job dating, sur inscription gratuite obligatoire.",
+      "source": "Journées des Infirmiers",
+      "url": "https://journeesdesinfirmiers.fr/inscription-rennes/"
     }
   ],
   "word": {
-    "field": "Pharmaco & thérapeutique",
-    "term": "Thrombopénie induite par l'héparine (TIH)",
-    "subtitle": "Quand l'anticoagulant fait chuter les plaquettes… et provoque des thromboses",
-    "definition": "La thrombopénie induite par l'héparine de type II est une complication immuno-allergique grave des héparines (surtout l'HNF, plus rarement les HBPM) : des anticorps anti-PF4/héparine activent les plaquettes, entraînant une chute de leur nombre, typiquement entre le 5e et le 21e jour de traitement, et paradoxalement des thromboses veineuses ou artérielles.",
+    "field": "Gestes & soins",
+    "term": "Contrôle ultime prétransfusionnel (CUPT)",
+    "subtitle": "La dernière barrière, au lit du patient, avant de transfuser un culot",
+    "definition": "Le contrôle ultime prétransfusionnel est la double vérification réalisée au lit du patient, immédiatement avant la pose de chaque produit sanguin labile, par l'infirmier qui transfuse : contrôle de concordance de l'identité et des documents, puis, pour les concentrés de globules rouges, test de compatibilité ABO entre le sang du patient et celui du culot, afin d'éviter l'accident hémolytique par incompatibilité.",
     "steps": [
       {
         "n": "1",
-        "h": "Surveiller les plaquettes",
-        "t": "réaliser la numération plaquettaire de référence avant ou dès le début du traitement, puis selon le protocole et le contexte (notamment en post-opératoire, chirurgie cardiaque ou orthopédique) ; une baisse de plus de 30 à 50 % par rapport au taux initial ou une valeur < 100 G/L doit faire évoquer une TIH."
+        "h": "Vérifier la concordance documentaire",
+        "t": "faire décliner son identité au patient (nom de naissance, prénom, date de naissance) et la comparer au bracelet, à la prescription, au document de groupage valide (deux déterminations), à la fiche de délivrance et à l'étiquette du produit ; contrôler aussi l'aspect, l'intégrité et la date de péremption de la poche."
       },
       {
         "n": "2",
-        "h": "Repérer les signes d'alerte",
-        "t": "surveiller l'apparition d'une thrombose (mollet douloureux, dyspnée, membre froid ou ischémique), de lésions cutanées au point d'injection (nécrose, plaque érythémateuse) ou d'une réaction systémique après un bolus d'héparine, et alerter le médecin sans délai."
+        "h": "Réaliser le contrôle de compatibilité ABO",
+        "t": "pour chaque concentré de globules rouges, tester sur la carte de contrôle le sang du patient et celui du culot, puis interpréter le résultat ; en cas de doute, de discordance ou d'incompatibilité, ne pas transfuser, alerter le médecin et le site de délivrance."
       },
       {
         "n": "3",
-        "h": "Agir sur prescription et tracer",
-        "t": "en cas de suspicion, arrêter toute héparine sur prescription — y compris les rinçages de cathéter héparinés — et préparer le relais par un anticoagulant non héparinique (argatroban, danaparoïde, fondaparinux selon le cas) ; tracer l'allergie dans le dossier et informer le patient. Les transfusions de plaquettes sont en règle évitées."
+        "h": "Transfuser, surveiller et tracer",
+        "t": "débuter à débit lent en restant auprès du patient les 15 premières minutes, relever pouls, pression artérielle, température et état de conscience ; devant frissons, hyperthermie, douleur lombaire, dyspnée ou hypotension, arrêter immédiatement la transfusion, garder la voie veineuse, alerter et déclarer en hémovigilance. Tracer l'acte dans le dossier transfusionnel."
       }
     ],
-    "retenir": "Sous héparine, les plaquettes se surveillent : une chute de plus de 30 à 50 % ou une thrombose nouvelle doit faire penser à une TIH. On arrête toute héparine (même le rinçage), on relaie par un autre anticoagulant, et l'allergie est notée à vie dans le dossier. ",
-    "sources": "Sources : HAS / ANSM (surveillance plaquettaire sous héparines, RCP des HNF et HBPM) · GFHT (Groupe français d'études sur l'hémostase et la thrombose, recommandations TIH) · ASH 2018 Guidelines on heparin-induced thrombocytopenia."
+    "retenir": "Le CUPT se fait au lit du patient, par celui qui transfuse, pour chaque poche, sans jamais être délégué ni anticipé. Identité, documents, produit, puis test ABO pour les globules rouges : au moindre doute, on ne transfuse pas. Les 15 premières minutes se passent au chevet. ",
+    "sources": "Sources : Circulaire DGS/DHOS/AFSSaPS n° 03/582 du 15 décembre 2003 relative à la réalisation de l'acte transfusionnel · HAS (Transfusion de globules rouges homologues, 2014) · EFS / ANSM (hémovigilance)."
   }
 }

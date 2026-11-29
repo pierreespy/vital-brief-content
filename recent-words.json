@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Contrôle ultime prétransfusionnel (CUPT)",
+      "date": "2026-11-29"
+    },
+    {
       "term": "Thrombopénie induite par l'héparine (TIH)",
       "date": "2026-11-28"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Score de Cushman (sevrage alcoolique)",
       "date": "2026-10-29"
-    },
-    {
-      "term": "Médicaments à risque (high-alert)",
-      "date": "2026-10-28"
     }
   ]
 }

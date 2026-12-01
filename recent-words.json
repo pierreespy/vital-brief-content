@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Accident d'exposition au sang (AES)",
+      "date": "2026-12-01"
+    },
+    {
       "term": "Hyperkaliémie",
       "date": "2026-11-30"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Score NEWS2",
       "date": "2026-10-31"
-    },
-    {
-      "term": "Score de Braden",
-      "date": "2026-10-30"
     }
   ]
 }

@@ -1,83 +1,83 @@
 {
-  "dateLong": "Lun. 30 nov.",
+  "dateLong": "Mar. 1er déc.",
   "essentiel": [
-    { "text": "Le " },
-    { "text": "furosémide", "strong": true },
-    { "text": " peut être délivré à l'unité en officine à partir d'aujourd'hui (arrêté paru au JO du 29 novembre), " },
+    { "text": "L'" },
+    { "text": "accès direct aux IPA", "strong": true },
+    { "text": " exerçant en CPTS démarre aujourd'hui dans six départements pour cinq ans, en cette " },
+    { "text": "Journée mondiale de lutte contre le sida", "strong": true },
+    { "text": " où " },
     { "text": "Santé publique France", "strong": true },
-    { "text": " recense 100 726 hospitalisations pour geste auto-infligé en 2025, en hausse chez les " },
-    { "text": "jeunes femmes", "strong": true },
-    { "text": ", et les " },
-    { "text": "élections (inter)régionales de l'Ordre", "strong": true },
-    { "text": " sont ouvertes jusqu'au 30 décembre." }
+    { "text": " recense 4 983 découvertes de séropositivité VIH en 2025, tandis que le " },
+    { "text": "SNPI", "strong": true },
+    { "text": " réclame formation et protection pour les infirmières sollicitées dans l'aide à mourir." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Furosémide en tension : un arrêté du 27 novembre 2026 autorise la délivrance à l'unité",
-      "summary": "Publié au JORF n° 0279 du 29 novembre, l'arrêté ajoute toutes les spécialités à base de furosémide à la liste des médicaments délivrables à l'unité en officine à compter du 30 novembre, dans la limite d'un mois de traitement, en complément des gélules en préparation magistrale autorisées le 17 novembre.",
-      "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/11/29/0279"
+      "title": "Infirmiers en pratique avancée : l'accès direct testé dans six départements à partir du 1er décembre",
+      "summary": "Prévue par le décret n° 2026-985 du 23 octobre 2026, l'expérimentation permet pendant cinq ans de consulter sans orientation médicale préalable une IPA exerçant en CPTS dans l'Hérault, le Loiret, la Martinique, Mayotte, le Val-d'Oise et l'Yonne, la liste des IPA participantes étant publiée par chaque ARS.",
+      "source": "Pharmactu",
+      "url": "https://pharmactu.fr/articles/ipa-acces-direct-experimentation-six-departements-decret-2026-985"
     },
     {
       "category": "alertes",
-      "title": "Disponibilité des médicaments en ville et à l'hôpital (semaines 47 et 48)",
-      "summary": "Le point hebdomadaire d'après les données de l'ANSM signale notamment la remise à disposition de LANTUS 100 U/mL en cartouche et d'ADEMPAS 0,5 mg depuis le 19 novembre, et de DIAMOX 250 mg depuis le 20 novembre.",
+      "title": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 47 et 48)",
+      "summary": "Entre le 19 et le 26 novembre, l'ANSM a signalé de nouvelles perturbations sur des spécialités réservées à l'hôpital, dont l'Endoxan (cyclophosphamide), compensé par des importations américaines et allemandes, et l'ambrisentan, avec des remises à disposition annoncées jusqu'en juin 2027.",
       "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38647-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-47-et-48.html"
+      "url": "https://www.vidal.fr/actualites/38648-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-47-et-48.html"
     },
     {
       "category": "science",
-      "title": "Tentatives de suicide, automutilations : les hospitalisations des jeunes femmes encore en hausse en 2025",
-      "summary": "Selon le bilan annuel de Santé publique France publié le 26 novembre, les hospitalisations pour geste auto-infligé ont progressé d'environ 4 % en 2025 (100 726 séjours, 82 655 personnes), dont 65,3 % de femmes et 41 % de 11-24 ans, avec +47 % en cinq ans chez les femmes de 18 à 24 ans.",
-      "source": "Sud Radio",
-      "url": "https://www.sudradio.fr/societe/tentatives-de-suicide-automutilations-hospitalisations-des-jeunes-femmes-encore-en-hausse-en-2025"
+      "title": "VIH : davantage de dépistages et moins de découvertes de séropositivité en 2025",
+      "summary": "Selon le bilan de Santé publique France, 9 millions de sérologies VIH ont été réalisées en 2025 (+7 %), dont 25 % via « Mon test IST », pour 4 983 découvertes de séropositivité contre 5 318 en 2023, mais encore près de 4 diagnostics sur 10 posés à un stade tardif.",
+      "source": "VIDAL",
+      "url": "https://www.vidal.fr/actualites/38555-vih-davantage-de-depistages-et-moins-de-decouvertes-de-seropositivite-en-2025.html"
     },
     {
       "category": "profession",
-      "title": "Élections ordinales 2026 : les élections (inter)régionales sont ouvertes",
-      "summary": "Après les résultats des élections (inter)départementales publiés le 30 octobre, l'Ordre national des infirmiers ouvre le scrutin des conseils (inter)régionaux du 27 novembre au 30 décembre (16 h), en vue du renouvellement partiel de janvier 2027.",
-      "source": "Ordre infirmier",
-      "url": "https://www.ordre-infirmiers.fr/elections-2026"
+      "title": "Aide à mourir : la HAS sécurise les substances létales, mais qui protège les infirmières ?",
+      "summary": "Après les recommandations HAS du 18 novembre, qui prévoient qu'une infirmière puisse injecter une dose complémentaire en cas d'échec de l'auto-administration, le SNPI réclame un parcours de formation avec mises en situation, un volontariat révocable et un soutien psychologique systématique.",
+      "source": "Santé Mentale",
+      "url": "https://www.santementale.fr/2026/11/aide-a-mourir-la-has-securise-les-substances-letales-mais-qui-protege-les-infirmieres/"
     },
     {
       "category": "technique",
-      "title": "Ventilateur de réanimation Hamilton C6 – Hamilton Medical : information de sécurité",
-      "summary": "Publiée le 26 novembre (n° R2635857), cette information destinée aux établissements de santé concerne le ventilateur de réanimation Hamilton C6 ; les utilisateurs concernés ont reçu un courrier du fabricant détaillant la conduite à tenir.",
+      "title": "Sonde d'intubation endotrachéale – Zarys International Group : rappel de produit",
+      "summary": "Publié le 30 novembre (n° R2635270) et destiné aux pharmacies à usage intérieur, ce retrait de lots concerne une sonde d'intubation endotrachéale Zarys ; les établissements concernés ont reçu le courrier du fabricant précisant références et lots à isoler.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/ventilateur-de-reanimation-ventilateur-hamilton-c6-hamilton"
+      "url": "https://ansm.sante.fr/informations-de-securite/sonde-dintubation-endotracheale-zarys-international-group-1"
     },
     {
       "category": "formation",
-      "title": "2es Journées nationales d'étude du CoFECSI : « Les enjeux contemporains des sciences infirmières »",
-      "summary": "Les 3 et 4 décembre à l'Université Sorbonne Paris Nord (campus de Bobigny), une journée et demie consacrée au leadership infirmier, aux méthodes de recherche, à l'innovation clinique et à la participation des patients, ouverte aux infirmiers, cadres et enseignants.",
-      "source": "CoFECSI",
-      "url": "https://www.espace-e.com/cofecsi/"
+      "title": "Journées Dermatologiques de Paris 2026 : un forum dédié aux infirmiers le 3 décembre",
+      "summary": "Les JDP s'ouvrent aujourd'hui au Palais des Congrès de Paris (1er-5 décembre) ; le forum infirmier se tient le jeudi 3 décembre de 9 h 15 à 16 h 30, pour 50 € sur justificatif professionnel.",
+      "source": "Lona Santé",
+      "url": "https://www.lonasante.com/jdp/"
     }
   ],
   "word": {
-    "field": "Urgences & biologie",
-    "term": "Hyperkaliémie",
-    "subtitle": "Trop de potassium dans le sang : un risque de trouble du rythme à ne pas laisser attendre",
-    "definition": "L'hyperkaliémie est une concentration plasmatique de potassium supérieure à 5,0 mmol/L, considérée comme sévère au-delà de 6,5 mmol/L ou dès qu'elle s'accompagne de signes électrocardiographiques, car elle expose à des troubles du rythme graves pouvant aller jusqu'à l'arrêt cardiaque ; elle survient surtout en cas d'insuffisance rénale, de rhabdomyolyse, d'acidose ou sous médicaments hyperkaliémiants.",
+    "field": "Prévention & sécurité au travail",
+    "term": "Accident d'exposition au sang (AES)",
+    "subtitle": "Une piqûre ou une projection de sang : les bons réflexes de la première heure",
+    "definition": "Un accident d'exposition au sang est tout contact avec du sang ou un liquide biologique contenant du sang, soit par effraction cutanée (piqûre, coupure), soit par projection sur une muqueuse (œil, bouche) ou une peau lésée ; il expose au risque de transmission du VIH, de l'hépatite B et de l'hépatite C et impose une prise en charge immédiate.",
     "steps": [
       {
         "n": "1",
-        "h": "Confirmer et évaluer le retentissement",
-        "t": "écarter une fausse hyperkaliémie (prélèvement hémolysé, garrot prolongé, délai d'acheminement) en recontrôlant si besoin ; alerter le médecin, réaliser un ECG et placer le patient sous scope : ondes T amples et pointues, allongement du PR, élargissement des QRS ou bradycardie signent l'urgence."
+        "h": "Faire les soins immédiats",
+        "t": "piqûre ou coupure : ne pas faire saigner, nettoyer à l'eau et au savon, rincer, puis appliquer un antiseptique (Dakin, alcool à 70° ou povidone iodée) au moins 5 minutes ; projection sur une muqueuse : rincer abondamment au sérum physiologique ou à l'eau pendant au moins 5 minutes."
       },
       {
         "n": "2",
-        "h": "Appliquer le traitement prescrit",
-        "t": "sur prescription, gluconate de calcium IV lente en cas d'anomalies ECG (protection myocardique immédiate), insuline rapide associée à du glucose et/ou salbutamol en nébulisation pour faire rentrer le potassium dans les cellules ; suspendre les apports potassiques et signaler les médicaments en cause (IEC, ARA II, spironolactone, AINS, héparines…)."
+        "h": "Faire évaluer le risque sans attendre",
+        "t": "contacter dans l'heure le médecin référent AES ou les urgences, qui évalue la gravité et, avec son accord, le statut sérologique du patient source (VIH, VHB, VHC) ; un traitement post-exposition contre le VIH, s'il est indiqué, se débute idéalement dans les 4 heures et au plus tard dans les 48 heures."
       },
       {
         "n": "3",
-        "h": "Surveiller et tracer",
-        "t": "scope continu, glycémies capillaires rapprochées pendant plusieurs heures après l'insuline (risque d'hypoglycémie), kaliémie de contrôle aux horaires prescrits, diurèse et état de conscience ; tracer les résultats, les traitements et l'évolution de l'ECG dans le dossier."
+        "h": "Déclarer et assurer le suivi",
+        "t": "déclarer l'accident du travail dans les 24 heures à l'employeur, prévenir la médecine du travail, réaliser les sérologies initiales et le suivi prescrit ; signaler la circonstance (geste, matériel en cause) pour analyser l'événement et prévenir sa répétition."
       }
     ],
-    "retenir": "Une kaliémie élevée se confirme sans retarder l'ECG : c'est le tracé qui fixe l'urgence. Calcium pour protéger le cœur, insuline-glucose ou salbutamol pour faire baisser le potassium, et surveillance glycémique après l'insuline. ",
-    "sources": "Sources : European Resuscitation Council (Guidelines 2021 – arrêt cardiaque en situations particulières) · KDIGO (troubles du potassium) · VIDAL Recos (Hyperkaliémie)."
+    "retenir": "Après une piqûre, on ne fait pas saigner : on lave, on rince, on désinfecte 5 minutes, puis on appelle le référent AES dans l'heure. Ne jamais recapuchonner une aiguille et jeter immédiatement dans un collecteur adapté. ",
+    "sources": "Sources : INRS (Accidents d'exposition au sang) · GERES · Arrêté du 10 juillet 2013 relatif à la prévention des risques biologiques auxquels sont soumis certains travailleurs."
   }
 }

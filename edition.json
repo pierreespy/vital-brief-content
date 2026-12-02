@@ -1,83 +1,83 @@
 {
-  "dateLong": "Mar. 1er déc.",
+  "dateLong": "Mer. 2 déc.",
   "essentiel": [
-    { "text": "L'" },
-    { "text": "accès direct aux IPA", "strong": true },
-    { "text": " exerçant en CPTS démarre aujourd'hui dans six départements pour cinq ans, en cette " },
-    { "text": "Journée mondiale de lutte contre le sida", "strong": true },
-    { "text": " où " },
-    { "text": "Santé publique France", "strong": true },
-    { "text": " recense 4 983 découvertes de séropositivité VIH en 2025, tandis que le " },
-    { "text": "SNPI", "strong": true },
-    { "text": " réclame formation et protection pour les infirmières sollicitées dans l'aide à mourir." }
+    { "text": "Avec l'ouverture de " },
+    { "text": "Ma Certif'Pro Santé", "strong": true },
+    { "text": ", l'" },
+    { "text": "Ordre national des infirmiers", "strong": true },
+    { "text": " appelle ses 630 000 inscrits à activer leur compte de certification périodique, tandis qu'un " },
+    { "text": "décret du 30 novembre", "strong": true },
+    { "text": " encadre la mise à disposition des agents hospitaliers auprès des GTSMS et que la remise à disposition de la " },
+    { "text": "pipéracilline Panpharma 4 g", "strong": true },
+    { "text": " est repoussée à fin décembre." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Infirmiers en pratique avancée : l'accès direct testé dans six départements à partir du 1er décembre",
-      "summary": "Prévue par le décret n° 2026-985 du 23 octobre 2026, l'expérimentation permet pendant cinq ans de consulter sans orientation médicale préalable une IPA exerçant en CPTS dans l'Hérault, le Loiret, la Martinique, Mayotte, le Val-d'Oise et l'Yonne, la liste des IPA participantes étant publiée par chaque ARS.",
-      "source": "Pharmactu",
-      "url": "https://pharmactu.fr/articles/ipa-acces-direct-experimentation-six-departements-decret-2026-985"
+      "title": "Décret n° 2026-1106 du 30 novembre 2026 : mise à disposition et détachement des agents hospitaliers auprès d'un GTSMS",
+      "summary": "Publié au JO du 1er décembre, ce décret organise la mise à disposition et le détachement d'agents de la fonction publique hospitalière auprès des nouveaux groupements territoriaux sociaux et médico-sociaux, la mise à disposition des contractuels en CDI supposant leur accord.",
+      "source": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/01/0280"
     },
     {
       "category": "alertes",
-      "title": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 47 et 48)",
-      "summary": "Entre le 19 et le 26 novembre, l'ANSM a signalé de nouvelles perturbations sur des spécialités réservées à l'hôpital, dont l'Endoxan (cyclophosphamide), compensé par des importations américaines et allemandes, et l'ambrisentan, avec des remises à disposition annoncées jusqu'en juin 2027.",
+      "title": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 48 et 49)",
+      "summary": "Entre le 27 novembre et le 1er décembre, l'ANSM a signalé de nouvelles perturbations ou actualisé la disponibilité de spécialités hospitalières, dont la Pipéracilline Panpharma 4 g, dont la remise à disposition est désormais repoussée à fin décembre 2026 au lieu de début décembre.",
       "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38648-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-47-et-48.html"
+      "url": "https://www.vidal.fr/actualites/38662-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-48-et-49.html"
     },
     {
       "category": "science",
-      "title": "VIH : davantage de dépistages et moins de découvertes de séropositivité en 2025",
-      "summary": "Selon le bilan de Santé publique France, 9 millions de sérologies VIH ont été réalisées en 2025 (+7 %), dont 25 % via « Mon test IST », pour 4 983 découvertes de séropositivité contre 5 318 en 2023, mais encore près de 4 diagnostics sur 10 posés à un stade tardif.",
+      "title": "Vaccination HPV et syndrome de Guillain-Barré : une étude Epi-Phare pour mieux caractériser le risque",
+      "summary": "Sur 2 604 cas de syndrome de Guillain-Barré chez des 10-29 ans hospitalisés entre 2007 et 2024, l'étude publiée dans Vaccine relève une incidence accrue après les 2e et 3e doses, mais un risque absolu très faible : 0,9 cas supplémentaire par million de personnes vaccinées selon un schéma à deux doses.",
       "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38555-vih-davantage-de-depistages-et-moins-de-decouvertes-de-seropositivite-en-2025.html"
+      "url": "https://www.vidal.fr/actualites/38636-vaccination-hpv-et-syndrome-de-guillain-barre-une-etude-epi-phare-pour-mieux-caracteriser-le-risque.html"
     },
     {
       "category": "profession",
-      "title": "Aide à mourir : la HAS sécurise les substances létales, mais qui protège les infirmières ?",
-      "summary": "Après les recommandations HAS du 18 novembre, qui prévoient qu'une infirmière puisse injecter une dose complémentaire en cas d'échec de l'auto-administration, le SNPI réclame un parcours de formation avec mises en situation, un volontariat révocable et un soutien psychologique systématique.",
-      "source": "Santé Mentale",
-      "url": "https://www.santementale.fr/2026/11/aide-a-mourir-la-has-securise-les-substances-letales-mais-qui-protege-les-infirmieres/"
+      "title": "Certification périodique : l'Ordre national des infirmiers mobilise la profession et s'engage pour la réussite de la réforme",
+      "summary": "Avec l'ouverture le 30 novembre de la plateforme Ma Certif'Pro Santé (accès via Pro Santé Connect), l'Ordre invite les 630 000 infirmiers, plus de la moitié des 1,2 million de professionnels concernés, à vérifier leurs informations et mettre à jour leurs qualifications, tout en réclamant du temps de formation.",
+      "source": "Ordre infirmier",
+      "url": "https://www.ordre-infirmiers.fr/certification-periodique-l-ordre-national-des-infirmiers-mobilise-la-profession-et-s-engage-pour-la"
     },
     {
       "category": "technique",
-      "title": "Sonde d'intubation endotrachéale – Zarys International Group : rappel de produit",
-      "summary": "Publié le 30 novembre (n° R2635270) et destiné aux pharmacies à usage intérieur, ce retrait de lots concerne une sonde d'intubation endotrachéale Zarys ; les établissements concernés ont reçu le courrier du fabricant précisant références et lots à isoler.",
+      "title": "Plaques de reconstruction de radius Recos – KLS Martin : rappel de produit",
+      "summary": "Publié le 30 novembre (n° R2636014) et destiné aux pharmacies à usage intérieur, ce rappel vise des plaques d'ostéosynthèse Recos de KLS Martin ; le même jour, l'ANSM a aussi relayé le rappel de vis Idys Alif ZP 3 DTi de Clariance (n° R2636439).",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/sonde-dintubation-endotracheale-zarys-international-group-1"
+      "url": "https://ansm.sante.fr/informations-de-securite/"
     },
     {
       "category": "formation",
-      "title": "Journées Dermatologiques de Paris 2026 : un forum dédié aux infirmiers le 3 décembre",
-      "summary": "Les JDP s'ouvrent aujourd'hui au Palais des Congrès de Paris (1er-5 décembre) ; le forum infirmier se tient le jeudi 3 décembre de 9 h 15 à 16 h 30, pour 50 € sur justificatif professionnel.",
-      "source": "Lona Santé",
-      "url": "https://www.lonasante.com/jdp/"
+      "title": "Collège Infirmier Français : séminaire national le 10 décembre 2026 à Paris",
+      "summary": "Le Collège Infirmier Français réunit la profession le jeudi 10 décembre à la MAS (10-18 rue des Terres-au-Curé, Paris 13e), une journée en présentiel dont le programme reste à publier, dans le contexte de la mise en œuvre de la loi infirmière.",
+      "source": "Collège Infirmier Français",
+      "url": "https://college-infirmier.fr/Seminaire-national-10-decembre.html"
     }
   ],
   "word": {
-    "field": "Prévention & sécurité au travail",
-    "term": "Accident d'exposition au sang (AES)",
-    "subtitle": "Une piqûre ou une projection de sang : les bons réflexes de la première heure",
-    "definition": "Un accident d'exposition au sang est tout contact avec du sang ou un liquide biologique contenant du sang, soit par effraction cutanée (piqûre, coupure), soit par projection sur une muqueuse (œil, bouche) ou une peau lésée ; il expose au risque de transmission du VIH, de l'hépatite B et de l'hépatite C et impose une prise en charge immédiate.",
+    "field": "Prévention & clinique",
+    "term": "Échelle de Braden",
+    "subtitle": "Six critères pour repérer, dès l'admission, le patient à risque d'escarre",
+    "definition": "L'échelle de Braden est un outil validé d'évaluation du risque d'escarre qui cote six items (perception sensorielle, humidité, activité, mobilité, nutrition, frottements et cisaillement) pour un score total de 6 à 23 : plus le score est bas, plus le risque est élevé, un score ≤ 18 signant un risque à prévenir.",
     "steps": [
       {
         "n": "1",
-        "h": "Faire les soins immédiats",
-        "t": "piqûre ou coupure : ne pas faire saigner, nettoyer à l'eau et au savon, rincer, puis appliquer un antiseptique (Dakin, alcool à 70° ou povidone iodée) au moins 5 minutes ; projection sur une muqueuse : rincer abondamment au sérum physiologique ou à l'eau pendant au moins 5 minutes."
+        "h": "Évaluer dès l'entrée",
+        "t": "coter les six items à l'admission (1 à 4 points chacun, 1 à 3 pour frottements et cisaillement), en complément du jugement clinique et de l'inspection cutanée des zones d'appui (sacrum, talons, ischions, trochanters)."
       },
       {
         "n": "2",
-        "h": "Faire évaluer le risque sans attendre",
-        "t": "contacter dans l'heure le médecin référent AES ou les urgences, qui évalue la gravité et, avec son accord, le statut sérologique du patient source (VIH, VHB, VHC) ; un traitement post-exposition contre le VIH, s'il est indiqué, se débute idéalement dans les 4 heures et au plus tard dans les 48 heures."
+        "h": "Adapter la prévention au score",
+        "t": "risque faible (15-18), modéré (13-14), élevé (10-12) ou très élevé (≤ 9) : changements de position programmés, support adapté (matelas ou surmatelas), protection des talons, gestion de l'humidité et de l'incontinence, apports nutritionnels et hydriques."
       },
       {
         "n": "3",
-        "h": "Déclarer et assurer le suivi",
-        "t": "déclarer l'accident du travail dans les 24 heures à l'employeur, prévenir la médecine du travail, réaliser les sérologies initiales et le suivi prescrit ; signaler la circonstance (geste, matériel en cause) pour analyser l'événement et prévenir sa répétition."
+        "h": "Réévaluer et tracer",
+        "t": "renouveler le score régulièrement et à chaque changement d'état (chirurgie, alitement, dénutrition), le noter dans le dossier de soins et en transmission, et signaler toute rougeur persistante à la pression (escarre de stade 1)."
       }
     ],
-    "retenir": "Après une piqûre, on ne fait pas saigner : on lave, on rince, on désinfecte 5 minutes, puis on appelle le référent AES dans l'heure. Ne jamais recapuchonner une aiguille et jeter immédiatement dans un collecteur adapté. ",
-    "sources": "Sources : INRS (Accidents d'exposition au sang) · GERES · Arrêté du 10 juillet 2013 relatif à la prévention des risques biologiques auxquels sont soumis certains travailleurs."
+    "retenir": "Braden bas = risque haut : sous 18, on met en place la prévention sans attendre la rougeur, et on réévalue à chaque changement d'état. Le score ne remplace jamais l'inspection quotidienne de la peau. ",
+    "sources": "Sources : Bergstrom N. et al., Nursing Research, 1987 · ANAES-HAS, conférence de consensus « Prévention et traitement des escarres de l'adulte et du sujet âgé » (2001) · EPUAP/NPIAP, recommandations internationales sur les escarres."
   }
 }

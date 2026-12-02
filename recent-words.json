@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Échelle de Braden",
+      "date": "2026-12-02"
+    },
+    {
       "term": "Accident d'exposition au sang (AES)",
       "date": "2026-12-01"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Voie veineuse périphérique (VVP)",
       "date": "2026-11-01"
-    },
-    {
-      "term": "Score NEWS2",
-      "date": "2026-10-31"
     }
   ]
 }

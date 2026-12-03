@@ -1,83 +1,85 @@
 {
-  "dateLong": "Mer. 2 déc.",
+  "dateLong": "Jeu. 3 déc.",
   "essentiel": [
-    { "text": "Avec l'ouverture de " },
-    { "text": "Ma Certif'Pro Santé", "strong": true },
-    { "text": ", l'" },
-    { "text": "Ordre national des infirmiers", "strong": true },
-    { "text": " appelle ses 630 000 inscrits à activer leur compte de certification périodique, tandis qu'un " },
-    { "text": "décret du 30 novembre", "strong": true },
-    { "text": " encadre la mise à disposition des agents hospitaliers auprès des GTSMS et que la remise à disposition de la " },
-    { "text": "pipéracilline Panpharma 4 g", "strong": true },
-    { "text": " est repoussée à fin décembre." }
+    { "text": "Alors que " },
+    { "text": "Santé publique France", "strong": true },
+    { "text": " place l'" },
+    { "text": "Île-de-France et les Hauts-de-France en épidémie de grippe", "strong": true },
+    { "text": ", le " },
+    { "text": "PLFSS 2027", "strong": true },
+    { "text": " repasse en commission à l'Assemblée avant la séance du 7 décembre et l'" },
+    { "text": "ANSM", "strong": true },
+    { "text": " diffuse une information de sécurité sur les consoles " },
+    { "text": "Impella", "strong": true },
+    { "text": " d'Abiomed." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Décret n° 2026-1106 du 30 novembre 2026 : mise à disposition et détachement des agents hospitaliers auprès d'un GTSMS",
-      "summary": "Publié au JO du 1er décembre, ce décret organise la mise à disposition et le détachement d'agents de la fonction publique hospitalière auprès des nouveaux groupements territoriaux sociaux et médico-sociaux, la mise à disposition des contractuels en CDI supposant leur accord.",
-      "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/01/0280"
+      "title": "PLFSS pour 2027 : examen, en nouvelle lecture, en commission des Affaires sociales (Assemblée nationale)",
+      "summary": "Après l'échec de la commission mixte paritaire du 26 novembre, la commission des affaires sociales a réexaminé le budget de la Sécu du 30 novembre au 2 décembre, avant un retour en séance publique annoncé à partir du 7 décembre, puis un passage au Sénat et une lecture définitive à l'Assemblée.",
+      "source": "La Veille Acteurs de Santé",
+      "url": "https://toute-la.veille-acteurs-sante.fr/247259/plfss-pour-2027-examen-en-nouvelle-lecture-en-commission-des-affaires-sociales-assemblee-nationale/"
     },
     {
       "category": "alertes",
-      "title": "Hôpital : état de disponibilité de plusieurs spécialités hospitalières (semaines 48 et 49)",
-      "summary": "Entre le 27 novembre et le 1er décembre, l'ANSM a signalé de nouvelles perturbations ou actualisé la disponibilité de spécialités hospitalières, dont la Pipéracilline Panpharma 4 g, dont la remise à disposition est désormais repoussée à fin décembre 2026 au lieu de début décembre.",
-      "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38662-hopital-etat-de-disponibilite-de-plusieurs-specialites-hospitalieres-semaines-48-et-49.html"
+      "title": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 2 décembre 2026",
+      "summary": "En semaine 48, l'Île-de-France et les Hauts-de-France passent en épidémie de grippe et 8 régions sont en pré-épidémie, tandis que le recours aux soins pour bronchiolite continue d'augmenter et que l'activité pour IRA progresse en ville comme à l'hôpital dans toutes les classes d'âge.",
+      "source": "Santé publique France",
+      "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-2-decembre-2026"
     },
     {
       "category": "science",
-      "title": "Vaccination HPV et syndrome de Guillain-Barré : une étude Epi-Phare pour mieux caractériser le risque",
-      "summary": "Sur 2 604 cas de syndrome de Guillain-Barré chez des 10-29 ans hospitalisés entre 2007 et 2024, l'étude publiée dans Vaccine relève une incidence accrue après les 2e et 3e doses, mais un risque absolu très faible : 0,9 cas supplémentaire par million de personnes vaccinées selon un schéma à deux doses.",
+      "title": "Abaisser la pression systolique en dessous de 120 mmHg après un AVC diminue les événements cardiovasculaires",
+      "summary": "Publié dans le New England Journal of Medicine, l'essai brésilien OPTIMAL-Stroke montre qu'une cible systolique < 120 mmHg, comparée à < 140 mmHg, réduit le risque de récidive d'AVC et d'événements cardiovasculaires — une stratégie qui ne vaut pas à la phase aiguë après thrombectomie, où la cible intensive s'est révélée délétère.",
       "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38636-vaccination-hpv-et-syndrome-de-guillain-barre-une-etude-epi-phare-pour-mieux-caracteriser-le-risque.html"
+      "url": "https://www.vidal.fr/actualites/38577-abaisser-la-pression-systolique-en-dessous-de-120-mmhg-apres-un-avc-diminue-les-evenements-cardiovasculaires.html"
     },
     {
       "category": "profession",
-      "title": "Certification périodique : l'Ordre national des infirmiers mobilise la profession et s'engage pour la réussite de la réforme",
-      "summary": "Avec l'ouverture le 30 novembre de la plateforme Ma Certif'Pro Santé (accès via Pro Santé Connect), l'Ordre invite les 630 000 infirmiers, plus de la moitié des 1,2 million de professionnels concernés, à vérifier leurs informations et mettre à jour leurs qualifications, tout en réclamant du temps de formation.",
-      "source": "Ordre infirmier",
-      "url": "https://www.ordre-infirmiers.fr/certification-periodique-l-ordre-national-des-infirmiers-mobilise-la-profession-et-s-engage-pour-la"
+      "title": "Complémentaire santé des hospitaliers : où en est-on ?",
+      "summary": "Le projet d'accord instaurant une complémentaire santé obligatoire dans la fonction publique hospitalière, financée par les employeurs à hauteur d'environ 40 euros par agent et par mois, était soumis aux syndicats jusqu'au 24 novembre, la CFDT ayant annoncé sa signature.",
+      "source": "Infirmiers.com",
+      "url": "https://www.infirmiers.com/profession-ide/actualite-sociale/complementaire-sante-des-hospitaliers-ou-en-est"
     },
     {
       "category": "technique",
-      "title": "Plaques de reconstruction de radius Recos – KLS Martin : rappel de produit",
-      "summary": "Publié le 30 novembre (n° R2636014) et destiné aux pharmacies à usage intérieur, ce rappel vise des plaques d'ostéosynthèse Recos de KLS Martin ; le même jour, l'ANSM a aussi relayé le rappel de vis Idys Alif ZP 3 DTi de Clariance (n° R2636439).",
+      "title": "Consoles automatisées pour assistances ventriculaires temporaires Impella – Abiomed : information aux utilisateurs",
+      "summary": "Publiée le 1er décembre (n° R2631727) et destinée aux établissements de santé, cette nouvelle information de sécurité concerne les consoles AIC pilotant les pompes Impella utilisées en réanimation et en cardiologie interventionnelle, déjà visées par plusieurs messages de sécurité en 2026.",
       "source": "ANSM",
       "url": "https://ansm.sante.fr/informations-de-securite/"
     },
     {
       "category": "formation",
-      "title": "Collège Infirmier Français : séminaire national le 10 décembre 2026 à Paris",
-      "summary": "Le Collège Infirmier Français réunit la profession le jeudi 10 décembre à la MAS (10-18 rue des Terres-au-Curé, Paris 13e), une journée en présentiel dont le programme reste à publier, dans le contexte de la mise en œuvre de la loi infirmière.",
-      "source": "Collège Infirmier Français",
-      "url": "https://college-infirmier.fr/Seminaire-national-10-decembre.html"
+      "title": "3es Journées Soignantes en Neurologie : le 16 décembre 2026 au Palais des Congrès de Paris",
+      "summary": "Cette journée dédiée aux infirmiers et soignants en neurologie se tient le mercredi 16 décembre, avec pré-inscription possible jusqu'au 15 décembre : 270 € TTC au titre de la formation continue, 250 € hors formation continue et 120 € pour le pass étudiant.",
+      "source": "Journées Soignantes en Neurologie",
+      "url": "https://lesjsn.fr/"
     }
   ],
   "word": {
-    "field": "Prévention & clinique",
-    "term": "Échelle de Braden",
-    "subtitle": "Six critères pour repérer, dès l'admission, le patient à risque d'escarre",
-    "definition": "L'échelle de Braden est un outil validé d'évaluation du risque d'escarre qui cote six items (perception sensorielle, humidité, activité, mobilité, nutrition, frottements et cisaillement) pour un score total de 6 à 23 : plus le score est bas, plus le risque est élevé, un score ≤ 18 signant un risque à prévenir.",
+    "field": "Pharmaco & douleur",
+    "term": "Titration morphinique",
+    "subtitle": "Des petites doses répétées de morphine IV jusqu'au soulagement, sous surveillance rapprochée",
+    "definition": "La titration morphinique consiste à administrer la morphine par voie intraveineuse en bolus successifs de faible dose, à intervalles courts, jusqu'à obtenir un soulagement de la douleur (EN ≤ 3), afin de trouver la dose efficace propre à chaque patient tout en limitant le risque de surdosage.",
     "steps": [
       {
         "n": "1",
-        "h": "Évaluer dès l'entrée",
-        "t": "coter les six items à l'admission (1 à 4 points chacun, 1 à 3 pour frottements et cisaillement), en complément du jugement clinique et de l'inspection cutanée des zones d'appui (sacrum, talons, ischions, trochanters)."
+        "h": "Évaluer avant chaque bolus",
+        "t": "coter la douleur (EN ou EVA), la sédation (échelle de sédation) et la fréquence respiratoire ; selon le protocole prescrit, injecter par exemple 2 mg (patient < 60 kg) ou 3 mg (≥ 60 kg) de morphine IV toutes les 5 minutes."
       },
       {
         "n": "2",
-        "h": "Adapter la prévention au score",
-        "t": "risque faible (15-18), modéré (13-14), élevé (10-12) ou très élevé (≤ 9) : changements de position programmés, support adapté (matelas ou surmatelas), protection des talons, gestion de l'humidité et de l'incontinence, apports nutritionnels et hydriques."
+        "h": "Savoir s'arrêter",
+        "t": "stopper la titration dès que la douleur est soulagée (EN ≤ 3), en cas de sédation excessive (patient difficilement éveillable), de fréquence respiratoire < 10/min ou de SpO2 qui chute, ou à la dose maximale du protocole — et alerter le médecin."
       },
       {
         "n": "3",
-        "h": "Réévaluer et tracer",
-        "t": "renouveler le score régulièrement et à chaque changement d'état (chirurgie, alitement, dénutrition), le noter dans le dossier de soins et en transmission, et signaler toute rougeur persistante à la pression (escarre de stade 1)."
+        "h": "Surveiller et prendre le relais",
+        "t": "poursuivre la surveillance de la sédation et de la respiration au moins 1 h après le dernier bolus, garder la naloxone à portée de main, tracer doses et scores, puis organiser le relais (PCA, voie orale) prescrit."
       }
     ],
-    "retenir": "Braden bas = risque haut : sous 18, on met en place la prévention sans attendre la rougeur, et on réévalue à chaque changement d'état. Le score ne remplace jamais l'inspection quotidienne de la peau. ",
-    "sources": "Sources : Bergstrom N. et al., Nursing Research, 1987 · ANAES-HAS, conférence de consensus « Prévention et traitement des escarres de l'adulte et du sujet âgé » (2001) · EPUAP/NPIAP, recommandations internationales sur les escarres."
+    "retenir": "La sédation précède la dépression respiratoire : c'est elle qu'on surveille en premier. Un patient somnolent n'a pas besoin d'un bolus de plus, même s'il dit encore avoir mal. ",
+    "sources": "Sources : SFAR, recommandations formalisées d'experts « Prise en charge de la douleur postopératoire chez l'adulte et l'enfant » (2008) · SFMU-SFAR, RFE « Sédation et analgésie en structure d'urgence » (2010) · HAS, fiches de bon usage des antalgiques opioïdes."
   }
 }

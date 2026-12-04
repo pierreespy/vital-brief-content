@@ -1,85 +1,84 @@
 {
-  "dateLong": "Jeu. 3 déc.",
+  "dateLong": "Ven. 4 déc.",
   "essentiel": [
-    { "text": "Alors que " },
     { "text": "Santé publique France", "strong": true },
-    { "text": " place l'" },
-    { "text": "Île-de-France et les Hauts-de-France en épidémie de grippe", "strong": true },
-    { "text": ", le " },
-    { "text": "PLFSS 2027", "strong": true },
-    { "text": " repasse en commission à l'Assemblée avant la séance du 7 décembre et l'" },
+    { "text": " dresse le bilan d'une saison record pour le " },
+    { "text": "virus du Nil occidental", "strong": true },
+    { "text": " (237 cas autochtones, 89 formes neurologiques sévères), le " },
+    { "text": "CHU de Nantes", "strong": true },
+    { "text": " ferme sa chirurgie infantile faute d'infirmiers et l'" },
     { "text": "ANSM", "strong": true },
-    { "text": " diffuse une information de sécurité sur les consoles " },
-    { "text": "Impella", "strong": true },
-    { "text": " d'Abiomed." }
+    { "text": " alerte les maternités sur la centrale de surveillance " },
+    { "text": "Mosos CTG", "strong": true },
+    { "text": "." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "PLFSS pour 2027 : examen, en nouvelle lecture, en commission des Affaires sociales (Assemblée nationale)",
-      "summary": "Après l'échec de la commission mixte paritaire du 26 novembre, la commission des affaires sociales a réexaminé le budget de la Sécu du 30 novembre au 2 décembre, avant un retour en séance publique annoncé à partir du 7 décembre, puis un passage au Sénat et une lecture définitive à l'Assemblée.",
+      "title": "JORF n°0282 du 3 décembre 2026",
+      "summary": "Le Journal officiel du 3 décembre publie deux arrêtés du 30 novembre modifiant les listes des médicaments remboursables et agréés aux collectivités, un arrêté du 2 décembre sur les produits et prestations de la LPP pris en charge en sus des séjours hospitaliers, ainsi que des avis de prix de spécialités.",
       "source": "La Veille Acteurs de Santé",
-      "url": "https://toute-la.veille-acteurs-sante.fr/247259/plfss-pour-2027-examen-en-nouvelle-lecture-en-commission-des-affaires-sociales-assemblee-nationale/"
+      "url": "https://toute-la.veille-acteurs-sante.fr/247387/jorf-n0282-du-3-decembre-2026/"
     },
     {
       "category": "alertes",
-      "title": "Infections respiratoires aiguës (grippe, bronchiolite, covid-19). Bulletin du 2 décembre 2026",
-      "summary": "En semaine 48, l'Île-de-France et les Hauts-de-France passent en épidémie de grippe et 8 régions sont en pré-épidémie, tandis que le recours aux soins pour bronchiolite continue d'augmenter et que l'activité pour IRA progresse en ville comme à l'hôpital dans toutes les classes d'âge.",
-      "source": "Santé publique France",
-      "url": "https://www.santepubliquefrance.fr/infections-respiratoires-aigues/grippe/bulletin-national/infections-respiratoires-aigues-grippe-bronchiolite-covid-19-bulletin-du-2-decembre-2026"
+      "title": "Virus du Nil occidental : une année 2026 largement record en France",
+      "summary": "Selon le bilan de Santé publique France du 2 décembre, 237 cas autochtones ont été recensés dans l'Hexagone — près de quatre fois plus qu'en 2025 (62 cas) —, dont 89 formes neurologiques sévères et six décès, sans vaccin ni antiviral spécifique disponibles.",
+      "source": "VIDAL",
+      "url": "https://www.vidal.fr/actualites/38678-virus-du-nil-occidental-une-annee-2026-largement-record-en-france.html"
     },
     {
       "category": "science",
-      "title": "Abaisser la pression systolique en dessous de 120 mmHg après un AVC diminue les événements cardiovasculaires",
-      "summary": "Publié dans le New England Journal of Medicine, l'essai brésilien OPTIMAL-Stroke montre qu'une cible systolique < 120 mmHg, comparée à < 140 mmHg, réduit le risque de récidive d'AVC et d'événements cardiovasculaires — une stratégie qui ne vaut pas à la phase aiguë après thrombectomie, où la cible intensive s'est révélée délétère.",
+      "title": "Empagliflozine en prévention de l'insuffisance rénale aiguë après chirurgie cardiaque",
+      "summary": "Présentée au congrès de l'ESC, une méta-analyse d'essais randomisés suggère un effet néphroprotecteur de l'empagliflozine donnée en périopératoire de chirurgie cardiaque, mais elle ne repose que sur deux études et 200 patients pour le critère principal : des essais plus larges sont attendus avant toute recommandation.",
       "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38577-abaisser-la-pression-systolique-en-dessous-de-120-mmhg-apres-un-avc-diminue-les-evenements-cardiovasculaires.html"
+      "url": "https://www.vidal.fr/actualites/38509-empagliflozine-en-prevention-de-l-insuffisance-renale-aigue-apres-chirurgie-cardiaque.html"
     },
     {
       "category": "profession",
-      "title": "Complémentaire santé des hospitaliers : où en est-on ?",
-      "summary": "Le projet d'accord instaurant une complémentaire santé obligatoire dans la fonction publique hospitalière, financée par les employeurs à hauteur d'environ 40 euros par agent et par mois, était soumis aux syndicats jusqu'au 24 novembre, la CFDT ayant annoncé sa signature.",
-      "source": "Infirmiers.com",
-      "url": "https://www.infirmiers.com/profession-ide/actualite-sociale/complementaire-sante-des-hospitaliers-ou-en-est"
+      "title": "Au CHU de Nantes, faute de personnel en nombre suffisant, la chirurgie infantile ferme et les enfants sont transférés dans d'autres services",
+      "summary": "Plusieurs arrêts maladie imprévus d'infirmiers et d'auxiliaires de puériculture ont conduit à fermer le 3 décembre ce service pouvant accueillir jusqu'à 38 enfants, au lendemain d'une alerte de FO sur des sous-effectifs chroniques.",
+      "source": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sante/hopital/au-chu-de-nantes-faute-de-personnel-en-nombre-suffisant-la-chirurgie-infantile-ferme-et-les-enfants-sont-transferes-dans-dautres-services-dfa3fa00-ee8b-11f1-a017-cdc15e202018"
     },
     {
       "category": "technique",
-      "title": "Consoles automatisées pour assistances ventriculaires temporaires Impella – Abiomed : information aux utilisateurs",
-      "summary": "Publiée le 1er décembre (n° R2631727) et destinée aux établissements de santé, cette nouvelle information de sécurité concerne les consoles AIC pilotant les pompes Impella utilisées en réanimation et en cardiologie interventionnelle, déjà visées par plusieurs messages de sécurité en 2026.",
+      "title": "Centrale de surveillance – Système de surveillance obstétrique Mosos CTG – Nexus Astraia B.V. : information aux utilisateurs",
+      "summary": "Publiée le 2 décembre, cette information de sécurité vise la centrale de monitorage du rythme cardiaque fœtal utilisée en salle de naissance, dont une précédente alerte signalait un risque d'affichage du tracé d'une autre patiente sur la vue centrale.",
       "source": "ANSM",
       "url": "https://ansm.sante.fr/informations-de-securite/"
     },
     {
       "category": "formation",
-      "title": "3es Journées Soignantes en Neurologie : le 16 décembre 2026 au Palais des Congrès de Paris",
-      "summary": "Cette journée dédiée aux infirmiers et soignants en neurologie se tient le mercredi 16 décembre, avec pré-inscription possible jusqu'au 15 décembre : 270 € TTC au titre de la formation continue, 250 € hors formation continue et 120 € pour le pass étudiant.",
-      "source": "Journées Soignantes en Neurologie",
-      "url": "https://lesjsn.fr/"
+      "title": "L'Encéphale 2027 : du 20 au 22 janvier au Palais des congrès de Paris",
+      "summary": "Le congrès de psychiatrie ouvre ses sessions aux infirmiers et cadres de santé, avec des programmes DPC et des inscriptions sous convention de formation (430 € pour un infirmier) possibles jusqu'au 12 janvier 2027.",
+      "source": "L'Encéphale",
+      "url": "https://media.encephale.com/files/fichiers/2027/ENCEPHALE27_Programme-Preliminaire.pdf"
     }
   ],
   "word": {
-    "field": "Pharmaco & douleur",
-    "term": "Titration morphinique",
-    "subtitle": "Des petites doses répétées de morphine IV jusqu'au soulagement, sous surveillance rapprochée",
-    "definition": "La titration morphinique consiste à administrer la morphine par voie intraveineuse en bolus successifs de faible dose, à intervalles courts, jusqu'à obtenir un soulagement de la douleur (EN ≤ 3), afin de trouver la dose efficace propre à chaque patient tout en limitant le risque de surdosage.",
+    "field": "Urgences & neurologie",
+    "term": "Score de Glasgow (GCS)",
+    "subtitle": "Trois réponses chiffrées pour mesurer, et suivre, le niveau de conscience",
+    "definition": "Le score de Glasgow (Glasgow Coma Scale) évalue l'état de conscience en additionnant trois réponses — ouverture des yeux (1 à 4), réponse verbale (1 à 5) et réponse motrice (1 à 6) — pour un total de 3 (coma profond) à 15 (patient conscient et orienté).",
     "steps": [
       {
         "n": "1",
-        "h": "Évaluer avant chaque bolus",
-        "t": "coter la douleur (EN ou EVA), la sédation (échelle de sédation) et la fréquence respiratoire ; selon le protocole prescrit, injecter par exemple 2 mg (patient < 60 kg) ou 3 mg (≥ 60 kg) de morphine IV toutes les 5 minutes."
+        "h": "Stimuler de façon graduée",
+        "t": "appeler d'abord le patient, puis donner un ordre simple, et seulement en l'absence de réponse appliquer une stimulation douloureuse standardisée (pression du lit unguéal ou du trapèze) ; noter la meilleure réponse obtenue pour chaque item."
       },
       {
         "n": "2",
-        "h": "Savoir s'arrêter",
-        "t": "stopper la titration dès que la douleur est soulagée (EN ≤ 3), en cas de sédation excessive (patient difficilement éveillable), de fréquence respiratoire < 10/min ou de SpO2 qui chute, ou à la dose maximale du protocole — et alerter le médecin."
+        "h": "Coter et détailler",
+        "t": "transmettre le score décomposé (ex. Y3 V4 M6 = 13) plutôt que le seul total, signaler « NT » si un item n'est pas testable (patient intubé, œdème palpébral), et compléter par la taille et la réactivité des pupilles."
       },
       {
         "n": "3",
-        "h": "Surveiller et prendre le relais",
-        "t": "poursuivre la surveillance de la sédation et de la respiration au moins 1 h après le dernier bolus, garder la naloxone à portée de main, tracer doses et scores, puis organiser le relais (PCA, voie orale) prescrit."
+        "h": "Surveiller l'évolution",
+        "t": "répéter l'évaluation à la fréquence prescrite et alerter immédiatement le médecin en cas de baisse de 2 points ou plus, de réponse motrice qui se dégrade ou d'apparition d'une asymétrie pupillaire ; un score ≤ 8 impose de protéger les voies aériennes."
       }
     ],
-    "retenir": "La sédation précède la dépression respiratoire : c'est elle qu'on surveille en premier. Un patient somnolent n'a pas besoin d'un bolus de plus, même s'il dit encore avoir mal. ",
-    "sources": "Sources : SFAR, recommandations formalisées d'experts « Prise en charge de la douleur postopératoire chez l'adulte et l'enfant » (2008) · SFMU-SFAR, RFE « Sédation et analgésie en structure d'urgence » (2010) · HAS, fiches de bon usage des antalgiques opioïdes."
+    "retenir": "C'est la tendance qui compte : un patient qui passe de 14 à 12 est plus inquiétant qu'un patient stable à 11. La réponse motrice est l'item le plus fiable et le plus prédictif. ",
+    "sources": "Sources : Teasdale G, Jennett B, « Assessment of coma and impaired consciousness », The Lancet (1974) · glasgowcomascale.org, guide d'évaluation pas à pas · SFAR-SFMU, RFE « Prise en charge du traumatisé crânien grave à la phase précoce »."
   }
 }

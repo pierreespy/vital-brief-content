@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Néphrostomie percutanée",
+      "date": "2026-12-05"
+    },
+    {
       "term": "Score de Glasgow (GCS)",
       "date": "2026-12-04"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Score qSOFA",
       "date": "2026-11-05"
-    },
-    {
-      "term": "Échelle numérique de la douleur (EN)",
-      "date": "2026-11-04"
     }
   ]
 }

@@ -1,83 +1,83 @@
 {
-  "dateLong": "Sam. 5 déc.",
+  "dateLong": "Dim. 6 déc.",
   "essentiel": [
-    { "text": "Le " },
-    { "text": "CIRC", "strong": true },
-    { "text": " classe le cannabis fumé « probablement cancérogène », l'essai " },
-    { "text": "IROCAS", "strong": true },
-    { "text": " d'Unicancer ne montre aucun bénéfice à intensifier la chimiothérapie du cancer du côlon, et l'" },
+    { "text": "L'" },
     { "text": "ANSM", "strong": true },
-    { "text": " annonce un retrait de lots de kits de sondes urétérales et de néphrostomie " },
-    { "text": "IMP", "strong": true },
-    { "text": "." }
+    { "text": " réserve la suspension buvable de " },
+    { "text": "Tamiflu", "strong": true },
+    { "text": " aux plus jeunes enfants, le premier vaccin conçu contre le virus Ebola " },
+    { "text": "Bundibugyo", "strong": true },
+    { "text": " entre en essai en RDC, et " },
+    { "text": "Zoladex", "strong": true },
+    { "text": " ne sera plus remboursé à partir du 15 décembre." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "JORF n°0283 du 4 décembre 2026",
-      "summary": "Le Journal officiel du 4 décembre publie l'arrêté du 2 décembre fixant les dotations régionales 2026 des établissements de santé, un arrêté du 1er décembre modifiant les crédits du fonds d'intervention régional (FIR) des ARS, ainsi que des autorisations d'exercice en anesthésie-réanimation et des avis de prix de spécialités.",
-      "source": "La Veille Acteurs de Santé",
-      "url": "https://toute-la.veille-acteurs-sante.fr/247404/jorf-n0283-du-4-decembre-2026/"
+      "title": "ZOLADEX : déremboursement programmé en décembre 2026",
+      "summary": "Radiés à la demande d'AstraZeneca des listes des spécialités remboursables et agréées aux collectivités (arrêtés du 30 juin, JO du 2 juillet), les implants de goséréline 3,6 mg et 10,8 mg ne seront plus pris en charge à partir du 15 décembre, dans le cancer de la prostate comme dans le cancer du sein.",
+      "source": "VIDAL",
+      "url": "https://www.vidal.fr/actualites/38044-zoladex-deremboursement-programme-en-decembre-2026.html"
     },
     {
       "category": "alertes",
-      "title": "Fumer du cannabis est « probablement cancérogène »",
-      "summary": "Évaluant pour la première fois le cannabis fumé, 20 experts réunis par le Centre international de recherche sur le cancer (CIRC) le classent dans le groupe 2A lorsqu'il est fumé sans tabac — et dans le groupe 1, comme le tabagisme, lorsqu'il est mélangé à du tabac (The Lancet Oncology, 4 décembre).",
-      "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38688-fumer-du-cannabis-est-probablement-cancerogene.html"
+      "title": "Tamiflu 6 mg/ml, suspension buvable : réservez temporairement la prescription aux plus jeunes enfants",
+      "summary": "En raison d'un retard de production signalé par Roche, l'ANSM demande de réserver la suspension buvable d'oséltamivir aux enfants de moins de 1 an ou de moins de 10 kg (doses inférieures à 30 mg), les gélules à 30, 45 et 75 mg restant disponibles en pleine montée de la grippe.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/actualites/tamiflu-6-mg-ml-suspension-buvable-reservez-temporairement-la-prescription-aux-plus-jeunes-enfants"
     },
     {
       "category": "science",
-      "title": "[CÔLON] Absence de bénéfice à intensifier la chimiothérapie dans le cancer de stade III à haut risque (IROCAS)",
-      "summary": "Chez 795 patients opérés d'un cancer du côlon de stade III à haut risque, le triplet mFOLFIRINOX ne fait pas mieux que le doublet mFOLFOX6 en adjuvant (survie sans maladie à 3 ans : 65,6 % vs 66,3 %), au prix de quatre fois plus de diarrhées sévères.",
-      "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38684-colon-absence-de-benefice-a-intensifier-la-chimiotherapie-dans-le-cancer-de-stade-iii-a-haut-risque-irocas.html"
+      "title": "Ebola Bundibugyo : le vaccin ChAdOx1 BDBV d'Oxford entre dans l'essai Tumaini en RDC",
+      "summary": "Premier vaccin conçu spécifiquement contre le virus Bundibugyo, le ChAdOx1 BDBV (Université d'Oxford / Serum Institute of India) a été administré le 30 novembre à Bunia (Ituri) dans l'essai de phase 2/3 Tumaini, alors que l'épidémie dépasse 12 100 cas confirmés et près de 6 000 décès en RDC.",
+      "source": "Université d'Oxford",
+      "url": "https://www.ox.ac.uk/news/2026-11-30-oxford-developed-vaccine-becomes-first-vaccine-specifically-designed-against"
     },
     {
       "category": "profession",
-      "title": "Position du conseil national de l'Ordre des infirmiers relative à la possibilité pour les assistants médicaux de réaliser des actes relevant de la compétence infirmière",
-      "summary": "Publiée le 2 décembre, cette position du Conseil national de l'Ordre (631 455 infirmiers inscrits au 1er décembre) prend parti sur la délégation d'actes infirmiers aux assistants médicaux des cabinets de ville, un sujet sensible depuis la création de ce métier en 2019.",
+      "title": "L'Ordre national des infirmiers referme l'année de ses 20 ans",
+      "summary": "Créé par la loi du 21 décembre 2006 et fort de 631 455 infirmiers inscrits au 1er décembre 2026, l'Ordre clôture son vingtième anniversaire par un événement national organisé le 14 décembre.",
       "source": "Ordre infirmier",
-      "url": "https://www.ordre-infirmiers.fr/publications"
+      "url": "https://www.ordre-infirmiers.fr/"
     },
     {
       "category": "technique",
-      "title": "Kits de sondes urétérales IMP et kits de néphrostomie IMP – BS Medical Tech Industry / EPflex Feinwerktechnik GmbH : retrait de lots",
-      "summary": "Publié le 4 décembre (réf. R2632649) à destination des pharmacies à usage intérieur, ce retrait de lots touche notamment les sondes double J Innoflex, Innosoft et Innostar, les stents Tumorstent et les sets de néphrostomie percutanée Percudrain et Percusoft.",
+      "title": "Toxicologie – Tests rapides DrugCheck+ THC, DrugCheck+ THC BSX et DrugCheck+5 – Biosynex : rappel de produit",
+      "summary": "Publié le 3 décembre à destination des laboratoires de biologie médicale, ce rappel de dispositifs médicaux de diagnostic in vitro retire plusieurs lots de tests rapides Biosynex de dépistage du cannabis (THC) et de cinq familles de stupéfiants.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/kits-de-sondes-ureterales-imp-et-kits-de-nephrostomie-imp-bs-medical-tech-industry-epflex-feinwerktechnick-gmbh"
+      "url": "https://ansm.sante.fr/informations-de-securite/toxicologie-tests-rapides-drugcheck-thc-drugcheck-thc-bsx-drugcheck-5-biosynex"
     },
     {
       "category": "formation",
-      "title": "Un colloque consacré aux infirmiers en pratique avancée à la chambre de commerce et d'industrie de La Roche-sur-Yon",
-      "summary": "Le 17 décembre, les Hôpitaux de Vendée réunissent plus de 130 IPA de 36 établissements du Grand Ouest pour un premier colloque interrégional sur « La personne âgée au cœur de la pratique IPA », entre conférences, tables rondes et retours d'expérience.",
-      "source": "Ouest-France",
-      "url": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/un-colloque-consacre-aux-infirmiers-en-pratique-avancee-a-la-chambre-de-commerce-et-dindustrie-de-la-roche-sur-yon-e9352300-ef1c-11f1-a017-cdc15e202018"
+      "title": "Formation DPC infirmier libéral 2026 : obligations et financement",
+      "summary": "Prolongée jusqu'au 31 décembre 2026 par l'arrêté du 23 juin 2025, la période triennale de DPC 2023-2025 touche à sa fin : il reste trois semaines aux IDEL pour valider leurs actions, les congrès non référencés ANDPC et les webinaires non labellisés ne comptant pas.",
+      "source": "Albus",
+      "url": "https://www.albus.fr/blog/gestion-de-cabinet/formation-dpc-infirmier/"
     }
   ],
   "word": {
-    "field": "Gestes & soins",
-    "term": "Néphrostomie percutanée",
-    "subtitle": "Un drain posé à travers la peau pour évacuer l'urine directement du rein",
-    "definition": "La néphrostomie percutanée est la mise en place, sous contrôle échographique ou radiologique, d'une sonde dans les cavités du rein à travers la peau du flanc, pour dériver les urines vers une poche externe lorsque l'uretère est obstrué (calcul, tumeur, compression) ou qu'un rein infecté doit être drainé en urgence.",
+    "field": "Clinique & physiopatho",
+    "term": "Embolie pulmonaire (EP)",
+    "subtitle": "Un caillot qui bouche une artère du poumon, souvent parti d'une phlébite",
+    "definition": "L'embolie pulmonaire est l'obstruction brutale d'une ou de plusieurs artères pulmonaires, le plus souvent par un caillot venu d'une thrombose veineuse profonde des membres inférieurs ; elle se manifeste par une dyspnée soudaine, une douleur thoracique, une tachycardie et une désaturation, et peut évoluer vers l'état de choc.",
     "steps": [
       {
         "n": "1",
-        "h": "Surveiller le drainage",
-        "t": "noter la diurèse de la néphrostomie séparément de la diurèse naturelle, vérifier l'aspect des urines (claires, hématuriques, purulentes) et l'absence de coudure ; une chute brutale du débit, des douleurs lombaires ou une fuite au point d'entrée font suspecter une obstruction ou un déplacement."
+        "h": "Prévenir",
+        "t": "repérer les patients à risque (chirurgie orthopédique ou abdominale, alitement, cancer, grossesse et post-partum, antécédent de phlébite), favoriser le lever précoce, poser la contention veineuse prescrite et administrer l'anticoagulation préventive en surveillant les plaquettes selon le protocole."
       },
       {
         "n": "2",
-        "h": "Protéger la sonde et le site",
-        "t": "fixer solidement la sonde à la peau, garder la poche sous le niveau du rein, réaliser la réfection du pansement de façon aseptique selon le protocole et repérer rougeur, écoulement ou fièvre ; ne jamais clamper ni rincer sans prescription médicale."
+        "h": "Reconnaître et alerter",
+        "t": "devant une dyspnée brutale, une douleur thoracique, une tachycardie, une SpO₂ qui chute, un malaise ou un mollet douloureux et chaud : alerter immédiatement le médecin, installer le patient demi-assis au repos strict, mettre l'oxygène selon prescription ou protocole, prendre les constantes, scoper et préparer voie veineuse et prélèvements."
       },
       {
         "n": "3",
-        "h": "Alerter et éduquer",
-        "t": "prévenir le médecin en cas de fièvre, frissons, saignement abondant, arrachement partiel ou arrêt du drainage ; au retour à domicile, apprendre au patient à vider la poche, à surveiller le pansement et à éviter les tractions."
+        "h": "Surveiller le traitement",
+        "t": "sous anticoagulant curatif (HBPM, héparine IV, anticoagulant oral direct), vérifier doses, horaires et bilans prescrits (anti-Xa, plaquettes), guetter tout saignement et réévaluer la dyspnée ; éduquer le patient à son traitement et aux signes de récidive."
       }
     ],
-    "retenir": "Une néphrostomie qui ne coule plus est une urgence jusqu'à preuve du contraire : sonde bouchée ou déplacée, le rein redevient obstrué et le risque de pyélonéphrite grave réapparaît. ",
-    "sources": "Sources : Association française d'urologie (AFU), fiches d'information patient « Néphrostomie percutanée » · HAS, « Infections urinaires associées aux soins » · SF2H, recommandations sur la prévention des infections associées aux dispositifs invasifs."
+    "retenir": "Toute dyspnée brutale et inexpliquée chez un patient alité ou opéré doit faire évoquer une embolie pulmonaire : la rapidité de l'alerte conditionne le pronostic. ",
+    "sources": "Sources : ESC, recommandations 2019 sur la prise en charge de l'embolie pulmonaire aiguë · SPLF, recommandations de bonne pratique sur la maladie veineuse thromboembolique (2019) · ANSM, bon usage des anticoagulants."
   }
 }

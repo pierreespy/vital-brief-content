@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Embolie pulmonaire (EP)",
+      "date": "2026-12-06"
+    },
+    {
       "term": "Néphrostomie percutanée",
       "date": "2026-12-05"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Hypoglycémie",
       "date": "2026-11-07"
-    },
-    {
-      "term": "Score qSOFA",
-      "date": "2026-11-05"
     }
   ]
 }

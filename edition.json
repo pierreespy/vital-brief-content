@@ -1,83 +1,85 @@
 {
-  "dateLong": "Dim. 6 déc.",
+  "dateLong": "Lun. 7 déc.",
   "essentiel": [
     { "text": "L'" },
-    { "text": "ANSM", "strong": true },
-    { "text": " réserve la suspension buvable de " },
-    { "text": "Tamiflu", "strong": true },
-    { "text": " aux plus jeunes enfants, le premier vaccin conçu contre le virus Ebola " },
-    { "text": "Bundibugyo", "strong": true },
-    { "text": " entre en essai en RDC, et " },
-    { "text": "Zoladex", "strong": true },
-    { "text": " ne sera plus remboursé à partir du 15 décembre." }
+    { "text": "ARS Hauts-de-France", "strong": true },
+    { "text": " signale un foyer familial de " },
+    { "text": "diphtérie", "strong": true },
+    { "text": " à Lille, la " },
+    { "text": "HAS", "strong": true },
+    { "text": " et la " },
+    { "text": "CNIL", "strong": true },
+    { "text": " fixent les repères de l'IA au chevet, et le " },
+    { "text": "SNPI", "strong": true },
+    { "text": " refuse que l'IA serve à réduire les effectifs infirmiers." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "ZOLADEX : déremboursement programmé en décembre 2026",
-      "summary": "Radiés à la demande d'AstraZeneca des listes des spécialités remboursables et agréées aux collectivités (arrêtés du 30 juin, JO du 2 juillet), les implants de goséréline 3,6 mg et 10,8 mg ne seront plus pris en charge à partir du 15 décembre, dans le cancer de la prostate comme dans le cancer du sein.",
-      "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38044-zoladex-deremboursement-programme-en-decembre-2026.html"
+      "title": "JORF n° 0285 du 6 décembre 2026",
+      "summary": "Le Journal officiel de dimanche publie l'arrêté du 4 décembre 2026 instituant une commission interrégionale de conciliation et d'indemnisation des accidents médicaux, affections iatrogènes et infections nosocomiales pour la Guadeloupe, la Martinique, Saint-Barthélemy et Saint-Martin.",
+      "source": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/06/0285"
     },
     {
       "category": "alertes",
-      "title": "Tamiflu 6 mg/ml, suspension buvable : réservez temporairement la prescription aux plus jeunes enfants",
-      "summary": "En raison d'un retard de production signalé par Roche, l'ANSM demande de réserver la suspension buvable d'oséltamivir aux enfants de moins de 1 an ou de moins de 10 kg (doses inférieures à 30 mg), les gélules à 30, 45 et 75 mg restant disponibles en pleine montée de la grippe.",
-      "source": "ANSM",
-      "url": "https://ansm.sante.fr/actualites/tamiflu-6-mg-ml-suspension-buvable-reservez-temporairement-la-prescription-aux-plus-jeunes-enfants"
+      "title": "Des cas de diphtérie identifiés au sein d'une famille lilloise",
+      "summary": "Un jeune enfant admis aux urgences pédiatriques du CHU de Lille est atteint de diphtérie et deux proches sont porteurs asymptomatiques : dépistage, antibioprophylaxie, vérification des vaccinations et contact tracing jusqu'à l'école, sans lien établi avec les deux cas récents du Dunkerquois.",
+      "source": "ARS Hauts-de-France",
+      "url": "https://www.hauts-de-france.ars.sante.fr/des-cas-de-diphterie-identifies-au-sein-dune-famille-lilloise"
     },
     {
       "category": "science",
-      "title": "Ebola Bundibugyo : le vaccin ChAdOx1 BDBV d'Oxford entre dans l'essai Tumaini en RDC",
-      "summary": "Premier vaccin conçu spécifiquement contre le virus Bundibugyo, le ChAdOx1 BDBV (Université d'Oxford / Serum Institute of India) a été administré le 30 novembre à Bunia (Ituri) dans l'essai de phase 2/3 Tumaini, alors que l'épidémie dépasse 12 100 cas confirmés et près de 6 000 décès en RDC.",
-      "source": "Université d'Oxford",
-      "url": "https://www.ox.ac.uk/news/2026-11-30-oxford-developed-vaccine-becomes-first-vaccine-specifically-designed-against"
+      "title": "Global inequalities in clinical trial participation",
+      "summary": "Publiée le 2 décembre dans Nature par l'équipe de Vincent Larivière (Université de Montréal), l'étude montre que les pays à revenu élevé comptent 74 654 participants aux essais cliniques par million d'habitants, contre 8 814 dans les pays à revenu intermédiaire inférieur.",
+      "source": "Université de Montréal",
+      "url": "https://nouvelles.umontreal.ca/article/2026/12/03/qui-participe-aux-essais-cliniques-les-populations-des-pays-riches"
     },
     {
       "category": "profession",
-      "title": "L'Ordre national des infirmiers referme l'année de ses 20 ans",
-      "summary": "Créé par la loi du 21 décembre 2006 et fort de 631 455 infirmiers inscrits au 1er décembre 2026, l'Ordre clôture son vingtième anniversaire par un événement national organisé le 14 décembre.",
-      "source": "Ordre infirmier",
-      "url": "https://www.ordre-infirmiers.fr/"
+      "title": "Numérique et intelligence artificielle en santé : protéger les patients et les infirmières",
+      "summary": "Dans une prise de position du 5 décembre assortie de dix garanties, le SNPI CFE-CGC défend une IA qui appuie le jugement clinique sans le remplacer et refuse que ses bénéfices supposés servent à minorer les besoins en personnel.",
+      "source": "SNPI",
+      "url": "https://www.syndicat-infirmier.com/Numerique-et-intelligence-artificielle-en-sante-proteger-les-patients-et-les.html"
     },
     {
       "category": "technique",
-      "title": "Toxicologie – Tests rapides DrugCheck+ THC, DrugCheck+ THC BSX et DrugCheck+5 – Biosynex : rappel de produit",
-      "summary": "Publié le 3 décembre à destination des laboratoires de biologie médicale, ce rappel de dispositifs médicaux de diagnostic in vitro retire plusieurs lots de tests rapides Biosynex de dépistage du cannabis (THC) et de cinq familles de stupéfiants.",
-      "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/toxicologie-tests-rapides-drugcheck-thc-drugcheck-thc-bsx-drugcheck-5-biosynex"
+      "title": "IA en santé : la HAS et la CNIL posent les repères d'un usage sûr et responsable",
+      "summary": "Le guide « IA en contexte de soins » rassemble en 11 fiches les obligations issues du règlement européen sur l'IA, du RGPD et du code de la santé publique, et y ajoute 72 bonnes pratiques (dont 25 prioritaires) sur la supervision humaine, la traçabilité et l'information des patients.",
+      "source": "HAS",
+      "url": "https://www.has-sante.fr/jcms/p_4619911/fr/ia-en-sante-la-has-et-la-cnil-posent-les-reperes-d-un-usage-sur-et-responsable"
     },
     {
       "category": "formation",
-      "title": "Formation DPC infirmier libéral 2026 : obligations et financement",
-      "summary": "Prolongée jusqu'au 31 décembre 2026 par l'arrêté du 23 juin 2025, la période triennale de DPC 2023-2025 touche à sa fin : il reste trois semaines aux IDEL pour valider leurs actions, les congrès non référencés ANDPC et les webinaires non labellisés ne comptant pas.",
-      "source": "Albus",
-      "url": "https://www.albus.fr/blog/gestion-de-cabinet/formation-dpc-infirmier/"
+      "title": "Urgences 2027 : appel à communications ouvert jusqu'au 16 décembre",
+      "summary": "Le congrès de la SFMU se tiendra du 2 au 4 juin 2027 au Palais des Congrès de Paris (pré-congrès le 1er juin) ; les soignants des urgences et du SAMU ont jusqu'au 16 décembre à minuit pour soumettre leurs travaux.",
+      "source": "SFMU",
+      "url": "https://www.sfmu.org/fr/congres-et-formations/agenda/urgences-2027/cgr_id/6323"
     }
   ],
   "word": {
-    "field": "Clinique & physiopatho",
-    "term": "Embolie pulmonaire (EP)",
-    "subtitle": "Un caillot qui bouche une artère du poumon, souvent parti d'une phlébite",
-    "definition": "L'embolie pulmonaire est l'obstruction brutale d'une ou de plusieurs artères pulmonaires, le plus souvent par un caillot venu d'une thrombose veineuse profonde des membres inférieurs ; elle se manifeste par une dyspnée soudaine, une douleur thoracique, une tachycardie et une désaturation, et peut évoluer vers l'état de choc.",
+    "field": "Urgences & vigilance",
+    "term": "Choc anaphylactique",
+    "subtitle": "Une réaction allergique brutale qui fait chuter la tension et peut tuer en quelques minutes",
+    "definition": "Le choc anaphylactique est la forme la plus grave de l'anaphylaxie : une réaction d'hypersensibilité généralisée, survenant en quelques minutes après l'exposition à un allergène (médicament, produit de contraste, venin, aliment, latex), qui associe signes cutanés, respiratoires ou digestifs et une hypotension avec défaillance circulatoire.",
     "steps": [
       {
         "n": "1",
         "h": "Prévenir",
-        "t": "repérer les patients à risque (chirurgie orthopédique ou abdominale, alitement, cancer, grossesse et post-partum, antécédent de phlébite), favoriser le lever précoce, poser la contention veineuse prescrite et administrer l'anticoagulation préventive en surveillant les plaquettes selon le protocole."
+        "t": "rechercher et tracer les allergies connues avant toute administration, surveiller étroitement le patient pendant et après la première injection d'un antibiotique, d'un produit de contraste ou d'une transfusion, et vérifier que le chariot d'urgence et l'adrénaline sont disponibles."
       },
       {
         "n": "2",
-        "h": "Reconnaître et alerter",
-        "t": "devant une dyspnée brutale, une douleur thoracique, une tachycardie, une SpO₂ qui chute, un malaise ou un mollet douloureux et chaud : alerter immédiatement le médecin, installer le patient demi-assis au repos strict, mettre l'oxygène selon prescription ou protocole, prendre les constantes, scoper et préparer voie veineuse et prélèvements."
+        "h": "Reconnaître et agir",
+        "t": "devant urticaire, œdème du visage, dyspnée, sifflement, malaise ou chute de tension : arrêter immédiatement le produit suspect, alerter, allonger le patient jambes surélevées (demi-assis s'il étouffe, PLS s'il est inconscient), sans jamais le lever ; préparer l'adrénaline IM à la face antérolatérale de la cuisse selon prescription ou protocole (0,01 mg/kg, 0,5 mg maximum chez l'adulte, renouvelable à 5 min), l'oxygène et le remplissage vasculaire."
       },
       {
         "n": "3",
-        "h": "Surveiller le traitement",
-        "t": "sous anticoagulant curatif (HBPM, héparine IV, anticoagulant oral direct), vérifier doses, horaires et bilans prescrits (anti-Xa, plaquettes), guetter tout saignement et réévaluer la dyspnée ; éduquer le patient à son traitement et aux signes de récidive."
+        "h": "Surveiller et tracer",
+        "t": "scoper, suivre pression artérielle, fréquence cardiaque, SpO₂ et état cutané, maintenir une surveillance d'au moins 6 heures en raison du risque de réaction biphasique ; noter le produit en cause dans le dossier, déclarer en pharmacovigilance et éduquer le patient (carte d'allergique, stylo d'adrénaline prescrit)."
       }
     ],
-    "retenir": "Toute dyspnée brutale et inexpliquée chez un patient alité ou opéré doit faire évoquer une embolie pulmonaire : la rapidité de l'alerte conditionne le pronostic. ",
-    "sources": "Sources : ESC, recommandations 2019 sur la prise en charge de l'embolie pulmonaire aiguë · SPLF, recommandations de bonne pratique sur la maladie veineuse thromboembolique (2019) · ANSM, bon usage des anticoagulants."
+    "retenir": "L'adrénaline intramusculaire est le traitement de première ligne et ne doit jamais être retardée : antihistaminiques et corticoïdes ne viennent qu'en complément. ",
+    "sources": "Sources : SFMU/SFAR, recommandations formalisées d'experts sur la prise en charge de l'anaphylaxie en médecine d'urgence (2016) · EAACI, guidelines sur l'anaphylaxie (2021) · ANSM, bon usage des stylos d'adrénaline."
   }
 }

@@ -1,85 +1,83 @@
 {
-  "dateLong": "Lun. 7 déc.",
+  "dateLong": "Mar. 8 déc.",
   "essentiel": [
-    { "text": "L'" },
-    { "text": "ARS Hauts-de-France", "strong": true },
-    { "text": " signale un foyer familial de " },
-    { "text": "diphtérie", "strong": true },
-    { "text": " à Lille, la " },
-    { "text": "HAS", "strong": true },
-    { "text": " et la " },
-    { "text": "CNIL", "strong": true },
-    { "text": " fixent les repères de l'IA au chevet, et le " },
-    { "text": "SNPI", "strong": true },
-    { "text": " refuse que l'IA serve à réduire les effectifs infirmiers." }
+    { "text": "Un " },
+    { "text": "décret", "strong": true },
+    { "text": " permet de rembourser un dispositif médical de remplacement en cas de rupture, les salariés de la " },
+    { "text": "santé privée", "strong": true },
+    { "text": " ont fait grève pour leurs salaires, et l'" },
+    { "text": "Inserm", "strong": true },
+    { "text": " relie certains contaminants et colorants alimentaires à l'" },
+    { "text": "hypertension", "strong": true },
+    { "text": " et au diabète de type 2." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "JORF n° 0285 du 6 décembre 2026",
-      "summary": "Le Journal officiel de dimanche publie l'arrêté du 4 décembre 2026 instituant une commission interrégionale de conciliation et d'indemnisation des accidents médicaux, affections iatrogènes et infections nosocomiales pour la Guadeloupe, la Martinique, Saint-Barthélemy et Saint-Martin.",
+      "title": "JORF n° 0284 du 5 décembre 2026",
+      "summary": "Le décret n° 2026-1124 du 3 décembre 2026, en vigueur depuis le 6 décembre, autorise l'Assurance maladie à prendre en charge temporairement, par arrêté et pour un an au plus, un dispositif médical alternatif lorsqu'un produit inscrit à la LPP est en rupture et qu'aucune autre alternative remboursable n'est disponible.",
       "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/06/0285"
+      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/05/0284"
     },
     {
       "category": "alertes",
-      "title": "Des cas de diphtérie identifiés au sein d'une famille lilloise",
-      "summary": "Un jeune enfant admis aux urgences pédiatriques du CHU de Lille est atteint de diphtérie et deux proches sont porteurs asymptomatiques : dépistage, antibioprophylaxie, vérification des vaccinations et contact tracing jusqu'à l'école, sans lien établi avec les deux cas récents du Dunkerquois.",
-      "source": "ARS Hauts-de-France",
-      "url": "https://www.hauts-de-france.ars.sante.fr/des-cas-de-diphterie-identifies-au-sein-dune-famille-lilloise"
+      "title": "Des teneurs élevées d'arsenic dans les sols de trois communes du pays d'Ancenis : l'ARS propose un dépistage gratuit",
+      "summary": "L'ARS Pays de la Loire signale des teneurs en arsenic d'origine naturelle dépassant les seuils de gestion sanitaire nationaux dans trois communes de Loire-Atlantique et propose aux habitants un dépistage gratuit et volontaire du 9 décembre 2026 au 31 janvier 2027.",
+      "source": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sante/des-teneurs-elevees-darsenic-dans-les-sols-de-trois-communes-du-pays-dancenis-lagence-regionale-de-sante-propose-un-depistage-gratuit-23fcc422-f227-11f1-92a4-d1a3d49e8576"
     },
     {
       "category": "science",
-      "title": "Global inequalities in clinical trial participation",
-      "summary": "Publiée le 2 décembre dans Nature par l'équipe de Vincent Larivière (Université de Montréal), l'étude montre que les pays à revenu élevé comptent 74 654 participants aux essais cliniques par million d'habitants, contre 8 814 dans les pays à revenu intermédiaire inférieur.",
-      "source": "Université de Montréal",
-      "url": "https://nouvelles.umontreal.ca/article/2026/12/03/qui-participe-aux-essais-cliniques-les-populations-des-pays-riches"
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l'hypertension et les maladies cardiovasculaires",
+      "summary": "À partir de la cohorte NutriNet-Santé (plus de 100 000 participants), l'équipe de Mathilde Touvier associe l'exposition à certains contaminants, dont le retardateur de flamme HBCD (+20 % de risque de diabète de type 2), et à certains colorants à un risque accru d'hypertension et de maladies cardiovasculaires.",
+      "source": "Inserm",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/"
     },
     {
       "category": "profession",
-      "title": "Numérique et intelligence artificielle en santé : protéger les patients et les infirmières",
-      "summary": "Dans une prise de position du 5 décembre assortie de dix garanties, le SNPI CFE-CGC défend une IA qui appuie le jugement clinique sans le remplacer et refuse que ses bénéfices supposés servent à minorer les besoins en personnel.",
-      "source": "SNPI",
-      "url": "https://www.syndicat-infirmier.com/Numerique-et-intelligence-artificielle-en-sante-proteger-les-patients-et-les.html"
+      "title": "Appel à la mobilisation : pour nos salaires le 7 décembre 2026",
+      "summary": "CGT, CFDT, FO et UNSA ont appelé les quelque 300 000 salariés des cliniques, Ehpad privés lucratifs et établissements thermaux à la grève, dénonçant des minima conventionnels qui laissent une infirmière sous le Smic une bonne partie de sa carrière.",
+      "source": "CFDT Santé-Sociaux",
+      "url": "https://sante-sociaux.cfdt.fr/sinformer/remuneration/appel-a-la-mobilisation-pour-nos-salaires-le-7-decembre-2026"
     },
     {
       "category": "technique",
-      "title": "IA en santé : la HAS et la CNIL posent les repères d'un usage sûr et responsable",
-      "summary": "Le guide « IA en contexte de soins » rassemble en 11 fiches les obligations issues du règlement européen sur l'IA, du RGPD et du code de la santé publique, et y ajoute 72 bonnes pratiques (dont 25 prioritaires) sur la supervision humaine, la traçabilité et l'information des patients.",
-      "source": "HAS",
-      "url": "https://www.has-sante.fr/jcms/p_4619911/fr/ia-en-sante-la-has-et-la-cnil-posent-les-reperes-d-un-usage-sur-et-responsable"
+      "title": "Circuit de ventilation patient – Circuits respiratoires à intérieur lisse – Intersurgical",
+      "summary": "Mise à jour le 4 décembre, l'action de sécurité R2632860 rappelle des lots de circuits respiratoires à intérieur lisse dont un défaut de collage peut entraîner le détachement d'un raccord en cours de ventilation ; établissements et prestataires à domicile doivent remettre la notice d'information aux patients et aidants.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/informations-de-securite/circuit-de-ventilation-patient-circuits-respiratoires-a-interieur-lisse-intersurgical"
     },
     {
       "category": "formation",
-      "title": "Urgences 2027 : appel à communications ouvert jusqu'au 16 décembre",
-      "summary": "Le congrès de la SFMU se tiendra du 2 au 4 juin 2027 au Palais des Congrès de Paris (pré-congrès le 1er juin) ; les soignants des urgences et du SAMU ont jusqu'au 16 décembre à minuit pour soumettre leurs travaux.",
-      "source": "SFMU",
-      "url": "https://www.sfmu.org/fr/congres-et-formations/agenda/urgences-2027/cgr_id/6323"
+      "title": "Journées Cicatrisations 2027 : programme DPC",
+      "summary": "La SFFPC réunit les soignants des plaies du 17 au 19 janvier 2027 au Palais des Congrès de Paris, avec des modules animés en binôme médecin-infirmier, dont un « Bilan initial par l'infirmier d'une plaie aiguë et chronique » le 19 janvier.",
+      "source": "SFFPC",
+      "url": "https://www.cicatrisations.org/programme-dpc"
     }
   ],
   "word": {
-    "field": "Urgences & vigilance",
-    "term": "Choc anaphylactique",
-    "subtitle": "Une réaction allergique brutale qui fait chuter la tension et peut tuer en quelques minutes",
-    "definition": "Le choc anaphylactique est la forme la plus grave de l'anaphylaxie : une réaction d'hypersensibilité généralisée, survenant en quelques minutes après l'exposition à un allergène (médicament, produit de contraste, venin, aliment, latex), qui associe signes cutanés, respiratoires ou digestifs et une hypotension avec défaillance circulatoire.",
+    "field": "Gestes & soins",
+    "term": "Thérapie par pression négative (TPN)",
+    "subtitle": "Un pansement relié à une aspiration contrôlée qui aide certaines plaies à se refermer",
+    "definition": "La thérapie par pression négative consiste à appliquer sur une plaie, via une mousse ou une compresse recouverte d'un film adhésif étanche, une dépression continue ou intermittente générée par un appareil, afin d'évacuer les exsudats, de réduire l'œdème et de favoriser le bourgeonnement ; elle se réserve aux plaies aiguës ou chroniques sélectionnées, en seconde intention, sur prescription.",
     "steps": [
       {
         "n": "1",
-        "h": "Prévenir",
-        "t": "rechercher et tracer les allergies connues avant toute administration, surveiller étroitement le patient pendant et après la première injection d'un antibiotique, d'un produit de contraste ou d'une transfusion, et vérifier que le chariot d'urgence et l'adrénaline sont disponibles."
+        "h": "Vérifier avant la pose",
+        "t": "contrôler la prescription (pression, mode continu ou intermittent, rythme de réfection), rechercher les contre-indications (plaie néoplasique, nécrose non débridée, fistule non explorée, vaisseaux ou organes exposés) et un risque hémorragique, notamment sous anticoagulant ; évaluer et tracer la plaie, la douleur et prévoir une antalgie avant le soin."
       },
       {
         "n": "2",
-        "h": "Reconnaître et agir",
-        "t": "devant urticaire, œdème du visage, dyspnée, sifflement, malaise ou chute de tension : arrêter immédiatement le produit suspect, alerter, allonger le patient jambes surélevées (demi-assis s'il étouffe, PLS s'il est inconscient), sans jamais le lever ; préparer l'adrénaline IM à la face antérolatérale de la cuisse selon prescription ou protocole (0,01 mg/kg, 0,5 mg maximum chez l'adulte, renouvelable à 5 min), l'oxygène et le remplissage vasculaire."
+        "h": "Poser et réfectionner",
+        "t": "en asepsie, nettoyer la plaie, protéger la peau périlésionnelle, découper la mousse aux dimensions exactes de la plaie sans déborder sur la peau saine, compter et noter le nombre de morceaux introduits, appliquer le film sans plis, puis mettre en route l'aspiration et vérifier l'étanchéité (pansement qui se rétracte) ; réfection habituellement toutes les 48 à 72 heures."
       },
       {
         "n": "3",
         "h": "Surveiller et tracer",
-        "t": "scoper, suivre pression artérielle, fréquence cardiaque, SpO₂ et état cutané, maintenir une surveillance d'au moins 6 heures en raison du risque de réaction biphasique ; noter le produit en cause dans le dossier, déclarer en pharmacovigilance et éduquer le patient (carte d'allergique, stylo d'adrénaline prescrit)."
+        "t": "surveiller au moins une fois par équipe le fonctionnement de l'appareil et ses alarmes, l'étanchéité, l'aspect et le volume du liquide recueilli, la douleur, l'état cutané et les signes d'infection ; devant un saignement abondant, arrêter l'aspiration, comprimer et alerter le médecin ; tracer chaque réfection et le nombre de mousses retirées."
       }
     ],
-    "retenir": "L'adrénaline intramusculaire est le traitement de première ligne et ne doit jamais être retardée : antihistaminiques et corticoïdes ne viennent qu'en complément. ",
-    "sources": "Sources : SFMU/SFAR, recommandations formalisées d'experts sur la prise en charge de l'anaphylaxie en médecine d'urgence (2016) · EAACI, guidelines sur l'anaphylaxie (2021) · ANSM, bon usage des stylos d'adrénaline."
+    "retenir": "Un pansement de TPN ne doit jamais rester plus de 2 heures sans aspiration fonctionnelle : au-delà, il devient une source de macération et d'infection et doit être retiré ou refait. ",
+    "sources": "Sources : HAS, Traitement des plaies par pression négative : des utilisations spécifiques et limitées (2010) · ANSM (ex-Afssaps), mises en garde sur les dispositifs de TPN · SFFPC, recommandations sur la prise en charge des plaies."
   }
 }

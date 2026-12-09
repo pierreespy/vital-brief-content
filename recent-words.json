@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "INR (International Normalized Ratio)",
+      "date": "2026-12-09"
+    },
+    {
       "term": "Thérapie par pression négative (TPN)",
       "date": "2026-12-08"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Confusion Assessment Method (CAM)",
       "date": "2026-11-10"
-    },
-    {
-      "term": "Infirmier référent",
-      "date": "2026-11-09"
     }
   ]
 }

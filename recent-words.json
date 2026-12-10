@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "TROD (test rapide d'orientation diagnostique)",
+      "date": "2026-12-10"
+    },
+    {
       "term": "INR (International Normalized Ratio)",
       "date": "2026-12-09"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Chaîne du froid (vaccins)",
       "date": "2026-11-11"
-    },
-    {
-      "term": "Confusion Assessment Method (CAM)",
-      "date": "2026-11-10"
     }
   ]
 }

@@ -1,81 +1,81 @@
 {
-  "dateLong": "Mer. 9 déc.",
+  "dateLong": "Jeu. 10 déc.",
   "essentiel": [
     { "text": "La " },
-    { "text": "variole B (Mpox)", "strong": true },
-    { "text": " circule localement à Mayotte, la " },
-    { "text": "Région Normandie", "strong": true },
-    { "text": " reprend à sa charge 235 places d'élèves infirmiers lâchées par l'État, et une cohorte française montre que le " },
-    { "text": "sous-clade K", "strong": true },
-    { "text": " de la grippe H3N2 n'a pas accru la mortalité en réanimation." }
+    { "text": "grippe", "strong": true },
+    { "text": " est désormais épidémique dans dix régions de l'Hexagone selon " },
+    { "text": "Santé publique France", "strong": true },
+    { "text": ", et un arrêté paru au JO du 9 décembre impose dès le 1er janvier 2027 la " },
+    { "text": "traçabilité des TROD", "strong": true },
+    { "text": " et autotests (VIH, hépatites, grippe, Covid-19, VRS) réalisés par les professionnels de santé." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "JORF n° 0286 du 8 décembre 2026",
-      "summary": "Un arrêté du 3 décembre 2026 radie deux spécialités de la liste « en sus » des prestations d'hospitalisation (article L. 162-22-7 du code de la sécurité sociale) à compter du 1er janvier 2027 : elles ne seront plus facturables en plus du séjour hospitalier.",
+      "title": "Arrêté du 6 décembre 2026 fixant la liste des tests rapides d'orientation diagnostique et des dispositifs d'autodiagnostic soumis aux obligations de traçabilité par les professionnels de santé",
+      "summary": "Publié au JORF n° 0287 du 9 décembre, ce texte soumet à traçabilité, à compter du 1er janvier 2027, les TROD du VIH, des hépatites B et C, de la syphilis, de la grippe, de la Covid-19 et du VRS (tests combinés inclus) ainsi que les autotests VIH, grippe, Covid-19 et VRS : identité du patient, date du test et identifiant ou lot du dispositif devront être enregistrés.",
       "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/08/0286"
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207840"
     },
     {
       "category": "alertes",
-      "title": "Mayotte : les autorités sanitaires alertent sur une recrudescence de la variole B (Mpox)",
-      "summary": "L'ARS Mayotte recense 76 cas de Mpox depuis janvier 2026, dont 20 sur les quatre dernières semaines — 19 chez des personnes n'ayant pas voyagé, signe d'une circulation locale — et 20 hospitalisations ; elle renforce le contact-tracing, le dépistage et la vaccination ciblée des personnes les plus exposées.",
-      "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38693-mayotte-les-autorites-sanitaires-alertent-sur-une-recrudescence-de-la-variole-b-mpox.html"
+      "title": "Grippe : le virus poursuit sa progression, dix régions sont désormais en phase d'épidémie",
+      "summary": "Le bulletin de Santé publique France du 9 décembre (semaine 49) fait basculer huit nouvelles régions en épidémie — dont Grand Est, Normandie, Bretagne, Pays de la Loire, Nouvelle-Aquitaine et Auvergne-Rhône-Alpes — aux côtés de l'Île-de-France et des Hauts-de-France ; l'Occitanie et PACA passent en pré-épidémie, avec une circulation dominée par A(H1N1)pdm09 et une montée du B/Victoria.",
+      "source": "ICI",
+      "url": "https://www.ici.fr/infos/sante-sciences/grippe-huit-nouvelles-regions-de-l-hexagone-en-epidemie-dix-concernees-au-total-7809274"
     },
     {
       "category": "science",
-      "title": "People With Influenza Requiring ICU Admission During the 2025–2026 Season, Marked by the Emergence of Influenza A(H3N2) Subclade K: A French Prospective Nationwide Cohort Study",
-      "summary": "La cohorte prospective SEVARVIR (726 patients grippés admis dans 42 réanimations françaises sur les saisons 2024-2025 et 2025-2026) ne retrouve pas, après ajustement, de surmortalité à J28 associée au sous-clade K de la grippe A(H3N2), la « super grippe » de l'hiver dernier.",
-      "source": "Clinical Infectious Diseases",
-      "url": "https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciag648/9012889"
+      "title": "Etiologies of Viral Respiratory Infections in Residents of US Skilled Nursing Facilities",
+      "summary": "Sur 1 875 épisodes d'infection respiratoire suspectée chez des résidents de 40 établissements de soins de longue durée américains testés par panel multiplex, un virus est retrouvé dans 52 % des cas, le SARS-CoV-2 en tête ; mais le métapneumovirus et les virus parainfluenza pèsent proportionnellement plus lourd dans les hospitalisations, et les symptômes ne permettent pas d'identifier le virus en cause.",
+      "source": "JAMA Internal Medicine",
+      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857242"
     },
     {
       "category": "profession",
-      "title": "La Région Normandie va financer près de 5 millions d'euros par an pour sauver 235 places de formation d'infirmiers après le désengagement de l'État",
-      "summary": "Après le retrait de l'État de l'accord de 2021 qui finançait 235 des 1 749 places d'élèves infirmiers de la région, la Région Normandie a annoncé le 8 décembre qu'elle les prendrait intégralement à sa charge, pour près de 5 millions d'euros par an.",
-      "source": "My Angers Info",
-      "url": "https://my-angers.info/12/08/la-region-normandie-va-financer-pres-de-5-millions-deuros-par-an-pour-sauver-235-places-de-formation-dinfirmiers-apres-le-desengagement-de-letat/203859"
+      "title": "Accès aux soins de proximité : l'autonomie infirmière au service de la santé…",
+      "summary": "Le 6 décembre, le SNPI a avancé dix priorités pour une politique de soins de premier recours, au premier rang desquelles l'accès territorial à une consultation infirmière de première ligne, dans le prolongement de l'accès direct ouvert par la loi infirmière du 27 juin 2025.",
+      "source": "SNPI",
+      "url": "https://www.syndicat-infirmier.com/Acces-aux-soins-de-proximite-l-autonomie-infirmiere-au-service-de-la-sante-de.html"
     },
     {
       "category": "technique",
-      "title": "Prolongateurs PJR, LPR, LMPR – Wenzhou KLF Medical Plastics Co. Ltd",
-      "summary": "Publiée le 7 décembre, l'action de sécurité R2637253 menée à la demande de l'ANSM vise des prolongateurs de perfusion PJR, LPR et LMPR du fabricant Wenzhou KLF ; pharmacies à usage intérieur et services de soins doivent vérifier les références concernées dans le courrier du fabricant et appliquer la conduite à tenir.",
+      "title": "Hémodialyseur VersiHD with GuideMe – NxStage Medical Inc.",
+      "summary": "Publiée le 8 décembre, l'action de sécurité R2636857 menée par NxStage Medical à la connaissance de l'ANSM concerne le système d'hémodialyse VersiHD piloté par le logiciel GuideMe ; établissements, centres de santé et néphrologues utilisateurs doivent se reporter au courrier du fabricant et appliquer les consignes.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/prolongateurs-pjr-lpr-lmpr-wenzhou-klf-medical-plastics-co-ltd"
+      "url": "https://ansm.sante.fr/informations-de-securite/hemodialyseur-versihd-with-guideme-nxstage-medical-inc"
     },
     {
       "category": "formation",
-      "title": "Les inscriptions au 31ème Congrès du CII sont ouvertes",
-      "summary": "Le Conseil international des infirmières tiendra son 31e congrès du 8 au 10 juillet 2027 sur le thème de l'autonomisation des infirmières, avec neuf thématiques ; les inscriptions, ouvertes depuis le 1er octobre à tarif de lancement, sont annoncées jusqu'au 28 février 2027.",
-      "source": "Infirmiers.com",
-      "url": "https://www.infirmiers.com/profession-ide/international/les-inscriptions-au-31eme-congres-du-cii-sont-ouvertes"
+      "title": "Rencontres des Infirmiers 2027 · réforme infirmière",
+      "summary": "Première édition nationale le 2 février 2027 à Paris, consacrée à la mise en œuvre de la loi infirmière de juin 2025 (nouvelles compétences, consultation, prescription) ; places limitées, prise en charge possible par l'OPCO ou l'ANFH avec inscription de groupe par l'établissement.",
+      "source": "Niceo Event",
+      "url": "https://www.niceoevent.com/evenements/rencontres-infirmiers-2027"
     }
   ],
   "word": {
-    "field": "Pharmaco & thérapeutique",
-    "term": "INR (International Normalized Ratio)",
-    "subtitle": "Le chiffre qui dit si le sang d'un patient sous AVK est assez — ou trop — fluidifié",
-    "definition": "L'INR est le rapport normalisé du temps de Quick du patient sur celui d'un témoin, utilisé pour surveiller l'effet des antivitamines K (warfarine, fluindione, acénocoumarol) : il vaut environ 1 sans traitement, la cible habituelle est de 2 à 3 (2,5 à 3,5 pour certaines valves mécaniques), un INR bas expose à la thrombose et un INR élevé au saignement.",
+    "field": "Réglementaire & rôle infirmier",
+    "term": "TROD (test rapide d'orientation diagnostique)",
+    "subtitle": "Un résultat en quelques minutes au doigt ou dans la gorge — mais une orientation, pas un diagnostic",
+    "definition": "Un TROD est un test réalisé au plus près du patient (sang capillaire, prélèvement oropharyngé ou nasal) qui donne en quelques minutes un résultat orientant le diagnostic — VIH, hépatites B et C, syphilis, angine à streptocoque A, grippe, Covid-19, VRS — sans remplacer l'analyse de biologie médicale qui, si besoin, le confirme.",
     "steps": [
       {
         "n": "1",
-        "h": "Prélever au bon moment",
-        "t": "faire le bilan à distance de la dernière prise d'AVK (idéalement le matin, la prise ayant lieu le soir), sur tube citraté rempli jusqu'au trait et bien homogénéisé ; connaître la cible INR prescrite et l'indication (FA, thrombose veineuse, valve mécanique), et noter tout nouveau traitement, antibiotique notamment, susceptible de modifier l'INR."
+        "h": "Préparer et informer",
+        "t": "vérifier l'indication, la date de péremption, la conservation du kit et l'absence de période fenêtre (exposition récente pour le VIH ou les hépatites) ; informer le patient de la nature du test et de ses limites et recueillir son consentement, avec une attention particulière à la confidentialité pour les dépistages VIH, VHB, VHC et syphilis."
       },
       {
         "n": "2",
-        "h": "Interpréter et alerter",
-        "t": "comparer le résultat à la cible et au carnet de suivi AVK ; signaler au prescripteur sans délai tout INR hors cible, a fortiori supérieur à 4 ou associé à un saignement (gingivorragie, hématurie, méléna, hématome) ; ne jamais modifier soi-même la dose, la conduite (saut de prise, vitamine K, PPSB) relève de la prescription."
+        "h": "Réaliser selon la notice",
+        "t": "respecter strictement le mode opératoire du fabricant (volume de l'échantillon, réactif, temps de lecture chronométré) ; valider la bande contrôle avant toute interprétation et considérer un test sans contrôle comme invalide, à refaire ; appliquer les précautions standard et éliminer le matériel dans la filière DASRI."
       },
       {
         "n": "3",
-        "h": "Éduquer et tracer",
-        "t": "vérifier que le patient prend son AVK chaque jour à heure fixe, sans double prise en cas d'oubli, évite l'automédication (aspirine, AINS) et les grandes variations d'apport en vitamine K ; tracer le résultat, la dose prescrite et la date du prochain contrôle dans le dossier et le carnet."
+        "h": "Rendre, orienter, tracer",
+        "t": "rendre le résultat en expliquant qu'un TROD positif doit être confirmé au laboratoire et qu'un négatif n'exclut pas une infection récente ; orienter vers le médecin ou le CeGIDD ; tracer patient, date, résultat et lot du dispositif — une obligation formelle pour les TROD listés par l'arrêté du 6 décembre 2026 à partir du 1er janvier 2027."
       }
     ],
-    "retenir": "L'INR ne concerne que les AVK : il ne sert pas à surveiller les AOD (apixaban, rivaroxaban, dabigatran) ni l'héparine. Un INR élevé avec saignement est une urgence. ",
-    "sources": "Sources : HAS, Prise en charge des surdosages en AVK, des situations à risque hémorragique et des accidents hémorragiques (2008) · ANSM, Bon usage des antivitamines K et carnet de suivi AVK."
+    "retenir": "Un TROD oriente, il ne diagnostique pas : tout résultat positif se confirme par un test de laboratoire, et tout négatif s'interprète au regard de la date de la dernière exposition. ",
+    "sources": "Sources : Arrêté du 6 décembre 2026 (JORF n° 0287 du 9 décembre 2026), articles R. 5222-16 et R. 5222-17 du code de la santé publique · Arrêté du 1er août 2016 modifié fixant les conditions de réalisation des TROD · HAS, recommandations sur le dépistage de l'infection par le VIH."
   }
 }

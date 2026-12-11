@@ -1,81 +1,83 @@
 {
-  "dateLong": "Jeu. 10 déc.",
+  "dateLong": "Ven. 11 déc.",
   "essentiel": [
-    { "text": "La " },
-    { "text": "grippe", "strong": true },
-    { "text": " est désormais épidémique dans dix régions de l'Hexagone selon " },
-    { "text": "Santé publique France", "strong": true },
-    { "text": ", et un arrêté paru au JO du 9 décembre impose dès le 1er janvier 2027 la " },
-    { "text": "traçabilité des TROD", "strong": true },
-    { "text": " et autotests (VIH, hépatites, grippe, Covid-19, VRS) réalisés par les professionnels de santé." }
+    { "text": "Un décret paru au JO du 10 décembre crée la " },
+    { "text": "Plateforme CNVS", "strong": true },
+    { "text": " de signalement des violences contre les soignants, tandis que l'" },
+    { "text": "ANSM", "strong": true },
+    { "text": " demande aux laboratoires de rendre certains médicaments détectables dans une boisson pour lutter contre la " },
+    { "text": "soumission chimique", "strong": true },
+    { "text": " et que la " },
+    { "text": "bronchiolite", "strong": true },
+    { "text": " entre en phase épidémique dans trois régions." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Arrêté du 6 décembre 2026 fixant la liste des tests rapides d'orientation diagnostique et des dispositifs d'autodiagnostic soumis aux obligations de traçabilité par les professionnels de santé",
-      "summary": "Publié au JORF n° 0287 du 9 décembre, ce texte soumet à traçabilité, à compter du 1er janvier 2027, les TROD du VIH, des hépatites B et C, de la syphilis, de la grippe, de la Covid-19 et du VRS (tests combinés inclus) ainsi que les autotests VIH, grippe, Covid-19 et VRS : identité du patient, date du test et identifiant ou lot du dispositif devront être enregistrés.",
+      "title": "Décret n° 2026-1146 du 8 décembre 2026 portant création d'un traitement de données à caractère personnel dénommé « Plateforme de coordination nationale sur les violences en santé - Plateforme CNVS »",
+      "summary": "Publié au JORF n° 0288 du 10 décembre, ce décret encadre la plateforme qui succède à l'ONVS pour recueillir et orienter les signalements de violences faits par les professionnels de santé et produire des statistiques nationales ; ouverte d'abord aux libéraux ordinaux, elle doit s'étendre aux salariés et agents publics du sanitaire et du médico-social au 2e trimestre 2027.",
       "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207840"
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222785"
     },
     {
       "category": "alertes",
-      "title": "Grippe : le virus poursuit sa progression, dix régions sont désormais en phase d'épidémie",
-      "summary": "Le bulletin de Santé publique France du 9 décembre (semaine 49) fait basculer huit nouvelles régions en épidémie — dont Grand Est, Normandie, Bretagne, Pays de la Loire, Nouvelle-Aquitaine et Auvergne-Rhône-Alpes — aux côtés de l'Île-de-France et des Hauts-de-France ; l'Occitanie et PACA passent en pré-épidémie, avec une circulation dominée par A(H1N1)pdm09 et une montée du B/Victoria.",
-      "source": "ICI",
-      "url": "https://www.ici.fr/infos/sante-sciences/grippe-huit-nouvelles-regions-de-l-hexagone-en-epidemie-dix-concernees-au-total-7809274"
+      "title": "Des recommandations ANSM pour lutter contre la soumission chimique",
+      "summary": "Le 10 décembre, l'ANSM a invité les laboratoires à modifier couleur, goût, texture ou vitesse de dissolution des benzodiazépines — et désormais de certains antihistaminiques et antalgiques — pour trahir leur présence dans une boisson ; toute nouvelle demande d'AMM de benzodiazépine devra justifier l'absence de mesure de réduction du risque.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/actualites/lansm-publie-des-recommandations-pour-reduire-le-risque-de-soumission-chimique"
     },
     {
       "category": "science",
-      "title": "Etiologies of Viral Respiratory Infections in Residents of US Skilled Nursing Facilities",
-      "summary": "Sur 1 875 épisodes d'infection respiratoire suspectée chez des résidents de 40 établissements de soins de longue durée américains testés par panel multiplex, un virus est retrouvé dans 52 % des cas, le SARS-CoV-2 en tête ; mais le métapneumovirus et les virus parainfluenza pèsent proportionnellement plus lourd dans les hospitalisations, et les symptômes ne permettent pas d'identifier le virus en cause.",
-      "source": "JAMA Internal Medicine",
-      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857242"
+      "title": "Infections postopératoires : entre recul des taux et angles morts",
+      "summary": "Le rapport national suisse ANQ/Swissnoso du 8 décembre montre des taux d'infection du site opératoire en baisse pour de nombreuses interventions, mais une tendance à la hausse après chirurgie rectale, césarienne et hystérectomie — 52,3 % des infections post-césarienne étant superficielles et près de 46 % des patientes infectées réhospitalisées.",
+      "source": "Medinside",
+      "url": "https://www.medinside.ch/fr/infections-postoperatoires-entre-recul-des-taux-et-angles-morts-20261209"
     },
     {
       "category": "profession",
-      "title": "Accès aux soins de proximité : l'autonomie infirmière au service de la santé…",
-      "summary": "Le 6 décembre, le SNPI a avancé dix priorités pour une politique de soins de premier recours, au premier rang desquelles l'accès territorial à une consultation infirmière de première ligne, dans le prolongement de l'accès direct ouvert par la loi infirmière du 27 juin 2025.",
-      "source": "SNPI",
-      "url": "https://www.syndicat-infirmier.com/Acces-aux-soins-de-proximite-l-autonomie-infirmiere-au-service-de-la-sante-de.html"
+      "title": "Présidentielle 2027, la FNI demande des engagements pour les soins à domicile",
+      "summary": "Le 10 décembre, la Fédération nationale des infirmiers a dévoilé onze propositions destinées aux candidats pour donner aux infirmières et infirmiers libéraux les moyens de continuer à soigner les patients à domicile, alors que s'ouvre le 17 décembre la négociation du 3e avenant à l'accord conventionnel des CPTS.",
+      "source": "FNI",
+      "url": "https://fni.fr/"
     },
     {
       "category": "technique",
-      "title": "Hémodialyseur VersiHD with GuideMe – NxStage Medical Inc.",
-      "summary": "Publiée le 8 décembre, l'action de sécurité R2636857 menée par NxStage Medical à la connaissance de l'ANSM concerne le système d'hémodialyse VersiHD piloté par le logiciel GuideMe ; établissements, centres de santé et néphrologues utilisateurs doivent se reporter au courrier du fabricant et appliquer les consignes.",
+      "title": "Anses électrochirurgicales réutilisables – Olympus",
+      "summary": "Publié le 10 décembre, le rappel de lots R2637277 mené par Olympus à la connaissance de l'ANSM vise des anses électrochirurgicales réutilisables : pharmacies à usage intérieur et blocs/plateaux d'endoscopie doivent vérifier leurs stocks et suivre le courrier du fabricant.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/hemodialyseur-versihd-with-guideme-nxstage-medical-inc"
+      "url": "https://ansm.sante.fr/informations-de-securite/anses-electrochirurgicales-reutilisables-olympus"
     },
     {
       "category": "formation",
-      "title": "Rencontres des Infirmiers 2027 · réforme infirmière",
-      "summary": "Première édition nationale le 2 février 2027 à Paris, consacrée à la mise en œuvre de la loi infirmière de juin 2025 (nouvelles compétences, consultation, prescription) ; places limitées, prise en charge possible par l'OPCO ou l'ANFH avec inscription de groupe par l'établissement.",
-      "source": "Niceo Event",
-      "url": "https://www.niceoevent.com/evenements/rencontres-infirmiers-2027"
+      "title": "Inscriptions ANDPC 2027 : ouverture et règles reconduites",
+      "summary": "Depuis le 9 décembre, les infirmiers peuvent s'inscrire aux sessions de DPC 2027 sur le site de l'ANDPC : forfaits inchangés, orientations prioritaires prorogées pour 2027 et actions publiées valables jusqu'au 31 décembre 2027, malgré l'article 33 du PLFSS 2027 qui prévoit la suppression de l'ANDPC.",
+      "source": "Formidéo Santé",
+      "url": "https://www.formideosante.fr/blog/inscriptions-andpc-2027"
     }
   ],
   "word": {
-    "field": "Réglementaire & rôle infirmier",
-    "term": "TROD (test rapide d'orientation diagnostique)",
-    "subtitle": "Un résultat en quelques minutes au doigt ou dans la gorge — mais une orientation, pas un diagnostic",
-    "definition": "Un TROD est un test réalisé au plus près du patient (sang capillaire, prélèvement oropharyngé ou nasal) qui donne en quelques minutes un résultat orientant le diagnostic — VIH, hépatites B et C, syphilis, angine à streptocoque A, grippe, Covid-19, VRS — sans remplacer l'analyse de biologie médicale qui, si besoin, le confirme.",
+    "field": "Clinique & pédiatrie",
+    "term": "Bronchiolite aiguë du nourrisson",
+    "subtitle": "Un virus de l'hiver, des bronches encombrées, et tout se joue sur le nez dégagé et la surveillance",
+    "definition": "La bronchiolite aiguë est une infection virale des petites voies respiratoires — le plus souvent due au VRS — qui touche le nourrisson de moins de 12 mois et associe, après une rhinite, toux, polypnée, signes de lutte et sibilants ou crépitants, avec un risque d'aggravation surtout dans les 48 premières heures.",
     "steps": [
       {
         "n": "1",
-        "h": "Préparer et informer",
-        "t": "vérifier l'indication, la date de péremption, la conservation du kit et l'absence de période fenêtre (exposition récente pour le VIH ou les hépatites) ; informer le patient de la nature du test et de ses limites et recueillir son consentement, avec une attention particulière à la confidentialité pour les dépistages VIH, VHB, VHC et syphilis."
+        "h": "Évaluer la gravité",
+        "t": "après désobstruction nasale et sur un enfant calme, mesurer fréquence respiratoire, SpO2, signes de lutte, apnées et part des biberons prise ; une SpO2 < 92 %, une FR > 70/min ou < 30/min, des pauses respiratoires ou une alimentation < 50 % des apports habituels signent une forme grave ; repérer les facteurs de vulnérabilité (âge < 2 mois, prématurité, cardiopathie)."
       },
       {
         "n": "2",
-        "h": "Réaliser selon la notice",
-        "t": "respecter strictement le mode opératoire du fabricant (volume de l'échantillon, réactif, temps de lecture chronométré) ; valider la bande contrôle avant toute interprétation et considérer un test sans contrôle comme invalide, à refaire ; appliquer les précautions standard et éliminer le matériel dans la filière DASRI."
+        "h": "Soigner l'essentiel",
+        "t": "lavages de nez au sérum physiologique répétés, surtout avant les repas, fractionnement de l'alimentation, couchage sur le dos à plat, oxygénothérapie si SpO2 < 92 % ; pas de kinésithérapie respiratoire de désencombrement, pas de bronchodilatateur, d'antitussif, de fluidifiant ni d'antibiotique systématique."
       },
       {
         "n": "3",
-        "h": "Rendre, orienter, tracer",
-        "t": "rendre le résultat en expliquant qu'un TROD positif doit être confirmé au laboratoire et qu'un négatif n'exclut pas une infection récente ; orienter vers le médecin ou le CeGIDD ; tracer patient, date, résultat et lot du dispositif — une obligation formelle pour les TROD listés par l'arrêté du 6 décembre 2026 à partir du 1er janvier 2027."
+        "h": "Surveiller et éduquer",
+        "t": "réévaluer régulièrement l'état respiratoire et l'hydratation ; apprendre aux parents le lavage de nez et les signes qui imposent d'appeler le 15 (cyanose autour de la bouche, pauses respiratoires, malaise, enfant qui dort tout le temps) ou de reconsulter (respiration accélérée, creusement du thorax, enfant qui boit moins) ; rappeler lavage des mains et éviction des lieux confinés."
       }
     ],
-    "retenir": "Un TROD oriente, il ne diagnostique pas : tout résultat positif se confirme par un test de laboratoire, et tout négatif s'interprète au regard de la date de la dernière exposition. ",
-    "sources": "Sources : Arrêté du 6 décembre 2026 (JORF n° 0287 du 9 décembre 2026), articles R. 5222-16 et R. 5222-17 du code de la santé publique · Arrêté du 1er août 2016 modifié fixant les conditions de réalisation des TROD · HAS, recommandations sur le dépistage de l'infection par le VIH."
+    "retenir": "La bronchiolite se soigne d'abord avec un nez dégagé, une alimentation fractionnée et une surveillance attentive : aucun médicament ne raccourcit l'épisode, mais savoir repérer l'aggravation, en particulier dans les 48 premières heures, change tout. ",
+    "sources": "Sources : HAS-CNPP, Prise en charge du 1er épisode de bronchiolite aiguë chez le nourrisson de moins de 12 mois (recommandation de bonne pratique, novembre 2019) · Santé publique France, bulletin de surveillance des infections respiratoires aiguës du 9 décembre 2026."
   }
 }

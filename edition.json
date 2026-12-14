@@ -1,83 +1,85 @@
 {
-  "dateLong": "Ven. 11 déc.",
+  "dateLong": "Lun. 14 déc.",
   "essentiel": [
-    { "text": "Un décret paru au JO du 10 décembre crée la " },
-    { "text": "Plateforme CNVS", "strong": true },
-    { "text": " de signalement des violences contre les soignants, tandis que l'" },
-    { "text": "ANSM", "strong": true },
-    { "text": " demande aux laboratoires de rendre certains médicaments détectables dans une boisson pour lutter contre la " },
-    { "text": "soumission chimique", "strong": true },
-    { "text": " et que la " },
-    { "text": "bronchiolite", "strong": true },
-    { "text": " entre en phase épidémique dans trois régions." }
+    { "text": "Un décret du 8 décembre fait évoluer le " },
+    { "text": "dossier médical partagé", "strong": true },
+    { "text": ", " },
+    { "text": "Air Liquide Santé France", "strong": true },
+    { "text": " rappelle des bouteilles d'oxygène médicinal dont le robinet peut altérer le débit, la " },
+    { "text": "HAS", "strong": true },
+    { "text": " ouvre le vaccin " },
+    { "text": "mNEXSPIKE", "strong": true },
+    { "text": " aux 30 ans et plus, et une thèse éclaire la hausse des " },
+    { "text": "abandons en IFSI", "strong": true },
+    { "text": "." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Décret n° 2026-1146 du 8 décembre 2026 portant création d'un traitement de données à caractère personnel dénommé « Plateforme de coordination nationale sur les violences en santé - Plateforme CNVS »",
-      "summary": "Publié au JORF n° 0288 du 10 décembre, ce décret encadre la plateforme qui succède à l'ONVS pour recueillir et orienter les signalements de violences faits par les professionnels de santé et produire des statistiques nationales ; ouverte d'abord aux libéraux ordinaux, elle doit s'étendre aux salariés et agents publics du sanitaire et du médico-social au 2e trimestre 2027.",
+      "title": "Décret n° 2026-1145 du 8 décembre 2026 relatif au dossier médical partagé et autorisant une catégorie de traitement de données comportant le numéro d'inscription au répertoire national d'identification des personnes physiques",
+      "summary": "Ce décret modifie les catégories de données contenues dans le DMP et la procédure de révision de la matrice d'habilitation des professionnels ; il précise aussi que le médecin du travail n'accède au dossier qu'avec l'accord du salarié.",
       "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222785"
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222748"
     },
     {
       "category": "alertes",
-      "title": "Des recommandations ANSM pour lutter contre la soumission chimique",
-      "summary": "Le 10 décembre, l'ANSM a invité les laboratoires à modifier couleur, goût, texture ou vitesse de dissolution des benzodiazépines — et désormais de certains antihistaminiques et antalgiques — pour trahir leur présence dans une boisson ; toute nouvelle demande d'AMM de benzodiazépine devra justifier l'absence de mesure de réduction du risque.",
+      "title": "Oxygène Médicinal Air Liquide Santé France 200 bar, gaz pour inhalation, en bouteille – Air Liquide Santé France",
+      "summary": "Publié le 11 décembre, ce rappel mené en accord avec l'ANSM vise certaines bouteilles des gammes Oyan et Oyan smart : un défaut qualité des robinets xO peut altérer le débit d'administration ; chaque établissement a reçu la liste des bouteilles concernées, récupérées jusque chez les patients si besoin.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/actualites/lansm-publie-des-recommandations-pour-reduire-le-risque-de-soumission-chimique"
+      "url": "https://ansm.sante.fr/informations-de-securite/oxygene-medicinal-air-liquide-sante-france-200-bar-gaz-pour-inhalation-en-bouteille-air-liquide-sante-france"
     },
     {
       "category": "science",
-      "title": "Infections postopératoires : entre recul des taux et angles morts",
-      "summary": "Le rapport national suisse ANQ/Swissnoso du 8 décembre montre des taux d'infection du site opératoire en baisse pour de nombreuses interventions, mais une tendance à la hausse après chirurgie rectale, césarienne et hystérectomie — 52,3 % des infections post-césarienne étant superficielles et près de 46 % des patientes infectées réhospitalisées.",
-      "source": "Medinside",
-      "url": "https://www.medinside.ch/fr/infections-postoperatoires-entre-recul-des-taux-et-angles-morts-20261209"
+      "title": "Un nouveau vaccin Moderna contre le Covid-19 validé par la HAS",
+      "summary": "Dans un avis adopté le 3 décembre et mis en ligne le 8, la HAS intègre le vaccin à ARNm mNEXSPIKE à la stratégie vaccinale pour les personnes éligibles de 30 ans et plus, au moins 3 mois après la dernière dose, mais ne le recommande pas pendant la grossesse faute de données suffisantes.",
+      "source": "Infirmiers.com",
+      "url": "https://www.infirmiers.com/profession-ide/un-nouveau-vaccin-moderna-contre-le-covid-19-valide-par-la-has"
     },
     {
       "category": "profession",
-      "title": "Présidentielle 2027, la FNI demande des engagements pour les soins à domicile",
-      "summary": "Le 10 décembre, la Fédération nationale des infirmiers a dévoilé onze propositions destinées aux candidats pour donner aux infirmières et infirmiers libéraux les moyens de continuer à soigner les patients à domicile, alors que s'ouvre le 17 décembre la négociation du 3e avenant à l'accord conventionnel des CPTS.",
-      "source": "FNI",
-      "url": "https://fni.fr/"
+      "title": "Abandons des étudiants infirmiers en cours de formation : « Il faut mieux les informer de la réalité du métier »",
+      "summary": "Formatrice en IFSI, Vanessa Pleven a soutenu le 9 novembre une thèse sur les étudiants qui quittent la formation, parfois à quelques semaines du diplôme, alors que les abandons ont progressé de 10 % en dix ans ; elle plaide pour une meilleure information sur le métier dès l'orientation.",
+      "source": "Ouest-France",
+      "url": "https://www.ouest-france.fr/education/orientation/abandons-des-etudiants-infirmiers-en-cours-de-formation-il-faut-mieux-les-informer-de-la-realite-du-metier-c89a34ea-e441-11f1-a3b1-0c6de532ce7d"
     },
     {
       "category": "technique",
-      "title": "Anses électrochirurgicales réutilisables – Olympus",
-      "summary": "Publié le 10 décembre, le rappel de lots R2637277 mené par Olympus à la connaissance de l'ANSM vise des anses électrochirurgicales réutilisables : pharmacies à usage intérieur et blocs/plateaux d'endoscopie doivent vérifier leurs stocks et suivre le courrier du fabricant.",
+      "title": "Moniteur-défibrillateur Corpuls3 – GS Elektromedizinische Geräte G. Stemple GmbH (corpuls)",
+      "summary": "Le 11 décembre, l'ANSM a relayé une nouvelle action de sécurité du fabricant (R2636983), après celle du 9 décembre (R2630097), à destination des pharmacies à usage intérieur et des services équipés de Corpuls3 : vérifier son parc et appliquer les consignes du courrier fabricant.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/anses-electrochirurgicales-reutilisables-olympus"
+      "url": "https://ansm.sante.fr/informations-de-securite/moniteur-defibrillateur-corpuls3-gs-elektromedizinische-gerate-g-stemple-gmbh-corpuls-1"
     },
     {
       "category": "formation",
-      "title": "Inscriptions ANDPC 2027 : ouverture et règles reconduites",
-      "summary": "Depuis le 9 décembre, les infirmiers peuvent s'inscrire aux sessions de DPC 2027 sur le site de l'ANDPC : forfaits inchangés, orientations prioritaires prorogées pour 2027 et actions publiées valables jusqu'au 31 décembre 2027, malgré l'article 33 du PLFSS 2027 qui prévoit la suppression de l'ANDPC.",
-      "source": "Formidéo Santé",
-      "url": "https://www.formideosante.fr/blog/inscriptions-andpc-2027"
+      "title": "61e congrès du CFPV – 17 au 19 mars 2027 – Paris",
+      "summary": "Le congrès du Collège français de pathologie vasculaire (CFPV), qui intéresse les infirmiers en plaies et ulcères, se tiendra du 17 au 19 mars 2027 à Paris ; la soumission des résumés est close, avec des résultats attendus mi-décembre, et l'inscription est fixée à 50 € pour les infirmiers.",
+      "source": "CFPV",
+      "url": "https://cfpv.fr/congres-2027/"
     }
   ],
   "word": {
-    "field": "Clinique & pédiatrie",
-    "term": "Bronchiolite aiguë du nourrisson",
-    "subtitle": "Un virus de l'hiver, des bronches encombrées, et tout se joue sur le nez dégagé et la surveillance",
-    "definition": "La bronchiolite aiguë est une infection virale des petites voies respiratoires — le plus souvent due au VRS — qui touche le nourrisson de moins de 12 mois et associe, après une rhinite, toux, polypnée, signes de lutte et sibilants ou crépitants, avec un risque d'aggravation surtout dans les 48 premières heures.",
+    "field": "Gestes & soins",
+    "term": "Gaz du sang artériel (gazométrie)",
+    "subtitle": "Une petite seringue d'artère qui dit tout de l'oxygène, du CO2 et de l'acidité",
+    "definition": "La gazométrie artérielle est l'analyse d'un prélèvement de sang artériel, le plus souvent par ponction de l'artère radiale, qui mesure pH, PaO2, PaCO2, bicarbonates (HCO3-), SaO2 et souvent lactates, pour évaluer l'oxygénation, la ventilation et l'équilibre acido-basique.",
     "steps": [
       {
         "n": "1",
-        "h": "Évaluer la gravité",
-        "t": "après désobstruction nasale et sur un enfant calme, mesurer fréquence respiratoire, SpO2, signes de lutte, apnées et part des biberons prise ; une SpO2 < 92 %, une FR > 70/min ou < 30/min, des pauses respiratoires ou une alimentation < 50 % des apports habituels signent une forme grave ; repérer les facteurs de vulnérabilité (âge < 2 mois, prématurité, cardiopathie)."
+        "h": "Préparer et ponctionner",
+        "t": "sur prescription médicale, noter le débit d'O2 ou les réglages de ventilation et la température ; vérifier anticoagulants et bilan d'hémostase ; réaliser un test d'Allen modifié avant une ponction radiale ; ponctionner avec une seringue héparinée dédiée, biseau vers le haut, à 30-45°, en laissant la seringue se remplir sous la pression artérielle."
       },
       {
         "n": "2",
-        "h": "Soigner l'essentiel",
-        "t": "lavages de nez au sérum physiologique répétés, surtout avant les repas, fractionnement de l'alimentation, couchage sur le dos à plat, oxygénothérapie si SpO2 < 92 % ; pas de kinésithérapie respiratoire de désencombrement, pas de bronchodilatateur, d'antitussif, de fluidifiant ni d'antibiotique systématique."
+        "h": "Comprimer et conditionner",
+        "t": "comprimer fermement le point de ponction au moins 5 minutes (10 minutes ou plus sous anticoagulant) puis contrôler l'absence d'hématome et le pouls d'aval ; chasser immédiatement les bulles d'air, boucher la seringue, homogénéiser par rotation et étiqueter avec les conditions d'O2."
       },
       {
         "n": "3",
-        "h": "Surveiller et éduquer",
-        "t": "réévaluer régulièrement l'état respiratoire et l'hydratation ; apprendre aux parents le lavage de nez et les signes qui imposent d'appeler le 15 (cyanose autour de la bouche, pauses respiratoires, malaise, enfant qui dort tout le temps) ou de reconsulter (respiration accélérée, creusement du thorax, enfant qui boit moins) ; rappeler lavage des mains et éviction des lieux confinés."
+        "h": "Acheminer et alerter",
+        "t": "faire analyser au plus vite, idéalement dans les 15 minutes ; transmettre sans attendre les valeurs anormales (repères adulte : pH 7,35-7,45, PaO2 80-100 mmHg en air ambiant, PaCO2 35-45 mmHg, HCO3- 22-26 mmol/L) et les rapprocher de la clinique et de la SpO2."
       }
     ],
-    "retenir": "La bronchiolite se soigne d'abord avec un nez dégagé, une alimentation fractionnée et une surveillance attentive : aucun médicament ne raccourcit l'épisode, mais savoir repérer l'aggravation, en particulier dans les 48 premières heures, change tout. ",
-    "sources": "Sources : HAS-CNPP, Prise en charge du 1er épisode de bronchiolite aiguë chez le nourrisson de moins de 12 mois (recommandation de bonne pratique, novembre 2019) · Santé publique France, bulletin de surveillance des infections respiratoires aiguës du 9 décembre 2026."
+    "retenir": "Un gaz du sang fiable tient à trois réflexes : connaître la FiO2 au moment du prélèvement, éliminer toute bulle d'air et faire analyser vite ; sans oublier une compression longue pour éviter l'hématome artériel. ",
+    "sources": "Sources : CLSI C46-A2, Blood Gas and pH Analysis and Related Measurements (recommandations pré-analytiques) · Code de la santé publique, actes infirmiers réalisés sur prescription médicale."
   }
 }

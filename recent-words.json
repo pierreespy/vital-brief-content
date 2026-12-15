@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Sepsis (score qSOFA)",
+      "date": "2026-12-15"
+    },
+    {
       "term": "Gaz du sang artériel (gazométrie)",
       "date": "2026-12-14"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Oxygénothérapie",
       "date": "2026-11-14"
-    },
-    {
-      "term": "Naloxone",
-      "date": "2026-11-13"
     }
   ]
 }

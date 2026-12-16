@@ -1,83 +1,85 @@
 {
-  "dateLong": "Mar. 15 déc.",
+  "dateLong": "Mer. 16 déc.",
   "essentiel": [
-    { "text": "L'État ouvre pour 2027 un " },
-    { "text": "concours sur titres de 50 infirmiers", "strong": true },
-    { "text": " à la Justice, l'" },
-    { "text": "oseltamivir Zentiva", "strong": true },
-    { "text": " passe à 15 % de remboursement en pleine épidémie de grippe, et en Suisse le " },
-    { "text": "Conseil des États", "strong": true },
-    { "text": " vote la semaine de " },
-    { "text": "45 heures", "strong": true },
-    { "text": " pour les infirmiers." }
+    { "text": "L'" },
+    { "text": "Institut Pasteur", "strong": true },
+    { "text": " et " },
+    { "text": "Santé publique France", "strong": true },
+    { "text": " prévoient une " },
+    { "text": "pression croissante de la grippe sur les hôpitaux", "strong": true },
+    { "text": " jusqu'aux fêtes, l'" },
+    { "text": "ANSM", "strong": true },
+    { "text": " relaie une action de sécurité sur la console de contre-pulsion " },
+    { "text": "Arrow AC3 Optimus", "strong": true },
+    { "text": ", et à Sherbrooke cinq soignants de nuit sont suspendus après un décès aux urgences psychiatriques." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Arrêté du 7 décembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours sur titres pour le recrutement dans le corps des infirmiers de l'État",
-      "summary": "Publié au JO du 9 décembre, l'arrêté ouvre 50 postes d'infirmiers de l'État au ministère de la Justice pour 2027 ; les inscriptions courent du 4 janvier au 4 février 2027, avec des épreuves orales d'admission prévues à partir du 5 avril.",
+      "title": "Arrêté du 14 décembre 2026 modifiant l'arrêté du 6 octobre 2016 limitant la pratique de l'acte de « Rétrécissement de l'orifice atrioventriculaire gauche par dispositif par voie veineuse transcutanée et voie transseptale » à certains établissements de santé",
+      "summary": "Publié au JO du 15 décembre après un avis de la HAS du 18 novembre, l'arrêté met à jour l'encadrement de cette réparation mitrale percutanée sous échographie transœsophagienne, réservée aux établissements remplissant les conditions de l'article L. 1151-1 du code de la santé publique.",
       "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/09/0287"
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253249"
     },
     {
       "category": "alertes",
-      "title": "OSELTAMIVIR ZENTIVA 75 mg : remboursable à 15 % à partir du 15 décembre 2026",
-      "summary": "Par décision de l'Uncam publiée au JO du 9 décembre, le générique de l'antiviral grippal passe dès aujourd'hui de 30 % à 15 % de remboursement, aligné sur Tamiflu et Ebilfumin, alors que dix régions métropolitaines sont en phase épidémique de grippe.",
+      "title": "Grippe : un impact croissant prévu sur les hôpitaux jusqu'à la fin d'année",
+      "summary": "Selon les modélisations de l'Institut Pasteur et de Santé publique France, le recours aux soins pour grippe devrait s'accentuer nettement dans les trois prochaines semaines, avec un pic probable fin décembre en Île-de-France et dans les Hauts-de-France et un impact potentiellement important à l'hôpital pendant les congés, sur fond de co-circulation grippe, Covid et bronchiolite.",
       "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38703-oseltamivir-zentiva-75-mg-remboursable-a-15-a-partir-du-15-decembre-2026.html"
+      "url": "https://www.vidal.fr/actualites/38719-grippe-un-impact-croissant-prevu-sur-les-hopitaux-jusqu-a-la-fin-d-annee.html"
     },
     {
       "category": "science",
-      "title": "Les nouvelles et nouveautés en santé et bien-être : la musique soulage la douleur… si elle plaît",
-      "summary": "Selon une étude de l'Université McGill publiée dans la revue Pain, c'est le plaisir musical ressenti qui porte l'effet antalgique : une musique « profonde » atténuait le caractère désagréable de la douleur, quand une musique stimulante l'accentuait — un argument pour personnaliser les approches non médicamenteuses.",
-      "source": "La Presse",
-      "url": "https://www.lapresse.ca/societe/sante/2026-12-13/en-bref/les-nouvelles-et-nouveautes-en-sante-et-bien-etre.php"
+      "title": "Myélome en rechute : l'association iberdomide-daratumumab-dexaméthasone double la survie sans progression",
+      "summary": "Présentée au congrès de l'ASH le 12 décembre et publiée simultanément dans The Lancet, l'analyse intermédiaire de l'essai de phase 3 EXCALIBER-RRMM montre que l'ajout de l'iberdomide, nouvel agent oral, au daratumumab et à la dexaméthasone double la survie sans progression des patients en rechute.",
+      "source": "Fréquence Médicale",
+      "url": "https://frequencemedicale.com/generaliste/actualites/15866-Myelome-en-rechute-l-association-iberdomide-daratumumab-dexamethasone-double-la-survie-sans-progression"
     },
     {
       "category": "profession",
-      "title": "Les Etats font passer les heures des infirmiers de 50 à 45 heures",
-      "summary": "Le 14 décembre, le Conseil des États suisse a approuvé par 35 voix contre 9 l'abaissement de la durée maximale de travail des infirmiers de 50 à 45 heures par semaine, volet de la mise en œuvre de l'initiative sur les soins infirmiers ; le Conseil national, qui l'avait rejeté en avril, doit revoter.",
-      "source": "RFJ",
-      "url": "https://www.rfj.ch/rfj/Actualite/Suisse/20261214-Les-Etats-font-passer-les-heures-des-infirmiers-de-50-a-45-heures.html"
+      "title": "Une patiente décédée aux urgences psychiatriques : 5 membres du personnel suspendus à l'Hôtel-Dieu de Sherbrooke",
+      "summary": "Après le décès d'une patiente dans la nuit du 10 au 11 décembre, Santé Québec a suspendu cinq membres de l'équipe de nuit (infirmières et préposés) et confié une enquête interne à un comité d'experts ; la police de Sherbrooke enquête à la demande du coroner, et la FIQ dénonce des débordements chroniques dans ce service.",
+      "source": "Noovo Info",
+      "url": "https://www.noovo.info/nouvelles/sante/article/une-patiente-decedee-aux-urgences-psychiatriques-5-membres-du-personnel-suspendus-a-lhotel-dieu-de-sherbrooke/"
     },
     {
       "category": "technique",
-      "title": "Séparateur de cellules et de plasma – Spectra Optia Apheresis System – Terumo BCT Inc",
-      "summary": "Le 11 décembre, l'ANSM a relayé une action de sécurité de Terumo BCT (R2636017) sur le séparateur d'aphérèse Spectra Optia, à destination des PUI et des établissements de santé : les services d'aphérèse et d'hémaphérèse doivent appliquer les consignes du courrier fabricant joint.",
+      "title": "Système de contre-pulsion par ballonnet intra-aortique Arrow AC3 Optimus – Teleflex",
+      "summary": "Le 11 décembre, l'ANSM a relayé une action de sécurité de Teleflex (R2637267) sur la console de contre-pulsion intra-aortique Arrow AC3 Optimus, à destination des établissements de santé : réanimations, USIC et blocs de cardiologie concernés doivent appliquer les consignes du courrier fabricant joint.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/separateur-de-cellules-et-de-plasma-spectra-optia-apheresis-system-terumo-bct-inc"
+      "url": "https://ansm.sante.fr/informations-de-securite/systeme-de-contre-pulsion-par-ballonnet-intra-aortique-arrow-ac3-optimus-teleflex"
     },
     {
       "category": "formation",
-      "title": "JFHOD 2027 – Palais des congrès de Paris",
-      "summary": "Les Journées francophones d'hépato-gastroentérologie et d'oncologie digestive (SNFGE / FMC-HGE) se tiendront du 11 au 14 mars 2027 à Paris sur le thème de l'éthique ; les inscriptions sont ouvertes, avec un tarif dédié aux infirmiers.",
-      "source": "FMC-HGE",
-      "url": "https://www.fmcgastro.org/agenda/jfhod-2027/"
+      "title": "37e Congrès national de la SF2H – Strasbourg 2027",
+      "summary": "Le congrès de la Société française d'hygiène hospitalière se tiendra du 2 au 4 juin 2027 au Palais des congrès de Strasbourg ; les inscriptions ouvrent en janvier, avec un tarif réduit de 220 € pour les correspondants en hygiène du Grand Est et de Bourgogne-Franche-Comté.",
+      "source": "SF2H",
+      "url": "https://www.sf2h.net/k-stock/data/strasbourg_2027/flyera4_sf2h_2027%5B92%5D.pdf"
     }
   ],
   "word": {
-    "field": "Urgences / vigilance",
-    "term": "Sepsis (score qSOFA)",
-    "subtitle": "Quand l'infection dérègle tout l'organisme : chaque heure compte",
-    "definition": "Le sepsis est une dysfonction d'organe menaçant le pronostic vital, causée par une réponse dérégulée de l'hôte à une infection (définition Sepsis-3, 2016) ; le score qSOFA (fréquence respiratoire ≥ 22/min, altération de la conscience, PAS ≤ 100 mmHg) repère au lit du patient l'adulte infecté à risque d'évolution grave dès 2 critères sur 3.",
+    "field": "Gestes & soins",
+    "term": "Extravasation",
+    "subtitle": "Quand la perfusion fuit hors de la veine : réagir tout de suite",
+    "definition": "L'extravasation est le passage accidentel, dans les tissus autour de la veine, d'un produit injecté par voie intraveineuse ; elle est dite grave lorsque le produit est vésicant (certaines chimiothérapies, noradrénaline, produits de contraste, solutés hyperosmolaires comme le calcium, le potassium concentré ou le glucose 30 %), avec un risque de nécrose cutanée.",
     "steps": [
       {
         "n": "1",
-        "h": "Repérer",
-        "t": "devant une infection suspectée, mesurer fréquence respiratoire, pression artérielle, conscience, SpO2, température et diurèse ; un qSOFA ≥ 2, des marbrures, un temps de recoloration allongé ou une oligurie imposent d'alerter immédiatement le médecin (le qSOFA seul ne suffit pas à écarter un sepsis)."
+        "h": "Prévenir et repérer",
+        "t": "choisir une veine de bon calibre, éviter les plis de flexion et le dos de la main pour les produits vésicants, vérifier le reflux veineux avant injection, puis surveiller régulièrement le point de ponction : douleur, brûlure, œdème, rougeur, pâleur, ralentissement du débit."
       },
       {
         "n": "2",
-        "h": "Agir dans l'heure",
-        "t": "sur prescription : lactates, hémocultures avant toute antibiothérapie, antibiotiques administrés au plus tard dans l'heure, remplissage par cristalloïdes (30 mL/kg si hypotension ou lactates ≥ 4 mmol/L), oxygène pour l'objectif de SpO2 prescrit ; poser deux voies veineuses périphériques de bon calibre."
+        "h": "Arrêter et aspirer",
+        "t": "stopper immédiatement la perfusion, laisser le cathéter en place, aspirer à la seringue le maximum de produit, puis retirer le cathéter, délimiter la zone au feutre, surélever le membre et prévenir le médecin ; appliquer le protocole du service (froid ou chaud selon le produit, antidote éventuel sur prescription)."
       },
       {
         "n": "3",
         "h": "Surveiller et tracer",
-        "t": "surveillance rapprochée de la PA (objectif de PAM ≥ 65 mmHg), de la conscience, de la FR et de la diurèse (sonde si prescrite), contrôler les lactates ; tracer les heures de prélèvement et de première dose d'antibiotique et transmettre toute aggravation (préparer un éventuel transfert en réanimation)."
+        "t": "photographier et réévaluer la zone (aspect, douleur, extension) à intervalles réguliers les jours suivants, tracer l'heure, le produit et le volume estimé, informer le patient et déclarer l'événement indésirable."
       }
     ],
-    "retenir": "Le sepsis est une urgence temps-dépendante : savoir le reconnaître (qSOFA, signes d'hypoperfusion), prélever les hémocultures avant l'antibiotique, puis administrer celui-ci dans l'heure et réévaluer sans relâche. ",
-    "sources": "Sources : Singer M. et al., Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA 2016 · Surviving Sepsis Campaign, recommandations internationales 2021."
+    "retenir": "Devant toute douleur ou tuméfaction au point de perfusion : on arrête, on aspire par le cathéter avant de le retirer, on alerte — la rapidité de la prise en charge conditionne le risque de nécrose. ",
+    "sources": "Sources : SF2H, prévention des infections liées aux cathéters périphériques (2019) · Infusion Nurses Society, Infusion Therapy Standards of Practice · OMEDIT, fiches de prise en charge des extravasations d'anticancéreux."
   }
 }

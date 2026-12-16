@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Extravasation",
+      "date": "2026-12-16"
+    },
+    {
       "term": "Sepsis (score qSOFA)",
       "date": "2026-12-15"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Déshydratation de la personne âgée",
       "date": "2026-11-15"
-    },
-    {
-      "term": "Oxygénothérapie",
-      "date": "2026-11-14"
     }
   ]
 }

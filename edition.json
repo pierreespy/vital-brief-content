@@ -1,85 +1,87 @@
 {
-  "dateLong": "Mer. 16 déc.",
+  "dateLong": "Jeu. 17 déc.",
   "essentiel": [
     { "text": "L'" },
-    { "text": "Institut Pasteur", "strong": true },
-    { "text": " et " },
-    { "text": "Santé publique France", "strong": true },
-    { "text": " prévoient une " },
-    { "text": "pression croissante de la grippe sur les hôpitaux", "strong": true },
-    { "text": " jusqu'aux fêtes, l'" },
+    { "text": "Anses", "strong": true },
+    { "text": " a détecté le gène de la " },
+    { "text": "toxine botulique B dans deux références de tortillas", "strong": true },
+    { "text": " retirées de la vente, la " },
+    { "text": "HAS", "strong": true },
+    { "text": " publie le troisième volet de ses recommandations sur la " },
+    { "text": "consultation préconceptionnelle", "strong": true },
+    { "text": ", et l'" },
     { "text": "ANSM", "strong": true },
-    { "text": " relaie une action de sécurité sur la console de contre-pulsion " },
-    { "text": "Arrow AC3 Optimus", "strong": true },
-    { "text": ", et à Sherbrooke cinq soignants de nuit sont suspendus après un décès aux urgences psychiatriques." }
+    { "text": " relaie une action de sécurité sur le " },
+    { "text": "pousse-seringue Micropump MP+", "strong": true },
+    { "text": "." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Arrêté du 14 décembre 2026 modifiant l'arrêté du 6 octobre 2016 limitant la pratique de l'acte de « Rétrécissement de l'orifice atrioventriculaire gauche par dispositif par voie veineuse transcutanée et voie transseptale » à certains établissements de santé",
-      "summary": "Publié au JO du 15 décembre après un avis de la HAS du 18 novembre, l'arrêté met à jour l'encadrement de cette réparation mitrale percutanée sous échographie transœsophagienne, réservée aux établissements remplissant les conditions de l'article L. 1151-1 du code de la santé publique.",
-      "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253249"
+      "title": "Santé sexuelle et reproductive : saisir les opportunités pour faciliter le dialogue",
+      "summary": "Le 15 décembre, la HAS a publié le troisième volet de ses recommandations sur la santé sexuelle et reproductive, consacré à la consultation préconceptionnelle : il remplace le document « Projet de grossesse » de 2010 et oriente chaque personne vers une consultation adaptée (préconceptionnelle, fertilité et santé globale, ou santé sexuelle et contraception) selon son projet.",
+      "source": "HAS",
+      "url": "https://www.has-sante.fr/jcms/p_4636431/fr/sante-sexuelle-et-reproductive-saisir-les-opportunites-pour-faciliter-le-dialogue"
     },
     {
       "category": "alertes",
-      "title": "Grippe : un impact croissant prévu sur les hôpitaux jusqu'à la fin d'année",
-      "summary": "Selon les modélisations de l'Institut Pasteur et de Santé publique France, le recours aux soins pour grippe devrait s'accentuer nettement dans les trois prochaines semaines, avec un pic probable fin décembre en Île-de-France et dans les Hauts-de-France et un impact potentiellement important à l'hôpital pendant les congés, sur fond de co-circulation grippe, Covid et bronchiolite.",
+      "title": "Forte suspicion de toxine botulique dans des tortillas : la vigilance est de mise",
+      "summary": "Le laboratoire national de référence de l'Anses a détecté le gène de la toxine botulique B dans des tortillas réfrigérées du fournisseur espagnol Palacios (Toque du Chef chez Lidl, tortillas patatas chorizo Auchan) ; les produits sont rappelés, la présence de la toxine est en cours de confirmation par le CNR des anaérobies et du botulisme, et aucun cas humain n'a été identifié à ce stade.",
       "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38719-grippe-un-impact-croissant-prevu-sur-les-hopitaux-jusqu-a-la-fin-d-annee.html"
+      "url": "https://www.vidal.fr/actualites/38720-forte-suspicion-de-toxine-botulique-dans-des-tortillas-la-vigilance-est-de-mise.html"
     },
     {
       "category": "science",
-      "title": "Myélome en rechute : l'association iberdomide-daratumumab-dexaméthasone double la survie sans progression",
-      "summary": "Présentée au congrès de l'ASH le 12 décembre et publiée simultanément dans The Lancet, l'analyse intermédiaire de l'essai de phase 3 EXCALIBER-RRMM montre que l'ajout de l'iberdomide, nouvel agent oral, au daratumumab et à la dexaméthasone double la survie sans progression des patients en rechute.",
-      "source": "Fréquence Médicale",
-      "url": "https://frequencemedicale.com/generaliste/actualites/15866-Myelome-en-rechute-l-association-iberdomide-daratumumab-dexamethasone-double-la-survie-sans-progression"
+      "title": "Analogues du GLP-1 : une utilisation de plus en plus fréquente dans l'obésité",
+      "summary": "L'étude en vie réelle DARWIN EU de l'Agence européenne du médicament, portant sur plus de 1,6 million de personnes ayant débuté un analogue du GLP-1 entre 2015 et 2025 dans 10 pays européens, montre que l'obésité est devenue le premier motif d'instauration dans plusieurs pays, chez des patients majoritairement féminins âgés en médiane de 52 à 63 ans.",
+      "source": "VIDAL",
+      "url": "https://www.vidal.fr/actualites/38675-analogues-du-glp-1-une-utilisation-de-plus-en-plus-frequente-dans-l-obesite.html"
     },
     {
       "category": "profession",
-      "title": "Une patiente décédée aux urgences psychiatriques : 5 membres du personnel suspendus à l'Hôtel-Dieu de Sherbrooke",
-      "summary": "Après le décès d'une patiente dans la nuit du 10 au 11 décembre, Santé Québec a suspendu cinq membres de l'équipe de nuit (infirmières et préposés) et confié une enquête interne à un comité d'experts ; la police de Sherbrooke enquête à la demande du coroner, et la FIQ dénonce des débordements chroniques dans ce service.",
-      "source": "Noovo Info",
-      "url": "https://www.noovo.info/nouvelles/sante/article/une-patiente-decedee-aux-urgences-psychiatriques-5-membres-du-personnel-suspendus-a-lhotel-dieu-de-sherbrooke/"
+      "title": "La Région Grand Est dénonce le désengagement de l'État dans le financement des formations infirmières",
+      "summary": "La Région reproche au gouvernement d'avoir retiré du budget 2027 les 105,7 millions d'euros prévus pour financer des places supplémentaires en IFSI, soit 14,4 millions d'euros en moins pour des places déjà ouvertes dans le Grand Est, et présente une motion en séance plénière pour réclamer le rétablissement des crédits.",
+      "source": "Radio Mélodie",
+      "url": "https://www.radiomelodie.com/a/flash/19728-la-region-grand-est-denonce-le-desengagement-de-letat-dans-le-financement-des-formations-infirmieres"
     },
     {
       "category": "technique",
-      "title": "Système de contre-pulsion par ballonnet intra-aortique Arrow AC3 Optimus – Teleflex",
-      "summary": "Le 11 décembre, l'ANSM a relayé une action de sécurité de Teleflex (R2637267) sur la console de contre-pulsion intra-aortique Arrow AC3 Optimus, à destination des établissements de santé : réanimations, USIC et blocs de cardiologie concernés doivent appliquer les consignes du courrier fabricant joint.",
+      "title": "Pousse-seringue Micropump MP+ – Micrel Medical Devices SA",
+      "summary": "Le 16 décembre, l'ANSM a relayé une action de sécurité de Micrel Medical Devices (réf. R2636984) sur le pousse-seringue Micropump MP+, utilisé notamment pour l'antibiothérapie et les immunoglobulines à domicile : pharmacies hospitalières, établissements et prestataires de santé à domicile doivent appliquer le courrier fabricant joint.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/systeme-de-contre-pulsion-par-ballonnet-intra-aortique-arrow-ac3-optimus-teleflex"
+      "url": "https://ansm.sante.fr/informations-de-securite/pousse-seringue-micropump-mp-micrel-medical-devices-sa"
     },
     {
       "category": "formation",
-      "title": "37e Congrès national de la SF2H – Strasbourg 2027",
-      "summary": "Le congrès de la Société française d'hygiène hospitalière se tiendra du 2 au 4 juin 2027 au Palais des congrès de Strasbourg ; les inscriptions ouvrent en janvier, avec un tarif réduit de 220 € pour les correspondants en hygiène du Grand Est et de Bourgogne-Franche-Comté.",
-      "source": "SF2H",
-      "url": "https://www.sf2h.net/k-stock/data/strasbourg_2027/flyera4_sf2h_2027%5B92%5D.pdf"
+      "title": "Congrès national de la SFAP – Montpellier 2027",
+      "summary": "Le congrès annuel de la Société française d'accompagnement et de soins palliatifs, rendez-vous majeur des équipes soignantes en soins palliatifs, se tiendra du 9 au 11 juin 2027 à Montpellier ; le programme et les modalités d'inscription sont présentés dans la plaquette du congrès.",
+      "source": "SFAP",
+      "url": "https://congres.sfap.org/sites/default/files/2026-07/SFAP%20triptyque%202027%20WEB.pdf"
     }
   ],
   "word": {
-    "field": "Gestes & soins",
-    "term": "Extravasation",
-    "subtitle": "Quand la perfusion fuit hors de la veine : réagir tout de suite",
-    "definition": "L'extravasation est le passage accidentel, dans les tissus autour de la veine, d'un produit injecté par voie intraveineuse ; elle est dite grave lorsque le produit est vésicant (certaines chimiothérapies, noradrénaline, produits de contraste, solutés hyperosmolaires comme le calcium, le potassium concentré ou le glucose 30 %), avec un risque de nécrose cutanée.",
+    "field": "Urgences & vigilance",
+    "term": "Hypoglycémie (protocole de resucrage)",
+    "subtitle": "Sueurs, tremblements, confusion chez un diabétique : on resucre d'abord",
+    "definition": "L'hypoglycémie est une glycémie inférieure à 0,70 g/L (3,9 mmol/L) chez une personne diabétique traitée par insuline, sulfamides ou glinides ; elle est dite sévère dès qu'elle nécessite l'aide d'un tiers, avec un risque de convulsions et de coma.",
     "steps": [
       {
         "n": "1",
-        "h": "Prévenir et repérer",
-        "t": "choisir une veine de bon calibre, éviter les plis de flexion et le dos de la main pour les produits vésicants, vérifier le reflux veineux avant injection, puis surveiller régulièrement le point de ponction : douleur, brûlure, œdème, rougeur, pâleur, ralentissement du débit."
+        "h": "Reconnaître",
+        "t": "signes adrénergiques (sueurs, tremblements, palpitations, faim, pâleur) puis neuroglucopéniques (troubles du comportement, confusion, troubles visuels, convulsions, coma) ; confirmer par une glycémie capillaire, sans retarder le resucrage si le doute persiste."
       },
       {
         "n": "2",
-        "h": "Arrêter et aspirer",
-        "t": "stopper immédiatement la perfusion, laisser le cathéter en place, aspirer à la seringue le maximum de produit, puis retirer le cathéter, délimiter la zone au feutre, surélever le membre et prévenir le médecin ; appliquer le protocole du service (froid ou chaud selon le produit, antidote éventuel sur prescription)."
+        "h": "Resucrer selon la conscience",
+        "t": "patient conscient qui avale : 15 g de sucres rapides (3 morceaux de sucre ou 150 mL de jus de fruits ou de soda non allégé), contrôle 15 min après et renouvellement si < 0,70 g/L, puis glucides lents si le repas est loin ; troubles de la conscience : rien per os, PLS, glucagon IM/SC ou nasal ou glucosé 30 % IV selon protocole, et appel du médecin."
       },
       {
         "n": "3",
-        "h": "Surveiller et tracer",
-        "t": "photographier et réévaluer la zone (aspect, douleur, extension) à intervalles réguliers les jours suivants, tracer l'heure, le produit et le volume estimé, informer le patient et déclarer l'événement indésirable."
+        "h": "Surveiller et comprendre",
+        "t": "recontrôler la glycémie jusqu'à stabilisation (surveillance prolongée sous sulfamides ou insuline lente, risque de récidive), rechercher la cause (repas sauté, effort, erreur de dose, insuffisance rénale), tracer l'épisode et renforcer l'éducation du patient."
       }
     ],
-    "retenir": "Devant toute douleur ou tuméfaction au point de perfusion : on arrête, on aspire par le cathéter avant de le retirer, on alerte — la rapidité de la prise en charge conditionne le risque de nécrose. ",
-    "sources": "Sources : SF2H, prévention des infections liées aux cathéters périphériques (2019) · Infusion Nurses Society, Infusion Therapy Standards of Practice · OMEDIT, fiches de prise en charge des extravasations d'anticancéreux."
+    "retenir": "Chez un diabétique, tout malaise est une hypoglycémie jusqu'à preuve du contraire : 15 g de sucre, contrôle à 15 minutes, et jamais de resucrage per os chez un patient qui ne peut pas avaler. ",
+    "sources": "Sources : Société francophone du diabète (SFD), prise de position sur les hypoglycémies · American Diabetes Association, Standards of Care in Diabetes · HAS, stratégie thérapeutique du diabète de type 2."
   }
 }

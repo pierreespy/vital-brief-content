@@ -1,87 +1,85 @@
 {
-  "dateLong": "Jeu. 17 déc.",
+  "dateLong": "Ven. 18 déc.",
   "essentiel": [
     { "text": "L'" },
-    { "text": "Anses", "strong": true },
-    { "text": " a détecté le gène de la " },
-    { "text": "toxine botulique B dans deux références de tortillas", "strong": true },
-    { "text": " retirées de la vente, la " },
-    { "text": "HAS", "strong": true },
-    { "text": " publie le troisième volet de ses recommandations sur la " },
-    { "text": "consultation préconceptionnelle", "strong": true },
-    { "text": ", et l'" },
     { "text": "ANSM", "strong": true },
-    { "text": " relaie une action de sécurité sur le " },
-    { "text": "pousse-seringue Micropump MP+", "strong": true },
+    { "text": " actualise son alerte sur les " },
+    { "text": "erreurs de voie d'administration de l'acide tranexamique injectable", "strong": true },
+    { "text": " (intrathécale au lieu d'IV), la " },
+    { "text": "chambre disciplinaire nationale de l'Ordre", "strong": true },
+    { "text": " confirme la radiation d'une infirmière pour mauvais traitement, et une étude du " },
+    { "text": "Global Burden of Disease", "strong": true },
+    { "text": " relie l'alimentation à " },
+    { "text": "14 % des décès mondiaux", "strong": true },
     { "text": "." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Santé sexuelle et reproductive : saisir les opportunités pour faciliter le dialogue",
-      "summary": "Le 15 décembre, la HAS a publié le troisième volet de ses recommandations sur la santé sexuelle et reproductive, consacré à la consultation préconceptionnelle : il remplace le document « Projet de grossesse » de 2010 et oriente chaque personne vers une consultation adaptée (préconceptionnelle, fertilité et santé globale, ou santé sexuelle et contraception) selon son projet.",
-      "source": "HAS",
-      "url": "https://www.has-sante.fr/jcms/p_4636431/fr/sante-sexuelle-et-reproductive-saisir-les-opportunites-pour-faciliter-le-dialogue"
+      "title": "Mauvais traitement : la radiation d'une infirmière confirmée",
+      "summary": "La chambre disciplinaire nationale de l'Ordre des infirmiers a rendu publiques le 17 décembre deux radiations, dont celle d'une infirmière d'une clinique de Meudon-la-Forêt qui avait enfermé un patient dans sa chambre toute une nuit en novembre 2025, l'autre visant une accusation calomnieuse.",
+      "source": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/mauvais-traitement-la-radiation-d-une-infirmiere-confirmee-440c18ae754278276c82243de5b25594"
     },
     {
       "category": "alertes",
-      "title": "Forte suspicion de toxine botulique dans des tortillas : la vigilance est de mise",
-      "summary": "Le laboratoire national de référence de l'Anses a détecté le gène de la toxine botulique B dans des tortillas réfrigérées du fournisseur espagnol Palacios (Toque du Chef chez Lidl, tortillas patatas chorizo Auchan) ; les produits sont rappelés, la présence de la toxine est en cours de confirmation par le CNR des anaérobies et du botulisme, et aucun cas humain n'a été identifié à ce stade.",
-      "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38720-forte-suspicion-de-toxine-botulique-dans-des-tortillas-la-vigilance-est-de-mise.html"
+      "title": "Acide tranexamique injectable (Exacyl et génériques) : effets indésirables graves, y compris mortels, dus à une administration intrathécale accidentelle",
+      "summary": "Actualisée le 17 décembre, l'information de sécurité de l'ANSM rappelle que la voie IV est la seule autorisée : étiqueter les seringues « IV exclusivement », stocker l'acide tranexamique à part des anesthésiques locaux (bupivacaïne, lévobupivacaïne, prilocaïne) et, en cas d'injection intrathécale accidentelle, appeler le service SOS ALR pour la conduite à tenir.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/informations-de-securite/medicaments-a-base-dacide-tranexamique-injectable-exacyl-et-ses-generiques-effets-indesirables-graves-y-compris-mortels-dus-a-une-administration-intrathecale-accidentelle-erreur-de-voie-dadministration"
     },
     {
       "category": "science",
-      "title": "Analogues du GLP-1 : une utilisation de plus en plus fréquente dans l'obésité",
-      "summary": "L'étude en vie réelle DARWIN EU de l'Agence européenne du médicament, portant sur plus de 1,6 million de personnes ayant débuté un analogue du GLP-1 entre 2015 et 2025 dans 10 pays européens, montre que l'obésité est devenue le premier motif d'instauration dans plusieurs pays, chez des patients majoritairement féminins âgés en médiane de 52 à 63 ans.",
-      "source": "VIDAL",
-      "url": "https://www.vidal.fr/actualites/38675-analogues-du-glp-1-une-utilisation-de-plus-en-plus-frequente-dans-l-obesite.html"
+      "title": "Une alimentation malsaine liée à 14 % des décès mondiaux en 2023",
+      "summary": "Selon une analyse du Global Burden of Disease 2023 publiée dans The Lancet Public Health, une mauvaise alimentation est associée à environ 7,34 millions de décès en 2023, la faible consommation de fruits arrivant en tête des facteurs de risque alimentaires.",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/17/une-alimentation-malsaine-liee-a-14-des-deces-mondiaux-en-2023"
     },
     {
       "category": "profession",
-      "title": "La Région Grand Est dénonce le désengagement de l'État dans le financement des formations infirmières",
-      "summary": "La Région reproche au gouvernement d'avoir retiré du budget 2027 les 105,7 millions d'euros prévus pour financer des places supplémentaires en IFSI, soit 14,4 millions d'euros en moins pour des places déjà ouvertes dans le Grand Est, et présente une motion en séance plénière pour réclamer le rétablissement des crédits.",
-      "source": "Radio Mélodie",
-      "url": "https://www.radiomelodie.com/a/flash/19728-la-region-grand-est-denonce-le-desengagement-de-letat-dans-le-financement-des-formations-infirmieres"
+      "title": "« On ne peut qu'être inquiet » : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
+      "summary": "Grippe, Covid et bronchiolite circulent activement à l'approche des fêtes : au CHU de Toulouse-Rangueil, neuf infirmiers sur douze étaient en arrêt maladie lundi et les urgences ont dû fermer partiellement, illustre le reportage de franceinfo.",
+      "source": "franceinfo",
+      "url": "https://franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html"
     },
     {
       "category": "technique",
-      "title": "Pousse-seringue Micropump MP+ – Micrel Medical Devices SA",
-      "summary": "Le 16 décembre, l'ANSM a relayé une action de sécurité de Micrel Medical Devices (réf. R2636984) sur le pousse-seringue Micropump MP+, utilisé notamment pour l'antibiothérapie et les immunoglobulines à domicile : pharmacies hospitalières, établissements et prestataires de santé à domicile doivent appliquer le courrier fabricant joint.",
+      "title": "LAP : logiciel d'aide à la prescription Diane – Bow Médical",
+      "summary": "Le 17 décembre, l'ANSM a relayé une information aux utilisateurs de Bow Médical sur son logiciel d'aide à la prescription Diane, utilisé en anesthésie et en réanimation pour la prescription et le plan d'administration : les services concernés doivent appliquer les consignes du courrier fabricant.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/pousse-seringue-micropump-mp-micrel-medical-devices-sa"
+      "url": "https://ansm.sante.fr/informations-de-securite/"
     },
     {
       "category": "formation",
-      "title": "Congrès national de la SFAP – Montpellier 2027",
-      "summary": "Le congrès annuel de la Société française d'accompagnement et de soins palliatifs, rendez-vous majeur des équipes soignantes en soins palliatifs, se tiendra du 9 au 11 juin 2027 à Montpellier ; le programme et les modalités d'inscription sont présentés dans la plaquette du congrès.",
-      "source": "SFAP",
-      "url": "https://congres.sfap.org/sites/default/files/2026-07/SFAP%20triptyque%202027%20WEB.pdf"
+      "title": "Congrès national d'anesthésie et de réanimation (SFAR) – Paris 2027",
+      "summary": "Le congrès annuel de la Société française d'anesthésie et de réanimation, ouvert aux médecins et aux paramédicaux (IADE, infirmiers de réanimation et de SSPI), réunit plus de 7 500 participants au Palais des Congrès de Paris ; l'édition 2027 est annoncée du 22 au 24 septembre.",
+      "source": "Paris je t'aime – Convention",
+      "url": "https://parisjetaime.com/convention/evenement/congres-national-anesthesie-et-reanimation-e1318"
     }
   ],
   "word": {
-    "field": "Urgences & vigilance",
-    "term": "Hypoglycémie (protocole de resucrage)",
-    "subtitle": "Sueurs, tremblements, confusion chez un diabétique : on resucre d'abord",
-    "definition": "L'hypoglycémie est une glycémie inférieure à 0,70 g/L (3,9 mmol/L) chez une personne diabétique traitée par insuline, sulfamides ou glinides ; elle est dite sévère dès qu'elle nécessite l'aide d'un tiers, avec un risque de convulsions et de coma.",
+    "field": "Pharmaco & sécurité",
+    "term": "Règle des 5 B",
+    "subtitle": "Bon patient, bon médicament, bonne dose, bonne voie, bon moment",
+    "definition": "La règle des 5 B est la check-list de sécurisation de l'administration médicamenteuse, promue par la HAS : avant chaque administration, l'infirmière vérifie qu'elle donne le Bon médicament, à la Bonne dose, par la Bonne voie, au Bon moment, au Bon patient.",
     "steps": [
       {
         "n": "1",
-        "h": "Reconnaître",
-        "t": "signes adrénergiques (sueurs, tremblements, palpitations, faim, pâleur) puis neuroglucopéniques (troubles du comportement, confusion, troubles visuels, convulsions, coma) ; confirmer par une glycémie capillaire, sans retarder le resucrage si le doute persiste."
+        "h": "Vérifier la prescription",
+        "t": "prescription écrite, datée, signée et lisible (molécule, dosage, forme, voie, posologie, durée) ; confronter au dossier (allergies, poids, fonction rénale) et interroger le prescripteur au moindre doute avant toute préparation."
       },
       {
         "n": "2",
-        "h": "Resucrer selon la conscience",
-        "t": "patient conscient qui avale : 15 g de sucres rapides (3 morceaux de sucre ou 150 mL de jus de fruits ou de soda non allégé), contrôle 15 min après et renouvellement si < 0,70 g/L, puis glucides lents si le repas est loin ; troubles de la conscience : rien per os, PLS, glucagon IM/SC ou nasal ou glucosé 30 % IV selon protocole, et appel du médecin."
+        "h": "Préparer sans interruption",
+        "t": "lire l'étiquette trois fois (au prélèvement, à la préparation, avant de jeter l'emballage), recalculer la dose, étiqueter immédiatement chaque seringue ou poche (nom, molécule, dose, voie) et isoler les médicaments à risque ou d'aspect semblable."
       },
       {
         "n": "3",
-        "h": "Surveiller et comprendre",
-        "t": "recontrôler la glycémie jusqu'à stabilisation (surveillance prolongée sous sulfamides ou insuline lente, risque de récidive), rechercher la cause (repas sauté, effort, erreur de dose, insuffisance rénale), tracer l'épisode et renforcer l'éducation du patient."
+        "h": "Administrer et tracer",
+        "t": "identifier le patient activement (lui faire dire nom, prénom, date de naissance, contrôler le bracelet), vérifier la voie juste avant l'injection, administrer à l'heure prévue, puis tracer en temps réel et surveiller l'efficacité et la tolérance."
       }
     ],
-    "retenir": "Chez un diabétique, tout malaise est une hypoglycémie jusqu'à preuve du contraire : 15 g de sucre, contrôle à 15 minutes, et jamais de resucrage per os chez un patient qui ne peut pas avaler. ",
-    "sources": "Sources : Société francophone du diabète (SFD), prise de position sur les hypoglycémies · American Diabetes Association, Standards of Care in Diabetes · HAS, stratégie thérapeutique du diabète de type 2."
+    "retenir": "Une seule case non cochée suffit à provoquer un événement indésirable grave : l'erreur de voie (comme l'acide tranexamique injecté en intrathécal) ou de patient reste évitable si les 5 B sont vérifiés à chaque administration, même en urgence. ",
+    "sources": "Sources : HAS, « Outils de sécurisation et d'auto-évaluation de l'administration des médicaments » · Arrêté du 6 avril 2011 relatif au management de la qualité de la prise en charge médicamenteuse · ANSM, information de sécurité acide tranexamique (actualisation du 17/12/2026)."
   }
 }

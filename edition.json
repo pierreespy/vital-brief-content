@@ -1,85 +1,87 @@
 {
-  "dateLong": "Ven. 18 déc.",
+  "dateLong": "Lun. 21 déc.",
   "essentiel": [
-    { "text": "L'" },
+    { "text": "Le " },
+    { "text": "SNPI", "strong": true },
+    { "text": " refuse que les infirmières portent seules l'" },
+    { "text": "aide à mourir", "strong": true },
+    { "text": ", l'" },
     { "text": "ANSM", "strong": true },
-    { "text": " actualise son alerte sur les " },
-    { "text": "erreurs de voie d'administration de l'acide tranexamique injectable", "strong": true },
-    { "text": " (intrathécale au lieu d'IV), la " },
-    { "text": "chambre disciplinaire nationale de l'Ordre", "strong": true },
-    { "text": " confirme la radiation d'une infirmière pour mauvais traitement, et une étude du " },
-    { "text": "Global Burden of Disease", "strong": true },
-    { "text": " relie l'alimentation à " },
-    { "text": "14 % des décès mondiaux", "strong": true },
-    { "text": "." }
+    { "text": " signale une rupture d'" },
+    { "text": "olanzapine 20 mg orodispersible", "strong": true },
+    { "text": " et une information sur les " },
+    { "text": "robinets 3 voies BD Connecta", "strong": true },
+    { "text": ", tandis que le " },
+    { "text": "pic de grippe", "strong": true },
+    { "text": " est attendu cette semaine et inquiète les soignants avant les fêtes." }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Mauvais traitement : la radiation d'une infirmière confirmée",
-      "summary": "La chambre disciplinaire nationale de l'Ordre des infirmiers a rendu publiques le 17 décembre deux radiations, dont celle d'une infirmière d'une clinique de Meudon-la-Forêt qui avait enfermé un patient dans sa chambre toute une nuit en novembre 2025, l'autre visant une accusation calomnieuse.",
-      "source": "Boursorama (AFP)",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/mauvais-traitement-la-radiation-d-une-infirmiere-confirmee-440c18ae754278276c82243de5b25594"
+      "title": "Aide à mourir : « les infirmiers ne doivent pas porter seuls le poids de la loi »",
+      "summary": "Alors que les textes d'application sont en préparation pour une mise en œuvre début 2027, le SNPI s'alarme des recommandations de la HAS du 18 novembre, qui prévoient qu'une infirmière présente lors d'une auto-administration puisse injecter une dose létale complémentaire, et réclame une clarification juridique, un volontariat sans ambiguïté et la prise en compte de cette activité dans les ratios.",
+      "source": "Santé Mentale",
+      "url": "https://www.santementale.fr/2026/12/aide-a-mourir-les-infirmiers-ne-doivent-pas-porter-seuls-le-poids-de-la-loi/"
     },
     {
       "category": "alertes",
-      "title": "Acide tranexamique injectable (Exacyl et génériques) : effets indésirables graves, y compris mortels, dus à une administration intrathécale accidentelle",
-      "summary": "Actualisée le 17 décembre, l'information de sécurité de l'ANSM rappelle que la voie IV est la seule autorisée : étiqueter les seringues « IV exclusivement », stocker l'acide tranexamique à part des anesthésiques locaux (bupivacaïne, lévobupivacaïne, prilocaïne) et, en cas d'injection intrathécale accidentelle, appeler le service SOS ALR pour la conduite à tenir.",
+      "title": "Rupture de stock d'olanzapine 20 mg orodispersible et tension sur Xarelto 1 mg/mL buvable",
+      "summary": "Dans sa mise à jour du 18 décembre, l'ANSM signale une rupture de l'olanzapine 20 mg en comprimé orodispersible et une tension d'approvisionnement sur le rivaroxaban pédiatrique Xarelto 1 mg/mL (granulés pour suspension buvable) : vérifier les alternatives avec la pharmacie avant toute substitution.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/medicaments-a-base-dacide-tranexamique-injectable-exacyl-et-ses-generiques-effets-indesirables-graves-y-compris-mortels-dus-a-une-administration-intrathecale-accidentelle-erreur-de-voie-dadministration"
+      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments"
     },
     {
       "category": "science",
-      "title": "Une alimentation malsaine liée à 14 % des décès mondiaux en 2023",
-      "summary": "Selon une analyse du Global Burden of Disease 2023 publiée dans The Lancet Public Health, une mauvaise alimentation est associée à environ 7,34 millions de décès en 2023, la faible consommation de fruits arrivant en tête des facteurs de risque alimentaires.",
-      "source": "Euronews",
-      "url": "https://fr.euronews.com/2026/12/17/une-alimentation-malsaine-liee-a-14-des-deces-mondiaux-en-2023"
+      "title": "Amlitelimab, anticorps anti-OX40L, en monothérapie dans la dermatite atopique modérée à sévère",
+      "summary": "The Lancet du 19 décembre publie l'essai de phase 3 de l'amlitelimab, un anticorps non déplétant ciblant le ligand d'OX40, en monothérapie chez des patients atteints de dermatite atopique modérée à sévère, aux côtés du premier essai chez l'humain de la CAR-T TriPRIL (BCMA/TACI) dans le myélome.",
+      "source": "The Lancet",
+      "url": "https://www.thelancet.com/journals/lancet/issue/current"
     },
     {
       "category": "profession",
-      "title": "« On ne peut qu'être inquiet » : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
-      "summary": "Grippe, Covid et bronchiolite circulent activement à l'approche des fêtes : au CHU de Toulouse-Rangueil, neuf infirmiers sur douze étaient en arrêt maladie lundi et les urgences ont dû fermer partiellement, illustre le reportage de franceinfo.",
-      "source": "franceinfo",
-      "url": "https://franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html"
+      "title": "« Il peut y avoir des drames » : des soignants du Pôle Vinci de Chambray inquiets des effectifs présents lors des fêtes",
+      "summary": "À Chambray-lès-Tours, des soignants dénoncent une baisse d'effectifs programmée pendant les fêtes, avec une infirmière pour six lits en soins intensifs, au moment où Santé publique France et l'Institut Pasteur situent le pic national de grippe dans la semaine du 21 au 27 décembre.",
+      "source": "ICI (France Bleu)",
+      "url": "https://ici.fr/centre-val-de-loire/indre-et-loire-37/chambray-les-tours/il-peut-y-avoir-des-drames-des-soignants-du-pole-vinci-de-chambray-inquiets-des-effectifs-presents-lors-des-fetes-6424850"
     },
     {
       "category": "technique",
-      "title": "LAP : logiciel d'aide à la prescription Diane – Bow Médical",
-      "summary": "Le 17 décembre, l'ANSM a relayé une information aux utilisateurs de Bow Médical sur son logiciel d'aide à la prescription Diane, utilisé en anesthésie et en réanimation pour la prescription et le plan d'administration : les services concernés doivent appliquer les consignes du courrier fabricant.",
+      "title": "Robinets d'arrêt 3 voies BD Connecta – BD Switzerland : information aux utilisateurs",
+      "summary": "L'ANSM a relayé le 18 décembre une information de Becton Dickinson sur ses robinets 3 voies BD Connecta, quelques jours après le rappel (R2634451) des références 394995 et 394997 avec tubulure de 16 cm : les services doivent vérifier leurs stocks et suivre le courrier fabricant.",
       "source": "ANSM",
       "url": "https://ansm.sante.fr/informations-de-securite/"
     },
     {
       "category": "formation",
-      "title": "Congrès national d'anesthésie et de réanimation (SFAR) – Paris 2027",
-      "summary": "Le congrès annuel de la Société française d'anesthésie et de réanimation, ouvert aux médecins et aux paramédicaux (IADE, infirmiers de réanimation et de SSPI), réunit plus de 7 500 participants au Palais des Congrès de Paris ; l'édition 2027 est annoncée du 22 au 24 septembre.",
-      "source": "Paris je t'aime – Convention",
-      "url": "https://parisjetaime.com/convention/evenement/congres-national-anesthesie-et-reanimation-e1318"
+      "title": "Congrès Urgences 2027 de la SFMU et Journée des infirmiers de l'urgence",
+      "summary": "Le congrès de la Société française de médecine d'urgence se tiendra du 2 au 4 juin 2027 au Palais des Congrès de Paris, précédé le 1er juin d'une journée dédiée aux infirmiers de l'urgence ; inscriptions sur place majorées de 20 % à partir du 16 mai.",
+      "source": "SFMU",
+      "url": "https://www.sfmu.org/fr/congres-et-formations"
     }
   ],
   "word": {
-    "field": "Pharmaco & sécurité",
-    "term": "Règle des 5 B",
-    "subtitle": "Bon patient, bon médicament, bonne dose, bonne voie, bon moment",
-    "definition": "La règle des 5 B est la check-list de sécurisation de l'administration médicamenteuse, promue par la HAS : avant chaque administration, l'infirmière vérifie qu'elle donne le Bon médicament, à la Bonne dose, par la Bonne voie, au Bon moment, au Bon patient.",
+    "field": "Urgences & sécurité des perfusions",
+    "term": "Embolie gazeuse",
+    "subtitle": "De l'air entré dans la circulation sanguine, qui bloque le flux",
+    "definition": "L'embolie gazeuse est l'obstruction de vaisseaux par des bulles d'air introduites dans la circulation, le plus souvent par voie veineuse lors de la manipulation, de la purge ou du retrait d'un cathéter central (robinet ouvert, ligne déconnectée, tubulure mal purgée).",
     "steps": [
       {
         "n": "1",
-        "h": "Vérifier la prescription",
-        "t": "prescription écrite, datée, signée et lisible (molécule, dosage, forme, voie, posologie, durée) ; confronter au dossier (allergies, poids, fonction rénale) et interroger le prescripteur au moindre doute avant toute préparation."
+        "h": "Prévenir à chaque manipulation",
+        "t": "purger intégralement les tubulures et prolongateurs, fermer les robinets 3 voies non utilisés et les obturer par un bouchon ou une valve, vérifier les connexions Luer-lock ; retirer un cathéter central patient allongé à plat ou tête basse, en expiration ou Valsalva, puis appliquer un pansement occlusif."
       },
       {
         "n": "2",
-        "h": "Préparer sans interruption",
-        "t": "lire l'étiquette trois fois (au prélèvement, à la préparation, avant de jeter l'emballage), recalculer la dose, étiqueter immédiatement chaque seringue ou poche (nom, molécule, dose, voie) et isoler les médicaments à risque ou d'aspect semblable."
+        "h": "Reconnaître les signes",
+        "t": "dyspnée brutale, douleur thoracique, toux, désaturation, tachycardie, hypotension voire arrêt cardiaque ; souffle « en roue de moulin » à l'auscultation, troubles neurologiques (confusion, déficit, convulsions) si l'air passe dans la circulation artérielle."
       },
       {
         "n": "3",
-        "h": "Administrer et tracer",
-        "t": "identifier le patient activement (lui faire dire nom, prénom, date de naissance, contrôler le bracelet), vérifier la voie juste avant l'injection, administrer à l'heure prévue, puis tracer en temps réel et surveiller l'efficacité et la tolérance."
+        "h": "Agir immédiatement",
+        "t": "clamper la ligne ou fermer le point d'entrée d'air, appeler l'équipe médicale, administrer de l'oxygène à haute concentration, placer le patient en décubitus latéral gauche tête basse en cas d'embolie veineuse, surveiller les constantes et préparer l'orientation vers une oxygénothérapie hyperbare."
       }
     ],
-    "retenir": "Une seule case non cochée suffit à provoquer un événement indésirable grave : l'erreur de voie (comme l'acide tranexamique injecté en intrathécal) ou de patient reste évitable si les 5 B sont vérifiés à chaque administration, même en urgence. ",
-    "sources": "Sources : HAS, « Outils de sécurisation et d'auto-évaluation de l'administration des médicaments » · Arrêté du 6 avril 2011 relatif au management de la qualité de la prise en charge médicamenteuse · ANSM, information de sécurité acide tranexamique (actualisation du 17/12/2026)."
+    "retenir": "Quelques millilitres d'air suffisent sur une voie centrale : un robinet 3 voies laissé ouvert ou une ligne mal purgée est une porte d'entrée évitable, d'où la vigilance sur le matériel et la traçabilité de chaque manipulation. ",
+    "sources": "Sources : SF2H, « Prévention des infections liées aux cathéters veineux centraux » · HAS, fiches de sécurité du patient · ANSM, information aux utilisateurs des robinets 3 voies BD Connecta (18/12/2026)."
   }
 }

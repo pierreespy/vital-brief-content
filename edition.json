@@ -1,87 +1,112 @@
 {
-  "dateLong": "Lun. 21 déc.",
+  "dateLong": "Mar. 22 déc.",
   "essentiel": [
-    { "text": "Le " },
-    { "text": "SNPI", "strong": true },
-    { "text": " refuse que les infirmières portent seules l'" },
-    { "text": "aide à mourir", "strong": true },
-    { "text": ", l'" },
-    { "text": "ANSM", "strong": true },
-    { "text": " signale une rupture d'" },
-    { "text": "olanzapine 20 mg orodispersible", "strong": true },
-    { "text": " et une information sur les " },
-    { "text": "robinets 3 voies BD Connecta", "strong": true },
-    { "text": ", tandis que le " },
-    { "text": "pic de grippe", "strong": true },
-    { "text": " est attendu cette semaine et inquiète les soignants avant les fêtes." }
+    {
+      "text": "L'expérience exigée pour exercer comme "
+    },
+    {
+      "text": "IPA",
+      "strong": true
+    },
+    {
+      "text": " passe de trois ans à "
+    },
+    {
+      "text": "six mois",
+      "strong": true
+    },
+    {
+      "text": ", des seringues italiennes de "
+    },
+    {
+      "text": "Capvaxive",
+      "strong": true
+    },
+    {
+      "text": " arrivent en officine pour pallier la tension d'approvisionnement, "
+    },
+    {
+      "text": "Cook Medical",
+      "strong": true
+    },
+    {
+      "text": " retire des lots de clips endoscopiques et l'"
+    },
+    {
+      "text": "ianalumab",
+      "strong": true
+    },
+    {
+      "text": " échoue en première ligne dans la thrombopénie immunologique."
+    }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Aide à mourir : « les infirmiers ne doivent pas porter seuls le poids de la loi »",
-      "summary": "Alors que les textes d'application sont en préparation pour une mise en œuvre début 2027, le SNPI s'alarme des recommandations de la HAS du 18 novembre, qui prévoient qu'une infirmière présente lors d'une auto-administration puisse injecter une dose létale complémentaire, et réclame une clarification juridique, un volontariat sans ambiguïté et la prise en compte de cette activité dans les ratios.",
-      "source": "Santé Mentale",
-      "url": "https://www.santementale.fr/2026/12/aide-a-mourir-les-infirmiers-ne-doivent-pas-porter-seuls-le-poids-de-la-loi/"
+      "title": "Décret n° 2026-1205 du 16 décembre 2026 relatif à la réduction de la durée minimale d'exercice préalable requise pour exercer comme infirmier en pratique avancée",
+      "summary": "Publié au JO du 18 décembre, le décret modifie l'article D. 4301-8 du code de la santé publique : la durée d'exercice préalable exigée pour exercer comme IPA passe de trois ans à six mois en équivalent temps plein, le diplôme d'État d'IPA et l'enregistrement restant obligatoires.",
+      "source": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279834"
     },
     {
       "category": "alertes",
-      "title": "Rupture de stock d'olanzapine 20 mg orodispersible et tension sur Xarelto 1 mg/mL buvable",
-      "summary": "Dans sa mise à jour du 18 décembre, l'ANSM signale une rupture de l'olanzapine 20 mg en comprimé orodispersible et une tension d'approvisionnement sur le rivaroxaban pédiatrique Xarelto 1 mg/mL (granulés pour suspension buvable) : vérifier les alternatives avec la pharmacie avant toute substitution.",
-      "source": "ANSM",
-      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments"
+      "title": "Capvaxive : des vaccins italiens arrivent en officine",
+      "summary": "Face à la tension d'approvisionnement sur ce vaccin pneumococcique, des seringues destinées à l'Italie (lot A011986, péremption 31 mai 2028) sont importées en ville à titre exceptionnel jusqu'en février 2027 ; la boîte contient deux aiguilles, et le laboratoire recommande d'utiliser la 25G bleue.",
+      "source": "Le Moniteur des pharmacies",
+      "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine"
     },
     {
       "category": "science",
-      "title": "Amlitelimab, anticorps anti-OX40L, en monothérapie dans la dermatite atopique modérée à sévère",
-      "summary": "The Lancet du 19 décembre publie l'essai de phase 3 de l'amlitelimab, un anticorps non déplétant ciblant le ligand d'OX40, en monothérapie chez des patients atteints de dermatite atopique modérée à sévère, aux côtés du premier essai chez l'humain de la CAR-T TriPRIL (BCMA/TACI) dans le myélome.",
-      "source": "The Lancet",
-      "url": "https://www.thelancet.com/journals/lancet/issue/current"
+      "title": "Échec d'un essai de phase III pour Novartis",
+      "summary": "Dans l'essai VAYHIT1, l'ianalumab ajouté aux corticoïdes en première ligne de la thrombopénie immunologique n'a pas atteint son critère principal, la réponse plaquettaire stable sans traitement à 12 mois : la tendance est favorable mais non significative, et le profil de sécurité reste conforme aux études précédentes.",
+      "source": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/echec-d-un-essai-de-phase-iii-pour-novartis-36f8ee7ca6171ec89d2fa2b6987963f9"
     },
     {
       "category": "profession",
-      "title": "« Il peut y avoir des drames » : des soignants du Pôle Vinci de Chambray inquiets des effectifs présents lors des fêtes",
-      "summary": "À Chambray-lès-Tours, des soignants dénoncent une baisse d'effectifs programmée pendant les fêtes, avec une infirmière pour six lits en soins intensifs, au moment où Santé publique France et l'Institut Pasteur situent le pic national de grippe dans la semaine du 21 au 27 décembre.",
-      "source": "ICI (France Bleu)",
-      "url": "https://ici.fr/centre-val-de-loire/indre-et-loire-37/chambray-les-tours/il-peut-y-avoir-des-drames-des-soignants-du-pole-vinci-de-chambray-inquiets-des-effectifs-presents-lors-des-fetes-6424850"
+      "title": "« On vit au rythme de nos bips » : aides-soignants, ambulanciers, infirmières… ils vont travailler pendant que les autres réveillonneront",
+      "summary": "À Pont-l'Abbé (Finistère), une quarantaine de professionnels des urgences et du Smur, dont des infirmiers, des aides-soignants et des ambulanciers, se préparent à travailler à Noël comme au jour de l'An : reportage auprès d'équipes pour qui il n'y a pas de jour férié.",
+      "source": "Ouest-France",
+      "url": "https://www.ouest-france.fr/societe/fetes/noel/on-vit-au-rythme-de-nos-bips-aides-soignants-ambulanciers-infirmieres-ils-vont-travailler-pendant-que-les-autres-reveillonneront-f025af06-f7a3-11f1-aaa2-a0a3a7f8bdc8"
     },
     {
       "category": "technique",
-      "title": "Robinets d'arrêt 3 voies BD Connecta – BD Switzerland : information aux utilisateurs",
-      "summary": "L'ANSM a relayé le 18 décembre une information de Becton Dickinson sur ses robinets 3 voies BD Connecta, quelques jours après le rappel (R2634451) des références 394995 et 394997 avec tubulure de 16 cm : les services doivent vérifier leurs stocks et suivre le courrier fabricant.",
+      "title": "Dispositif de pose endoscopique de clips Instinct Plus – Cook Medical",
+      "summary": "L'ANSM a relayé le 21 décembre un retrait de lots de ce dispositif de pose de clips, effectué par Cook Medical (rappel R2637887) et destiné aux pharmacies à usage intérieur : les services d'endoscopie doivent vérifier leurs stocks avec leur PUI.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/"
+      "url": "https://ansm.sante.fr/informations-de-securite/dispositif-de-pose-endoscopique-de-clips-instinct-plus-cook-medical"
     },
     {
       "category": "formation",
-      "title": "Congrès Urgences 2027 de la SFMU et Journée des infirmiers de l'urgence",
-      "summary": "Le congrès de la Société française de médecine d'urgence se tiendra du 2 au 4 juin 2027 au Palais des Congrès de Paris, précédé le 1er juin d'une journée dédiée aux infirmiers de l'urgence ; inscriptions sur place majorées de 20 % à partir du 16 mai.",
-      "source": "SFMU",
-      "url": "https://www.sfmu.org/fr/congres-et-formations"
+      "title": "Congrès de la Société Française de Pédiatrie – Marseille 2027",
+      "summary": "Le congrès annuel de la SFP se tiendra du 16 au 18 juin 2027 au Palais des congrès de Marseille – Parc Chanot ; les résumés sont à soumettre avant le 21 janvier 2027 et les inscriptions sont annoncées pour février.",
+      "source": "Société Française de Pédiatrie",
+      "url": "https://congres-sfpediatrie.com/"
     }
   ],
   "word": {
-    "field": "Urgences & sécurité des perfusions",
-    "term": "Embolie gazeuse",
-    "subtitle": "De l'air entré dans la circulation sanguine, qui bloque le flux",
-    "definition": "L'embolie gazeuse est l'obstruction de vaisseaux par des bulles d'air introduites dans la circulation, le plus souvent par voie veineuse lors de la manipulation, de la purge ou du retrait d'un cathéter central (robinet ouvert, ligne déconnectée, tubulure mal purgée).",
+    "field": "Vaccination & gestes de soins",
+    "term": "SIRVA (lésion de l'épaule liée à la vaccination)",
+    "subtitle": "Une épaule douloureuse et raide après un vaccin injecté au mauvais endroit",
+    "definition": "La SIRVA (Shoulder Injury Related to Vaccine Administration) est une atteinte de l'épaule, le plus souvent une bursite, provoquée par une injection faite dans la bourse sous-deltoïdienne ou les structures voisines au lieu du muscle deltoïde : c'est la technique qui est en cause, pas le vaccin lui-même.",
     "steps": [
       {
         "n": "1",
-        "h": "Prévenir à chaque manipulation",
-        "t": "purger intégralement les tubulures et prolongateurs, fermer les robinets 3 voies non utilisés et les obturer par un bouchon ou une valve, vérifier les connexions Luer-lock ; retirer un cathéter central patient allongé à plat ou tête basse, en expiration ou Valsalva, puis appliquer un pansement occlusif."
+        "h": "Repérer la zone sûre",
+        "t": "dégager toute l'épaule, patient assis et bras relâché ; palper l'acromion, descendre d'environ deux largeurs de doigt et viser le milieu du deltoïde, sans descendre sous le niveau du creux axillaire."
       },
       {
         "n": "2",
-        "h": "Reconnaître les signes",
-        "t": "dyspnée brutale, douleur thoracique, toux, désaturation, tachycardie, hypotension voire arrêt cardiaque ; souffle « en roue de moulin » à l'auscultation, troubles neurologiques (confusion, déficit, convulsions) si l'air passe dans la circulation artérielle."
+        "h": "Injecter dans le muscle",
+        "t": "piquer à 90°, avec une aiguille adaptée à la corpulence (25 mm en général chez l'adulte, plus longue en cas d'obésité) ; se placer à hauteur du patient aide à ne pas piquer trop haut."
       },
       {
         "n": "3",
-        "h": "Agir immédiatement",
-        "t": "clamper la ligne ou fermer le point d'entrée d'air, appeler l'équipe médicale, administrer de l'oxygène à haute concentration, placer le patient en décubitus latéral gauche tête basse en cas d'embolie veineuse, surveiller les constantes et préparer l'orientation vers une oxygénothérapie hyperbare."
+        "h": "Reconnaître et orienter",
+        "t": "une douleur vive débutant à l'injection ou peu après, qui persiste au-delà de quelques jours et limite les mouvements de l'épaule, n'est pas une réaction locale banale : orienter vers un médecin, tracer le site d'injection et déclarer l'événement en pharmacovigilance."
       }
     ],
-    "retenir": "Quelques millilitres d'air suffisent sur une voie centrale : un robinet 3 voies laissé ouvert ou une ligne mal purgée est une porte d'entrée évitable, d'où la vigilance sur le matériel et la traçabilité de chaque manipulation. ",
-    "sources": "Sources : SF2H, « Prévention des infections liées aux cathéters veineux centraux » · HAS, fiches de sécurité du patient · ANSM, information aux utilisateurs des robinets 3 voies BD Connecta (18/12/2026)."
+    "retenir": "Trop haut, on risque la bourse et l'articulation ; trop bas, le nerf radial. Deux doigts sous l'acromion, au milieu du deltoïde, à 90° : ce repérage de quelques secondes prévient une douleur qui peut durer des mois. ",
+    "sources": "Sources : CMAJ 2022;194(9):E361 (SIRVA) · Australian Immunisation Handbook, « Avoiding shoulder injury related to vaccine administration »."
   }
 }

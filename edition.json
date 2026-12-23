@@ -1,112 +1,112 @@
 {
-  "dateLong": "Mar. 22 déc.",
+  "dateLong": "Mer. 23 déc.",
   "essentiel": [
     {
-      "text": "L'expérience exigée pour exercer comme "
+      "text": "Le "
     },
     {
-      "text": "IPA",
+      "text": "SNPI",
       "strong": true
     },
     {
-      "text": " passe de trois ans à "
+      "text": " alerte sur la disparition des "
     },
     {
-      "text": "six mois",
+      "text": "215 millions d'euros",
       "strong": true
     },
     {
-      "text": ", des seringues italiennes de "
+      "text": " de soutien de l'État aux formations infirmières, un arrêté sur les médicaments remboursables visant l'avis rendu sur "
     },
     {
-      "text": "Capvaxive",
+      "text": "Kevzara",
       "strong": true
     },
     {
-      "text": " arrivent en officine pour pallier la tension d'approvisionnement, "
+      "text": " s'appliquera au 1er janvier, l'"
     },
     {
-      "text": "Cook Medical",
+      "text": "ANSM",
       "strong": true
     },
     {
-      "text": " retire des lots de clips endoscopiques et l'"
+      "text": " relaie le retrait de lots d'un spray nasal Physiologica et une revue juge encore fragiles les preuves de l'"
     },
     {
-      "text": "ianalumab",
+      "text": "IA",
       "strong": true
     },
     {
-      "text": " échoue en première ligne dans la thrombopénie immunologique."
+      "text": " pour repérer le sepsis aux urgences."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Décret n° 2026-1205 du 16 décembre 2026 relatif à la réduction de la durée minimale d'exercice préalable requise pour exercer comme infirmier en pratique avancée",
-      "summary": "Publié au JO du 18 décembre, le décret modifie l'article D. 4301-8 du code de la santé publique : la durée d'exercice préalable exigée pour exercer comme IPA passe de trois ans à six mois en équivalent temps plein, le diplôme d'État d'IPA et l'enregistrement restant obligatoires.",
+      "title": "Arrêté du 18 décembre 2026 modifiant la liste des spécialités pharmaceutiques remboursables aux assurés sociaux",
+      "summary": "Publié au JO du 22 décembre et applicable au 1er janvier 2027, l'arrêté vise l'avis de la commission de la transparence du 26 août 2026 sur Kevzara (sarilumab), avis favorable au remboursement dans la pseudopolyarthrite rhizomélique de l'adulte ; la liste exacte des présentations concernées figure en annexe.",
       "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279834"
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309547"
     },
     {
       "category": "alertes",
-      "title": "Capvaxive : des vaccins italiens arrivent en officine",
-      "summary": "Face à la tension d'approvisionnement sur ce vaccin pneumococcique, des seringues destinées à l'Italie (lot A011986, péremption 31 mai 2028) sont importées en ville à titre exceptionnel jusqu'en février 2027 ; la boîte contient deux aiguilles, et le laboratoire recommande d'utiliser la 25G bleue.",
-      "source": "Le Moniteur des pharmacies",
-      "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/capvaxive-des-vaccins-italiens-arrivent-en-officine"
+      "title": "Spray nasal – Physiologica Spray Hypertonique 100 ml – Gifrer Barbezat",
+      "summary": "L'ANSM a relayé le 21 décembre un retrait de lots de ce spray nasal, effectué par Gifrer Barbezat (rappel R2638996) et destiné aux pharmacies et aux grossistes : les lots concernés sont à vérifier dans l'avis de sécurité avant utilisation.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/informations-de-securite/spray-nasal-physiologica-spray-hypertonique-100-ml-gifrer-barbezat"
     },
     {
       "category": "science",
-      "title": "Échec d'un essai de phase III pour Novartis",
-      "summary": "Dans l'essai VAYHIT1, l'ianalumab ajouté aux corticoïdes en première ligne de la thrombopénie immunologique n'a pas atteint son critère principal, la réponse plaquettaire stable sans traitement à 12 mois : la tendance est favorable mais non significative, et le profil de sécurité reste conforme aux études précédentes.",
-      "source": "Boursorama",
-      "url": "https://www.boursorama.com/bourse/actualites/echec-d-un-essai-de-phase-iii-pour-novartis-36f8ee7ca6171ec89d2fa2b6987963f9"
+      "title": "Détection précoce du sepsis aux urgences et en préhospitalier par l'intelligence artificielle : une revue de la portée",
+      "summary": "Cette revue (en anglais) parue dans BMC Infectious Diseases montre que la plupart des modèles s'appuient sur des variables cliniques de routine, mais que deux études seulement utilisent des données préhospitalières et que peu ont testé l'intégration au travail réel ou l'effet sur le devenir des patients.",
+      "source": "BMC Infectious Diseases",
+      "url": "https://link.springer.com/article/10.1186/s12879-026-14857-4"
     },
     {
       "category": "profession",
-      "title": "« On vit au rythme de nos bips » : aides-soignants, ambulanciers, infirmières… ils vont travailler pendant que les autres réveillonneront",
-      "summary": "À Pont-l'Abbé (Finistère), une quarantaine de professionnels des urgences et du Smur, dont des infirmiers, des aides-soignants et des ambulanciers, se préparent à travailler à Noël comme au jour de l'An : reportage auprès d'équipes pour qui il n'y a pas de jour férié.",
-      "source": "Ouest-France",
-      "url": "https://www.ouest-france.fr/societe/fetes/noel/on-vit-au-rythme-de-nos-bips-aides-soignants-ambulanciers-infirmieres-ils-vont-travailler-pendant-que-les-autres-reveillonneront-f025af06-f7a3-11f1-aaa2-a0a3a7f8bdc8"
+      "title": "Budget 2027 : le SNPI alerte sur les fermetures de lits et la pénurie infirmière de 2030",
+      "summary": "Le syndicat dénonce la disparition, dans le budget 2027, du soutien de l'État aux formations infirmières (215 millions d'euros en 2026) : selon lui, les places supprimées en 2027 seront autant de professionnels manquants en 2030, et de nouvelles fermetures de lits sont à craindre.",
+      "source": "SNPI",
+      "url": "https://www.syndicat-infirmier.com/Budget-2027-le-SNPI-alerte-sur-les-fermetures-de-lits-et-la-penurie-infirmiere.html"
     },
     {
       "category": "technique",
-      "title": "Dispositif de pose endoscopique de clips Instinct Plus – Cook Medical",
-      "summary": "L'ANSM a relayé le 21 décembre un retrait de lots de ce dispositif de pose de clips, effectué par Cook Medical (rappel R2637887) et destiné aux pharmacies à usage intérieur : les services d'endoscopie doivent vérifier leurs stocks avec leur PUI.",
+      "title": "Laveur désinfecteur – Reawash – Kluge & Fielitz GmbH",
+      "summary": "L'ANSM a relayé le 21 décembre une action corrective de sécurité du fabricant sur ce laveur-désinfecteur (information R2636864), destinée aux pharmacies à usage intérieur et aux loueurs de matériel médical ; l'avis joint est une traduction provisoire, faute de version française officielle.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/dispositif-de-pose-endoscopique-de-clips-instinct-plus-cook-medical"
+      "url": "https://ansm.sante.fr/informations-de-securite/laveur-desinfecteur-reawash-kluge-fielitz-gmbh"
     },
     {
       "category": "formation",
-      "title": "Congrès de la Société Française de Pédiatrie – Marseille 2027",
-      "summary": "Le congrès annuel de la SFP se tiendra du 16 au 18 juin 2027 au Palais des congrès de Marseille – Parc Chanot ; les résumés sont à soumettre avant le 21 janvier 2027 et les inscriptions sont annoncées pour février.",
-      "source": "Société Française de Pédiatrie",
-      "url": "https://congres-sfpediatrie.com/"
+      "title": "Universités infirmières 2027 de la SFETD : la consultation de l'infirmière ressource douleur",
+      "summary": "Du 21 au 23 mars 2027 à Sainte-Foy-lès-Lyon, 14 heures de formation en immersion pour 36 infirmiers ressource douleur ; les candidatures, soumises à la commission infirmière de la SFETD, sont ouvertes jusqu'au 15 janvier 2027.",
+      "source": "MedCal",
+      "url": "https://medcal.fr/evenements/universites-infirmieres-2027-de-la-sfetd-la-consultation-de-l-infirmiere-ressource-douleur"
     }
   ],
   "word": {
-    "field": "Vaccination & gestes de soins",
-    "term": "SIRVA (lésion de l'épaule liée à la vaccination)",
-    "subtitle": "Une épaule douloureuse et raide après un vaccin injecté au mauvais endroit",
-    "definition": "La SIRVA (Shoulder Injury Related to Vaccine Administration) est une atteinte de l'épaule, le plus souvent une bursite, provoquée par une injection faite dans la bourse sous-deltoïdienne ou les structures voisines au lieu du muscle deltoïde : c'est la technique qui est en cause, pas le vaccin lui-même.",
+    "field": "Urgences & neurologie",
+    "term": "Hyperréflexie autonome (dysréflexie autonome)",
+    "subtitle": "Une poussée de tension brutale chez le blessé médullaire, souvent due à une vessie pleine",
+    "definition": "L'hyperréflexie autonome est une réaction sympathique excessive survenant chez une personne atteinte d'une lésion médullaire, habituellement au niveau T6 ou au-dessus, en réponse à une stimulation située sous la lésion (vessie distendue, fécalome, escarre…) : la pression artérielle s'élève brutalement, avec un risque d'AVC, de convulsions ou d'arrêt cardiaque.",
     "steps": [
       {
         "n": "1",
-        "h": "Repérer la zone sûre",
-        "t": "dégager toute l'épaule, patient assis et bras relâché ; palper l'acromion, descendre d'environ deux largeurs de doigt et viser le milieu du deltoïde, sans descendre sous le niveau du creux axillaire."
+        "h": "Reconnaître",
+        "t": "céphalée pulsatile, sueurs et rougeur au-dessus de la lésion, peau pâle et froide au-dessous, parfois bradycardie. Mesurer la pression artérielle et la comparer à la valeur habituelle, souvent basse chez le tétraplégique : une hausse de 20 à 40 mmHg suffit à alerter, même si le chiffre paraît « normal »."
       },
       {
         "n": "2",
-        "h": "Injecter dans le muscle",
-        "t": "piquer à 90°, avec une aiguille adaptée à la corpulence (25 mm en général chez l'adulte, plus longue en cas d'obésité) ; se placer à hauteur du patient aide à ne pas piquer trop haut."
+        "h": "Asseoir et alerter",
+        "t": "redresser le patient immédiatement, jambes abaissées si possible, desserrer vêtements, ceinture abdominale et bas de contention ; appeler le médecin et contrôler la pression artérielle toutes les 2 à 5 minutes."
       },
       {
         "n": "3",
-        "h": "Reconnaître et orienter",
-        "t": "une douleur vive débutant à l'injection ou peu après, qui persiste au-delà de quelques jours et limite les mouvements de l'épaule, n'est pas une réaction locale banale : orienter vers un médecin, tracer le site d'injection et déclarer l'événement en pharmacovigilance."
+        "h": "Chercher et lever la cause",
+        "t": "commencer par la vessie : sonde coudée, bouchée ou poche pleine, sinon globe à drainer selon prescription. Puis penser au fécalome et à la peau (escarre, pli, ongle incarné). Si la systolique reste à 150 mmHg ou plus, un antihypertenseur d'action rapide se discute sur prescription médicale."
       }
     ],
-    "retenir": "Trop haut, on risque la bourse et l'articulation ; trop bas, le nerf radial. Deux doigts sous l'acromion, au milieu du deltoïde, à 90° : ce repérage de quelques secondes prévient une douleur qui peut durer des mois. ",
-    "sources": "Sources : CMAJ 2022;194(9):E361 (SIRVA) · Australian Immunisation Handbook, « Avoiding shoulder injury related to vaccine administration »."
+    "retenir": "Blessé médullaire T6 ou au-dessus + mal de tête brutal = prendre la tension, asseoir, vérifier la sonde. C'est une urgence vitale, qui cède le plus souvent dès que la cause est levée ; surveiller ensuite la pression artérielle, car elle peut chuter ou remonter. ",
+    "sources": "Sources : Manuel MSD, « Dysréflexie végétative de la moelle épinière » · Queensland Spinal Cord Injuries Service, « Autonomic dysreflexia » · UAMS, « SCI Autonomic Dysreflexia » (2026)."
   }
 }

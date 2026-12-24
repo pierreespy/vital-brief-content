@@ -1,112 +1,112 @@
 {
-  "dateLong": "Mer. 23 déc.",
+  "dateLong": "Jeu. 24 déc.",
   "essentiel": [
     {
-      "text": "Le "
+      "text": "La "
     },
     {
-      "text": "SNPI",
+      "text": "HAS",
       "strong": true
     },
     {
-      "text": " alerte sur la disparition des "
-    },
-    {
-      "text": "215 millions d'euros",
-      "strong": true
-    },
-    {
-      "text": " de soutien de l'État aux formations infirmières, un arrêté sur les médicaments remboursables visant l'avis rendu sur "
-    },
-    {
-      "text": "Kevzara",
-      "strong": true
-    },
-    {
-      "text": " s'appliquera au 1er janvier, l'"
+      "text": " presse un laboratoire de demander l'accès précoce au Rasonque dans le cancer du pancréas, l'"
     },
     {
       "text": "ANSM",
       "strong": true
     },
     {
-      "text": " relaie le retrait de lots d'un spray nasal Physiologica et une revue juge encore fragiles les preuves de l'"
+      "text": " annonce le rappel de deux lots de "
     },
     {
-      "text": "IA",
+      "text": "fludrocortisone",
       "strong": true
     },
     {
-      "text": " pour repérer le sepsis aux urgences."
+      "text": " et une information sur des défibrillateurs implantables Biotronik, l'"
+    },
+    {
+      "text": "Inserm",
+      "strong": true
+    },
+    {
+      "text": " rappelle qu'aucun lien n'est établi entre vaccins contre la Covid-19 et maladie de Charcot, et environ "
+    },
+    {
+      "text": "25 000 infirmiers",
+      "strong": true
+    },
+    {
+      "text": " californiens ont fait grève pour encadrer l'IA."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Arrêté du 18 décembre 2026 modifiant la liste des spécialités pharmaceutiques remboursables aux assurés sociaux",
-      "summary": "Publié au JO du 22 décembre et applicable au 1er janvier 2027, l'arrêté vise l'avis de la commission de la transparence du 26 août 2026 sur Kevzara (sarilumab), avis favorable au remboursement dans la pseudopolyarthrite rhizomélique de l'adulte ; la liste exacte des présentations concernées figure en annexe.",
-      "source": "Légifrance",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309547"
+      "title": "Rasonque dans le cancer du pancréas : la HAS exhorte le laboratoire à demander au plus vite un accès précoce",
+      "summary": "Le 18 décembre, la HAS a demandé à Revolution Medicines de déposer sans délai une demande d'accès précoce pour le daraxonrasib dans le cancer du pancréas métastatique déjà traité ; si le dossier arrive rapidement, elle s'engage à rendre sa décision en janvier 2027.",
+      "source": "Le Quotidien du Médecin",
+      "url": "https://www.lequotidiendumedecin.fr/actu-medicale/rasonque-dans-le-cancer-du-pancreas-la-has-exhorte-le-laboratoire-demander-au-plus-vite-un-acces"
     },
     {
       "category": "alertes",
-      "title": "Spray nasal – Physiologica Spray Hypertonique 100 ml – Gifrer Barbezat",
-      "summary": "L'ANSM a relayé le 21 décembre un retrait de lots de ce spray nasal, effectué par Gifrer Barbezat (rappel R2638996) et destiné aux pharmacies et aux grossistes : les lots concernés sont à vérifier dans l'avis de sécurité avant utilisation.",
+      "title": "Fludrocortisone Acetlab 50 microgrammes, comprimé sécable – Laboratoire Mitem Pharma",
+      "summary": "Rappel, publié le 23 décembre, des lots M009 (exp. 06/2027) et M010 (exp. 09/2027) en officine et à l'hôpital : certains blisters sont mal scellés, ce qui peut altérer les comprimés. Aucun impact n'est attendu sur la disponibilité ni sur la continuité du traitement.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/spray-nasal-physiologica-spray-hypertonique-100-ml-gifrer-barbezat"
+      "url": "https://ansm.sante.fr/informations-de-securite/fludrocortisone-acetlab-50-microgrammes-comprime-secable-laboratoire-mitem-pharma"
     },
     {
       "category": "science",
-      "title": "Détection précoce du sepsis aux urgences et en préhospitalier par l'intelligence artificielle : une revue de la portée",
-      "summary": "Cette revue (en anglais) parue dans BMC Infectious Diseases montre que la plupart des modèles s'appuient sur des variables cliniques de routine, mais que deux études seulement utilisent des données préhospitalières et que peu ont testé l'intégration au travail réel ou l'effet sur le devenir des patients.",
-      "source": "BMC Infectious Diseases",
-      "url": "https://link.springer.com/article/10.1186/s12879-026-14857-4"
+      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
+      "summary": "L'Inserm répond à une rumeur : les données ne confirment pas une hausse mondiale de 30 % des cas depuis 2021, et l'enquête de pharmacovigilance française, qui a examiné 56 signalements, n'a relevé aucun signal suggérant un lien avec les vaccins Comirnaty et Spikevax.",
+      "source": "Inserm",
+      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/"
     },
     {
       "category": "profession",
-      "title": "Budget 2027 : le SNPI alerte sur les fermetures de lits et la pénurie infirmière de 2030",
-      "summary": "Le syndicat dénonce la disparition, dans le budget 2027, du soutien de l'État aux formations infirmières (215 millions d'euros en 2026) : selon lui, les places supprimées en 2027 seront autant de professionnels manquants en 2030, et de nouvelles fermetures de lits sont à craindre.",
-      "source": "SNPI",
-      "url": "https://www.syndicat-infirmier.com/Budget-2027-le-SNPI-alerte-sur-les-fermetures-de-lits-et-la-penurie-infirmiere.html"
+      "title": "Les infirmiers de Kaiser Permanente lancent une grève de 48 heures en Californie concernant l'IA",
+      "summary": "Environ 25 000 infirmiers ont cessé le travail les 21 et 22 décembre dans 22 établissements : leur syndicat veut des garanties écrites sur les données des patients, la responsabilité en cas d'erreur de l'IA et le droit de refuser un outil jugé dangereux ; Kaiser affirme que ces garanties existent déjà.",
+      "source": "Quartz",
+      "url": "https://fr.qz.com/kaiser-nurses-strike-california-ai-protections-122226"
     },
     {
       "category": "technique",
-      "title": "Laveur désinfecteur – Reawash – Kluge & Fielitz GmbH",
-      "summary": "L'ANSM a relayé le 21 décembre une action corrective de sécurité du fabricant sur ce laveur-désinfecteur (information R2636864), destinée aux pharmacies à usage intérieur et aux loueurs de matériel médical ; l'avis joint est une traduction provisoire, faute de version française officielle.",
+      "title": "Défibrillateurs implantables (DAI et DAI triple chambre) Acticor, Rivacor, Ilivia, Intica… – Biotronik",
+      "summary": "L'ANSM a publié le 22 décembre une information sur plusieurs gammes de défibrillateurs Biotronik : le fabricant recommande de privilégier la télésurveillance des patients concernés par ses alertes de 2021 et 2026. Le numéro de série à 8 chiffres permet de vérifier si un appareil est visé.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/laveur-desinfecteur-reawash-kluge-fielitz-gmbh"
+      "url": "https://ansm.sante.fr/informations-de-securite/defibrillateur-implantable-dai-et-dai-triple-chambre-acticor-7-rivacor-3-5-7-idova-iforia-ilesto-inventra-iperia-itrevia-ilivia-inlexa-intica-ilivia-neo-et-intica-neo-biotronik"
     },
     {
       "category": "formation",
-      "title": "Universités infirmières 2027 de la SFETD : la consultation de l'infirmière ressource douleur",
-      "summary": "Du 21 au 23 mars 2027 à Sainte-Foy-lès-Lyon, 14 heures de formation en immersion pour 36 infirmiers ressource douleur ; les candidatures, soumises à la commission infirmière de la SFETD, sont ouvertes jusqu'au 15 janvier 2027.",
-      "source": "MedCal",
-      "url": "https://medcal.fr/evenements/universites-infirmieres-2027-de-la-sfetd-la-consultation-de-l-infirmiere-ressource-douleur"
+      "title": "Journées francophones de chirurgie colorectale 2027 : la journée des infirmières",
+      "summary": "Le jeudi 25 mars 2027 à Bordeaux, une journée ouverte aux IDE et aux stomathérapeutes sur les stomies digestives dans les MICI et l'endométriose : préparation du patient, image corporelle et sexualité ; elle peut être suivie en formation continue.",
+      "source": "Bordeaux Colorectal Institute",
+      "url": "https://www.bordeaux-colorectal-institute.fr/sites/default/files/JFCCR%202027-Programme%20IDE-%2019102026.pdf"
     }
   ],
   "word": {
-    "field": "Urgences & neurologie",
-    "term": "Hyperréflexie autonome (dysréflexie autonome)",
-    "subtitle": "Une poussée de tension brutale chez le blessé médullaire, souvent due à une vessie pleine",
-    "definition": "L'hyperréflexie autonome est une réaction sympathique excessive survenant chez une personne atteinte d'une lésion médullaire, habituellement au niveau T6 ou au-dessus, en réponse à une stimulation située sous la lésion (vessie distendue, fécalome, escarre…) : la pression artérielle s'élève brutalement, avec un risque d'AVC, de convulsions ou d'arrêt cardiaque.",
+    "field": "Endocrinologie & pharmacologie",
+    "term": "Insuffisance surrénalienne aiguë (crise surrénalienne)",
+    "subtitle": "Quand le corps manque brutalement de cortisol, souvent à l'occasion d'une infection ou d'un arrêt de corticoïdes",
+    "definition": "L'insuffisance surrénalienne aiguë est un déficit brutal en cortisol, parfois associé à un déficit en aldostérone, qui peut conduire au collapsus : elle survient surtout chez un patient atteint d'insuffisance surrénalienne connue (maladie d'Addison, par exemple) ou sous corticoïdes au long cours, lors d'une infection, de vomissements, d'une chirurgie ou d'un arrêt du traitement.",
     "steps": [
       {
         "n": "1",
         "h": "Reconnaître",
-        "t": "céphalée pulsatile, sueurs et rougeur au-dessus de la lésion, peau pâle et froide au-dessous, parfois bradycardie. Mesurer la pression artérielle et la comparer à la valeur habituelle, souvent basse chez le tétraplégique : une hausse de 20 à 40 mmHg suffit à alerter, même si le chiffre paraît « normal »."
+        "t": "grande fatigue, nausées, vomissements, douleurs abdominales, hypotension, confusion, parfois fièvre. Le tableau peut mimer une gastro-entérite ou une urgence chirurgicale : rechercher une carte d'insuffisance surrénalienne et une corticothérapie récente. Mesurer pression artérielle, pouls, température, conscience et glycémie capillaire."
       },
       {
         "n": "2",
-        "h": "Asseoir et alerter",
-        "t": "redresser le patient immédiatement, jambes abaissées si possible, desserrer vêtements, ceinture abdominale et bas de contention ; appeler le médecin et contrôler la pression artérielle toutes les 2 à 5 minutes."
+        "h": "Alerter et traiter sans attendre",
+        "t": "appeler le médecin, ou le 15 hors de l'hôpital. Sur prescription ou protocole : chez l'adulte, hydrocortisone 100 mg en IV ou en IM, puis remplissage par sérum salé isotonique. Le bilan (ionogramme, glycémie, cortisol) est prélevé si possible avant l'injection, sans jamais la retarder."
       },
       {
         "n": "3",
-        "h": "Chercher et lever la cause",
-        "t": "commencer par la vessie : sonde coudée, bouchée ou poche pleine, sinon globe à drainer selon prescription. Puis penser au fécalome et à la peau (escarre, pli, ongle incarné). Si la systolique reste à 150 mmHg ou plus, un antihypertenseur d'action rapide se discute sur prescription médicale."
+        "h": "Surveiller et prévenir",
+        "t": "suivre pression artérielle, conscience, diurèse, glycémie et ionogramme (hyponatrémie, hyperkaliémie avec risque de troubles du rythme : ECG). À distance, vérifier que le patient sait augmenter sa dose d'hydrocortisone en cas de fièvre selon son plan, qu'il porte sa carte et dispose d'un kit d'hydrocortisone injectable."
       }
     ],
-    "retenir": "Blessé médullaire T6 ou au-dessus + mal de tête brutal = prendre la tension, asseoir, vérifier la sonde. C'est une urgence vitale, qui cède le plus souvent dès que la cause est levée ; surveiller ensuite la pression artérielle, car elle peut chuter ou remonter. ",
-    "sources": "Sources : Manuel MSD, « Dysréflexie végétative de la moelle épinière » · Queensland Spinal Cord Injuries Service, « Autonomic dysreflexia » · UAMS, « SCI Autonomic Dysreflexia » (2026)."
+    "retenir": "Patient sous corticoïdes ou insuffisant surrénalien + vomissements ou hypotension = penser à la crise surrénalienne. L'hydrocortisone injectable passe avant les résultats du bilan, et un traitement substitutif ne s'arrête jamais brutalement. ",
+    "sources": "Sources : Society for Endocrinology, « Adrenal crisis » · Centre de référence des maladies rares de la surrénale, fiche conseils médecin · Manuel MSD, « Insuffisance surrénalienne primitive (maladie d'Addison) »."
   }
 }

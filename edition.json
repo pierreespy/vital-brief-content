@@ -1,112 +1,119 @@
 {
-  "dateLong": "Jeu. 24 déc.",
+  "dateLong": "Ven. 25 déc.",
   "essentiel": [
     {
       "text": "La "
+    },
+    {
+      "text": "grippe",
+      "strong": true
+    },
+    {
+      "text": " est désormais épidémique dans toutes les régions de l'Hexagone selon "
+    },
+    {
+      "text": "Santé publique France",
+      "strong": true
+    },
+    {
+      "text": ", la "
     },
     {
       "text": "HAS",
       "strong": true
     },
     {
-      "text": " presse un laboratoire de demander l'accès précoce au Rasonque dans le cancer du pancréas, l'"
+      "text": " a rendu un avis sur un projet de décret concernant les "
+    },
+    {
+      "text": "infirmiers et les IPA",
+      "strong": true
+    },
+    {
+      "text": ", l'"
     },
     {
       "text": "ANSM",
       "strong": true
     },
     {
-      "text": " annonce le rappel de deux lots de "
+      "text": " signale deux actions de sécurité sur le défibrillateur Lifepak 35, et le "
     },
     {
-      "text": "fludrocortisone",
+      "text": "SNPI",
       "strong": true
     },
     {
-      "text": " et une information sur des défibrillateurs implantables Biotronik, l'"
-    },
-    {
-      "text": "Inserm",
-      "strong": true
-    },
-    {
-      "text": " rappelle qu'aucun lien n'est établi entre vaccins contre la Covid-19 et maladie de Charcot, et environ "
-    },
-    {
-      "text": "25 000 infirmiers",
-      "strong": true
-    },
-    {
-      "text": " californiens ont fait grève pour encadrer l'IA."
+      "text": " salue les soignants mobilisés pendant les fêtes."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Rasonque dans le cancer du pancréas : la HAS exhorte le laboratoire à demander au plus vite un accès précoce",
-      "summary": "Le 18 décembre, la HAS a demandé à Revolution Medicines de déposer sans délai une demande d'accès précoce pour le daraxonrasib dans le cancer du pancréas métastatique déjà traité ; si le dossier arrive rapidement, elle s'engage à rendre sa décision en janvier 2027.",
-      "source": "Le Quotidien du Médecin",
-      "url": "https://www.lequotidiendumedecin.fr/actu-medicale/rasonque-dans-le-cancer-du-pancreas-la-has-exhorte-le-laboratoire-demander-au-plus-vite-un-acces"
+      "title": "Avis n° 2026.0090/AC/SBP du 17 décembre 2026 relatif au projet de décret portant diverses mesures relatives aux professions d'infirmiers diplômés d'État, d'infirmiers en pratique avancée et de masseurs-kinésithérapeutes",
+      "summary": "La HAS a mis en ligne le 18 décembre son avis sur ce projet de décret, ainsi qu'un second avis (n° 2026.0085/AC/SED) sur la liste des dispositifs médicaux de soutien à l'allaitement que les infirmières puéricultrices pourront prescrire.",
+      "source": "HAS",
+      "url": "https://www.has-sante.fr/jcms/r_1486352/fr/la-has-bulletin-officiel-avis-du-college-portlet-colonne-accueil"
     },
     {
       "category": "alertes",
-      "title": "Fludrocortisone Acetlab 50 microgrammes, comprimé sécable – Laboratoire Mitem Pharma",
-      "summary": "Rappel, publié le 23 décembre, des lots M009 (exp. 06/2027) et M010 (exp. 09/2027) en officine et à l'hôpital : certains blisters sont mal scellés, ce qui peut altérer les comprimés. Aucun impact n'est attendu sur la disponibilité ni sur la continuité du traitement.",
-      "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/fludrocortisone-acetlab-50-microgrammes-comprime-secable-laboratoire-mitem-pharma"
+      "title": "Infections respiratoires aiguës (grippe, bronchiolite, Covid-19). Bulletin du 23 décembre 2026",
+      "summary": "En semaine 51 (14 au 20 décembre), la Corse est passée en épidémie de grippe : toutes les régions de l'Hexagone sont désormais touchées. Le recours aux soins pour grippe devrait encore augmenter dans les deux prochaines semaines, en ville comme à l'hôpital.",
+      "source": "Santé publique France",
+      "url": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261223.pdf"
     },
     {
       "category": "science",
-      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
-      "summary": "L'Inserm répond à une rumeur : les données ne confirment pas une hausse mondiale de 30 % des cas depuis 2021, et l'enquête de pharmacovigilance française, qui a examiné 56 signalements, n'a relevé aucun signal suggérant un lien avec les vaccins Comirnaty et Spikevax.",
-      "source": "Inserm",
-      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/"
+      "title": "Vieillissement en bonne santé : l'écart entre pays atteint 35 ans, selon une étude du Lancet Public Health",
+      "summary": "Publiée le 22 décembre, l'analyse porte sur 140 maladies liées à l'âge dans 204 pays et territoires : l'écart entre les pays les mieux et les moins bien classés est passé de 25,4 ans en 1990 à 35,4 ans en 2023. Dans 196 d'entre eux, les femmes atteignent plus tard que les hommes la charge de maladie moyenne d'une personne de 65 ans, avec 6,1 ans de décalage en moyenne (article en anglais).",
+      "source": "EurekAlert!",
+      "url": "https://www.eurekalert.org/news-releases/1157065"
     },
     {
       "category": "profession",
-      "title": "Les infirmiers de Kaiser Permanente lancent une grève de 48 heures en Californie concernant l'IA",
-      "summary": "Environ 25 000 infirmiers ont cessé le travail les 21 et 22 décembre dans 22 établissements : leur syndicat veut des garanties écrites sur les données des patients, la responsabilité en cas d'erreur de l'IA et le droit de refuser un outil jugé dangereux ; Kaiser affirme que ces garanties existent déjà.",
-      "source": "Quartz",
-      "url": "https://fr.qz.com/kaiser-nurses-strike-california-ai-protections-122226"
+      "title": "Quand les familles fêtent Noël, les soignants veillent sur nos proches",
+      "summary": "Dans un message du 24 décembre, le SNPI remercie les infirmières en poste pendant les fêtes à l'hôpital, en clinique, en EHPAD et à domicile, ainsi que leurs proches, et demande que prendre soin des soignants soit une priorité toute l'année.",
+      "source": "SNPI",
+      "url": "https://www.syndicat-infirmier.com/Quand-les-familles-fetent-Noel-les-soignants-veillent-sur-nos-proches.html"
     },
     {
       "category": "technique",
-      "title": "Défibrillateurs implantables (DAI et DAI triple chambre) Acticor, Rivacor, Ilivia, Intica… – Biotronik",
-      "summary": "L'ANSM a publié le 22 décembre une information sur plusieurs gammes de défibrillateurs Biotronik : le fabricant recommande de privilégier la télésurveillance des patients concernés par ses alertes de 2021 et 2026. Le numéro de série à 8 chiffres permet de vérifier si un appareil est visé.",
+      "title": "Moniteur défibrillateur – Lifepak 35 – Stryker / Physio-Control, Inc.",
+      "summary": "L'ANSM a publié le 22 décembre une information sur deux actions de sécurité (R2634628 et R2634630) : un même utilisateur peut être concerné par un ou deux dysfonctionnements. Les courriers du fabricant, à consulter dans les services équipés, sont téléchargeables sur la fiche.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/defibrillateur-implantable-dai-et-dai-triple-chambre-acticor-7-rivacor-3-5-7-idova-iforia-ilesto-inventra-iperia-itrevia-ilivia-inlexa-intica-ilivia-neo-et-intica-neo-biotronik"
+      "url": "https://ansm.sante.fr/informations-de-securite/moniteur-defibrillateur-lifepak-35-stryker-physio-control-inc"
     },
     {
       "category": "formation",
-      "title": "Journées francophones de chirurgie colorectale 2027 : la journée des infirmières",
-      "summary": "Le jeudi 25 mars 2027 à Bordeaux, une journée ouverte aux IDE et aux stomathérapeutes sur les stomies digestives dans les MICI et l'endométriose : préparation du patient, image corporelle et sexualité ; elle peut être suivie en formation continue.",
-      "source": "Bordeaux Colorectal Institute",
-      "url": "https://www.bordeaux-colorectal-institute.fr/sites/default/files/JFCCR%202027-Programme%20IDE-%2019102026.pdf"
+      "title": "JEF 2027 : les infirmiers de santé au travail se donnent rendez-vous à Paris",
+      "summary": "Les 16es journées du Groupement des infirmiers de santé au travail (GIT) se tiendront du 13 au 15 octobre 2027 à Paris, l'année des 40 ans de l'association, avec notamment une réflexion sur le rôle de l'infirmier face à la souffrance au travail.",
+      "source": "Infirmiers.com",
+      "url": "https://www.infirmiers.com/profession-ide/jef-2027-les-infirmiers-de-sante-au-travail-se-donnent-rendez-vous-paris"
     }
   ],
   "word": {
-    "field": "Endocrinologie & pharmacologie",
-    "term": "Insuffisance surrénalienne aiguë (crise surrénalienne)",
-    "subtitle": "Quand le corps manque brutalement de cortisol, souvent à l'occasion d'une infection ou d'un arrêt de corticoïdes",
-    "definition": "L'insuffisance surrénalienne aiguë est un déficit brutal en cortisol, parfois associé à un déficit en aldostérone, qui peut conduire au collapsus : elle survient surtout chez un patient atteint d'insuffisance surrénalienne connue (maladie d'Addison, par exemple) ou sous corticoïdes au long cours, lors d'une infection, de vomissements, d'une chirurgie ou d'un arrêt du traitement.",
+    "field": "Urologie & urgences",
+    "term": "Rétention aiguë d'urine (globe vésical)",
+    "subtitle": "Quand la vessie est pleine mais que le patient ne peut plus uriner",
+    "definition": "La rétention aiguë d'urine est l'impossibilité brutale et le plus souvent douloureuse d'uriner malgré une vessie pleine (globe vésical) : c'est une urgence qui impose un drainage rapide. Parmi les causes fréquentes figurent l'hypertrophie bénigne de la prostate, le fécalome, le caillotage vésical, une infection, une anesthésie ou certains médicaments (anticholinergiques, opioïdes).",
     "steps": [
       {
         "n": "1",
         "h": "Reconnaître",
-        "t": "grande fatigue, nausées, vomissements, douleurs abdominales, hypotension, confusion, parfois fièvre. Le tableau peut mimer une gastro-entérite ou une urgence chirurgicale : rechercher une carte d'insuffisance surrénalienne et une corticothérapie récente. Mesurer pression artérielle, pouls, température, conscience et glycémie capillaire."
+        "t": "envie d'uriner impérieuse, douleur et voussure sus-pubiennes, absence de miction. Chez la personne âgée ou confuse, une agitation ou des fuites par regorgement peuvent être les seuls signes. Confirmer au moindre doute par bladder scan, et rechercher fièvre, hématurie, traumatisme du bassin et traitement anticoagulant."
       },
       {
         "n": "2",
-        "h": "Alerter et traiter sans attendre",
-        "t": "appeler le médecin, ou le 15 hors de l'hôpital. Sur prescription ou protocole : chez l'adulte, hydrocortisone 100 mg en IV ou en IM, puis remplissage par sérum salé isotonique. Le bilan (ionogramme, glycémie, cortisol) est prélevé si possible avant l'injection, sans jamais la retarder."
+        "h": "Alerter et drainer",
+        "t": "prévenir le médecin, puis préparer le sondage vésical prescrit, en système clos et avec une asepsie rigoureuse. Ne pas sonder sans avis médical en cas de traumatisme du bassin ou de l'urètre, de sténose connue ou de suspicion de prostatite, et ne jamais forcer. Le cathéter sus-pubien, posé par le médecin, est l'alternative."
       },
       {
         "n": "3",
-        "h": "Surveiller et prévenir",
-        "t": "suivre pression artérielle, conscience, diurèse, glycémie et ionogramme (hyponatrémie, hyperkaliémie avec risque de troubles du rythme : ECG). À distance, vérifier que le patient sait augmenter sa dose d'hydrocortisone en cas de fièvre selon son plan, qu'il porte sa carte et dispose d'un kit d'hydrocortisone injectable."
+        "h": "Surveiller",
+        "t": "noter l'heure et le volume évacué, l'aspect des urines (hématurie), la douleur, la pression artérielle et le pouls. Suivre la diurèse de près : au-delà de 200 mL/h pendant 2 heures ou de 3 L/24 h, alerter, car un syndrome de levée d'obstacle expose à la déshydratation et aux troubles ioniques."
       }
     ],
-    "retenir": "Patient sous corticoïdes ou insuffisant surrénalien + vomissements ou hypotension = penser à la crise surrénalienne. L'hydrocortisone injectable passe avant les résultats du bilan, et un traitement substitutif ne s'arrête jamais brutalement. ",
-    "sources": "Sources : Society for Endocrinology, « Adrenal crisis » · Centre de référence des maladies rares de la surrénale, fiche conseils médecin · Manuel MSD, « Insuffisance surrénalienne primitive (maladie d'Addison) »."
+    "retenir": "Patient âgé agité ou qui n'urine plus = penser au globe et sortir le bladder scan. Après le drainage, la surveillance continue : volume évacué, couleur des urines et diurèse horaire selon la prescription. ",
+    "sources": "Sources : Association française d'urologie, référentiel du Collège, « Rétention aiguë d'urine » (item 347) · RecoMédicales, « Rétention aiguë d'urines » (2025) · Manuel MSD, « Rétention urinaire »."
   }
 }

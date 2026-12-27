@@ -1,112 +1,119 @@
 {
-  "dateLong": "Sam. 26 déc.",
+  "dateLong": "Dim. 27 déc.",
   "essentiel": [
     {
-      "text": "Un "
-    },
-    {
-      "text": "décret",
-      "strong": true
-    },
-    {
-      "text": " en vigueur depuis le 24 décembre élargit les profils de médecins pouvant prescrire les médicaments à "
-    },
-    {
-      "text": "prescription réservée",
-      "strong": true
-    },
-    {
-      "text": ", l'"
+      "text": "L'"
     },
     {
       "text": "ANSM",
       "strong": true
     },
     {
-      "text": " annonce le rappel de deux lots de "
+      "text": " classe six nouvelles substances, dont l'"
     },
     {
-      "text": "Zolsketil",
+      "text": "orforglipron",
       "strong": true
     },
     {
-      "text": " dans les établissements de santé, et une étude de l'"
+      "text": ", sur la "
     },
     {
-      "text": "université de Leeds",
+      "text": "liste I",
       "strong": true
     },
     {
-      "text": " se veut rassurante sur le sport intensif et la fibrillation atriale chez l'homme."
+      "text": ", un retrait de lots vise le test de grossesse "
+    },
+    {
+      "text": "Nadal hCG",
+      "strong": true
+    },
+    {
+      "text": " dans les pharmacies hospitalières et les laboratoires, et les soignants des urgences de "
+    },
+    {
+      "text": "Saint-Lô",
+      "strong": true
+    },
+    {
+      "text": ", en grève depuis le 8 décembre, veulent poursuivre leur mobilisation après leur rencontre avec l'"
+    },
+    {
+      "text": "ARS",
+      "strong": true
+    },
+    {
+      "text": "."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Prescription réservée : de nouvelles compétences à vérifier à l'officine",
-      "summary": "Le décret n° 2026-1230 du 21 décembre 2026 (JO du 23), en vigueur depuis le 24 décembre, ouvre les médicaments à prescription réservée à quatre profils de médecins, dont ceux ayant validé une option ou une formation spécialisée transversale (FST). Les restrictions propres à chaque médicament demeurent.",
-      "source": "Le Moniteur des pharmacies",
-      "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/prescription-reservee-de-nouvelles-competences-a-verifier-a-lofficine"
+      "title": "Décision du 22/12/2026 – Inscription sur les listes I et II des substances vénéneuses définies à l'article L. 5132-6 du code de la santé publique",
+      "summary": "L'ANSM inscrit six substances sur la liste I, quelle que soit leur forme : baxdrostat, daraxonrasib, linérixibat, navépégritide, orforglipron et sintilimab. Les médicaments de liste I ne sont délivrés que sur ordonnance.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/actualites/decision-du-22-12-2026-inscription-sur-les-listes-i-et-ii-des-substances-veneneuses-definies-a-larticle-l-5132-6-du-code-de-la-sante-publique"
     },
     {
       "category": "alertes",
-      "title": "Zolsketil Pegylated Liposomal 2 mg/mL, dispersion à diluer pour perfusion – Laboratoire Accord Healthcare France SAS",
-      "summary": "Rappel publié le 23 décembre dans les établissements de santé : les lots H2600503 et H2600506 (péremption 07/2027, flacons de 25 mL) de cette doxorubicine liposomale présentent des impuretés hors spécifications. Aucun signal de sécurité lié à ce défaut n'a été identifié à ce jour.",
+      "title": "Biochimie – Test rapide Nadal hCG Pregnancy Test – Nal Von Minden",
+      "summary": "Rappel publié le 23 décembre (R2639279) à destination des pharmacies à usage intérieur et des laboratoires de biologie médicale : le fabricant retire des lots de ce test rapide de grossesse. Lots concernés à vérifier dans le courrier joint à la fiche.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/zolsketil-pegylated-liposomal-2-mg-ml-dispersion-a-diluer-pour-perfusion-laboratoire-accord-healthcare-france-sas"
+      "url": "https://ansm.sante.fr/informations-de-securite/biochimie-test-rapide-nadal-hcg-pregnancy-test-nal-von-minden"
     },
     {
       "category": "science",
-      "title": "Le sport intensif ne serait pas une cause de fibrillation atriale chez l'homme, selon une étude de Leeds",
-      "summary": "Chez 858 hommes sans antécédent de fibrillation atriale, suivis environ trois ans par moniteur cardiaque implanté, 27 % ont développé l'arythmie, sans lien avec l'exercice intensif. La moitié des athlètes touchés avaient des symptômes, contre un non-athlète sur vingt (JACC: Advances, article en anglais).",
-      "source": "EurekAlert!",
-      "url": "https://www.eurekalert.org/news-releases/1157135"
+      "title": "Des équipes infirmières mènent plus de 60 projets pour transformer leur environnement de travail",
+      "summary": "Aux États-Unis, 64 équipes infirmières ont mené leur projet à terme : près de 60 % ont progressé sur les six critères de qualité de l'environnement de travail. Bilan publié dans Critical Care Nurse, la revue de l'association qui pilote le programme ; données sans preuve de causalité (article en anglais).",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html"
     },
     {
       "category": "profession",
-      "title": "« Elle fait presque partie de la famille » : infirmière libérale, elle sillonne la campagne pour prendre soin des patients",
-      "summary": "Portrait, publié le 22 décembre, d'une infirmière libérale de 40 ans installée à Cossé-le-Vivien (Mayenne), qui parcourt depuis 2016 les routes de campagne pour soigner ses patients à domicile.",
-      "source": "Ouest-France",
-      "url": "https://www.ouest-france.fr/pays-de-la-loire/cosse-le-vivien-53230/elle-fait-presque-partie-de-la-famille-infirmiere-liberale-elle-sillonne-la-campagne-pour-prendre-soin-des-patients-9bcfcb44-eda3-11f1-a537-0ce2713191ee"
+      "title": "Grève aux urgences de Saint-Lô : le collectif « déçu » à l'issue d'une rencontre avec l'ARS, veut continuer à se mobiliser",
+      "summary": "En grève depuis le 8 décembre, les soignants des urgences de l'hôpital Mémorial de Saint-Lô (Manche) demandent un poste d'infirmier et un poste d'aide-soignant de plus la nuit. Reçus le 22 décembre par l'ARS Normandie, ils comptent poursuivre le mouvement.",
+      "source": "ICI",
+      "url": "https://www.ici.fr/normandie/manche-50/saint-lo/greve-aux-urgences-de-saint-lo-le-collectif-decu-a-l-issue-d-une-rencontre-avec-l-ars-veut-continuer-a-se-mobiliser-7944237"
     },
     {
       "category": "technique",
-      "title": "Moniteur de surveillance (accessoire) – Module HemoSphere Stream – Edwards Lifesciences LLC",
-      "summary": "L'ANSM a publié le 22 décembre une information sur une action de sécurité du fabricant (R2639570), destinée aux établissements de santé. Le courrier adressé aux utilisateurs est à consulter sur la fiche dans les services équipés.",
+      "title": "EEG (électrode) – Microdeep Depth Electrode – Dixi Medical",
+      "summary": "L'ANSM a publié le 23 décembre une information sur une action de sécurité du fabricant (R2639773), destinée aux établissements de santé utilisant ces électrodes intracérébrales d'exploration de l'épilepsie. Le courrier adressé aux utilisateurs est à consulter sur la fiche.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/moniteur-de-surveillance-accessoire-module-hemosphere-stream-edwards-lifesciences-llc"
+      "url": "https://ansm.sante.fr/informations-de-securite/eeg-electrode-microdeep-depth-electrode-dixi-medical"
     },
     {
       "category": "formation",
-      "title": "30es Rencontres infirmières en oncologie (RIO) – Paris 2027",
-      "summary": "L'Association française des infirmiers de cancérologie (AFIC) donne rendez-vous le samedi 20 mars 2027 à la Maison de la Chimie, sur le thème « Le soin infirmier en cancérologie en mouvement », avec deux nouveaux prix, IMPACT et IMPULSION, pour la recherche et l'innovation infirmières.",
-      "source": "AFIC",
-      "url": "https://afic-association.org/rio/"
+      "title": "À vos agendas : le Congrès Réanimation revient en 2027 !",
+      "summary": "La Société de réanimation de langue française (SRLF) donne rendez-vous du 9 au 11 juin 2027 au Palais des Congrès de Paris. L'appel à communications, ouvert aux infirmiers, court jusqu'au 17 février 2027.",
+      "source": "SRLF",
+      "url": "https://www.srlf.org/article/vos-agendas-congres-reanimation-revient-2027"
     }
   ],
   "word": {
-    "field": "Gestes & soins",
-    "term": "Chambre à cathéter implantable (CCI)",
-    "subtitle": "Un accès veineux central caché sous la peau, pour les traitements longs",
-    "definition": "La chambre à cathéter implantable (CCI, souvent appelée PAC ou Port-a-Cath) est un petit boîtier placé sous la peau et relié à un cathéter veineux central. On y accède en piquant à travers la peau avec une aiguille de Huber, pour administrer chimiothérapies, nutrition parentérale, antibiotiques ou transfusions en préservant les veines périphériques.",
+    "field": "Pharmaco & vigilance",
+    "term": "Chlorure de potassium injectable (KCl)",
+    "subtitle": "Un médicament courant, mais mortel s'il est injecté sans dilution",
+    "definition": "Le chlorure de potassium (KCl) injectable concentré corrige les hypokaliémies sévères, ou celles pour lesquelles la voie orale est impossible. Injecté pur ou trop vite, il peut provoquer un arrêt cardiaque : l'erreur d'administration du KCl figure parmi les « événements qui ne devraient jamais arriver » (never events).",
     "steps": [
       {
         "n": "1",
-        "h": "Piquer",
-        "t": "sur prescription, patient installé en décubitus dorsal, avec une asepsie rigoureuse (masque pour le soignant et le patient, antisepsie, gants stériles). Repérer et maintenir le boîtier, puis introduire perpendiculairement une aiguille de Huber sécurisée jusqu'au fond de la chambre. Varier le point de ponction."
+        "h": "Préparer",
+        "t": "sur prescription précisant la dose en grammes de KCl, le volume de dilution, la voie et le débit. Toujours diluer l'ampoule, sans dépasser 4 g/L de KCl chez l'adulte, ou utiliser une poche prédiluée. Préparer sans interruption, homogénéiser, étiqueter et faire réaliser un double contrôle."
       },
       {
         "n": "2",
-        "h": "Vérifier et rincer",
-        "t": "contrôler le reflux sanguin et l'injection sans douleur ni résistance avant toute administration. Utiliser une seringue d'au moins 10 mL, car les plus petites exercent une pression trop forte. Rincer en mode pulsé avec au moins 10 mL de NaCl 0,9 %, après chaque administration ou prélèvement."
+        "h": "Administrer",
+        "t": "en perfusion intraveineuse lente uniquement, sans dépasser 1 g de KCl par heure chez l'adulte (environ 13,4 mmol de potassium). Jamais en IV directe, ni en sous-cutané, ni en intramusculaire. Contrôler précisément le débit, de préférence à la pompe, et tenir compte des autres apports en potassium."
       },
       {
         "n": "3",
         "h": "Surveiller",
-        "t": "douleur, brûlure, œdème, rougeur ou absence de reflux : arrêter l'injection et prévenir le médecin (déplacement de l'aiguille, extravasation, obstruction). Fièvre ou frissons, surtout lors de l'utilisation de la chambre : alerter sans délai, une infection du dispositif est possible. Changer l'aiguille au plus tard à 7 ou 8 jours, selon le protocole du service."
+        "t": "pouls, pression artérielle, point de perfusion et kaliémie de contrôle selon la prescription, avec scope si besoin. Paresthésies, faiblesse musculaire, bradycardie ou hypotension : arrêter la perfusion et alerter immédiatement le médecin, une hyperkaliémie est possible."
       }
     ],
-    "retenir": "Pas de reflux ou une douleur à l'injection = on n'injecte pas, on cherche la cause et on alerte. Aiguille de Huber uniquement, seringue d'au moins 10 mL et rinçage pulsé systématique. ",
-    "sources": "Sources : SF2H, « Prévention des infections associées aux chambres à cathéter implantables pour accès veineux » (2012) · Onco AURA, bonnes pratiques « Chambre à cathéter implantable » · CHU de Saint-Étienne, « Chambre à cathéter implantable » (2019)."
+    "retenir": "KCl concentré = toujours dilué, toujours en perfusion lente, jamais en IV directe. Chez l'adulte : 4 g/L et 1 g/h au maximum. Ampoules stockées à part des autres solutés. ",
+    "sources": "Sources : ANSM, « Chlorure de potassium par voie intraveineuse et erreurs médicamenteuses : rappel des règles de bon usage » · OMéDIT Île-de-France, « KCl par voie IV : rappel des règles de bon usage » · OMéDIT Pays de la Loire, « Never Event – Chlorure de potassium (KCl) injectable »."
   }
 }

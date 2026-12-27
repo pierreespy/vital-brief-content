@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Chlorure de potassium injectable (KCl)",
+      "date": "2026-12-27"
+    },
+    {
       "term": "Chambre à cathéter implantable (CCI)",
       "date": "2026-12-26"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Syndrome malin des neuroleptiques",
       "date": "2026-11-24"
-    },
-    {
-      "term": "Œdème aigu du poumon (OAP) cardiogénique",
-      "date": "2026-11-23"
     }
   ]
 }

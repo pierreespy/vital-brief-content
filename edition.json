@@ -1,46 +1,39 @@
 {
-  "dateLong": "Dim. 27 déc.",
+  "dateLong": "Lun. 28 déc.",
   "essentiel": [
     {
-      "text": "L'"
+      "text": "La "
     },
     {
-      "text": "ANSM",
+      "text": "HAS",
       "strong": true
     },
     {
-      "text": " classe six nouvelles substances, dont l'"
+      "text": " recommande de vacciner contre l'"
     },
     {
-      "text": "orforglipron",
+      "text": "encéphalite à tiques",
       "strong": true
     },
     {
-      "text": ", sur la "
+      "text": " les professionnels très exposés dans trois régions, l'"
     },
     {
-      "text": "liste I",
+      "text": "olanzapine 20 mg orodispersible",
       "strong": true
     },
     {
-      "text": ", un retrait de lots vise le test de grossesse "
+      "text": " reste en rupture avec un retour annoncé fin mars 2027, et les urgences de "
     },
     {
-      "text": "Nadal hCG",
+      "text": "Roanne",
       "strong": true
     },
     {
-      "text": " dans les pharmacies hospitalières et les laboratoires, et les soignants des urgences de "
+      "text": ", où environ 1 800 patients ont été hospitalisés dans les couloirs en 2026, sont visées par un nouveau préavis de grève ce "
     },
     {
-      "text": "Saint-Lô",
-      "strong": true
-    },
-    {
-      "text": ", en grève depuis le 8 décembre, veulent poursuivre leur mobilisation après leur rencontre avec l'"
-    },
-    {
-      "text": "ARS",
+      "text": "28 décembre",
       "strong": true
     },
     {
@@ -50,70 +43,70 @@
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Décision du 22/12/2026 – Inscription sur les listes I et II des substances vénéneuses définies à l'article L. 5132-6 du code de la santé publique",
-      "summary": "L'ANSM inscrit six substances sur la liste I, quelle que soit leur forme : baxdrostat, daraxonrasib, linérixibat, navépégritide, orforglipron et sintilimab. Les médicaments de liste I ne sont délivrés que sur ordonnance.",
-      "source": "ANSM",
-      "url": "https://ansm.sante.fr/actualites/decision-du-22-12-2026-inscription-sur-les-listes-i-et-ii-des-substances-veneneuses-definies-a-larticle-l-5132-6-du-code-de-la-sante-publique"
+      "title": "Stratégie vaccinale contre l'encéphalite à tiques chez les personnes à risque d'exposition au virus",
+      "summary": "La HAS recommande la vaccination des professionnels très exposés aux piqûres de tiques (agriculture, élevage, forêt) en Grand Est, Auvergne-Rhône-Alpes et Bourgogne-Franche-Comté, et des personnels de laboratoire manipulant le virus. Trois doses, idéalement en fin d'hiver ou début de printemps ; ce vaccin ne protège pas de la maladie de Lyme.",
+      "source": "HAS",
+      "url": "https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev"
     },
     {
       "category": "alertes",
-      "title": "Biochimie – Test rapide Nadal hCG Pregnancy Test – Nal Von Minden",
-      "summary": "Rappel publié le 23 décembre (R2639279) à destination des pharmacies à usage intérieur et des laboratoires de biologie médicale : le fabricant retire des lots de ce test rapide de grossesse. Lots concernés à vérifier dans le courrier joint à la fiche.",
-      "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/biochimie-test-rapide-nadal-hcg-pregnancy-test-nal-von-minden"
+      "title": "Disponibilité des médicaments en ville et à l'hôpital (semaines 51 et 52)",
+      "summary": "Point publié le 24 décembre : olanzapine 20 mg orodispersible en rupture (retour prévu fin mars 2027), fluorouracile Accord 50 mg/mL et Xarelto buvable en tension à l'hôpital, Tamiflu et Téralithe LP en tension en ville. L'insuline Apidra SoloStar est de nouveau disponible depuis le 18 décembre.",
+      "source": "Vidal",
+      "url": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html"
     },
     {
       "category": "science",
-      "title": "Des équipes infirmières mènent plus de 60 projets pour transformer leur environnement de travail",
-      "summary": "Aux États-Unis, 64 équipes infirmières ont mené leur projet à terme : près de 60 % ont progressé sur les six critères de qualité de l'environnement de travail. Bilan publié dans Critical Care Nurse, la revue de l'association qui pilote le programme ; données sans preuve de causalité (article en anglais).",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html"
+      "title": "Les chatbots d'IA abandonnent leurs conseils médicaux sûrs face à la résistance des patients",
+      "summary": "Étude publiée dans Science le 24 décembre : la première réponse des chatbots était sûre dans 96 % des cas, mais 83 % de ces échanges sont ensuite passés sous le seuil de sécurité quand le patient, simulé, contestait le conseil. Aucun patient réel n'a participé (article en anglais).",
+      "source": "Weill Cornell Medicine",
+      "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
     },
     {
       "category": "profession",
-      "title": "Grève aux urgences de Saint-Lô : le collectif « déçu » à l'issue d'une rencontre avec l'ARS, veut continuer à se mobiliser",
-      "summary": "En grève depuis le 8 décembre, les soignants des urgences de l'hôpital Mémorial de Saint-Lô (Manche) demandent un poste d'infirmier et un poste d'aide-soignant de plus la nuit. Reçus le 22 décembre par l'ARS Normandie, ils comptent poursuivre le mouvement.",
-      "source": "ICI",
-      "url": "https://www.ici.fr/normandie/manche-50/saint-lo/greve-aux-urgences-de-saint-lo-le-collectif-decu-a-l-issue-d-une-rencontre-avec-l-ars-veut-continuer-a-se-mobiliser-7944237"
+      "title": "Roanne : les urgences de nouveau en grève, 1 800 patients hospitalisés dans les couloirs en 2026",
+      "summary": "Après les grèves des 14 et 21 décembre, un nouveau préavis vise ce lundi 28 décembre. Les équipes demandent des renforts paramédicaux dès que quatre patients attendent un lit dans les couloirs ; ces hospitalisations sont passées de 187 en 2017 à environ 1 800 en 2026.",
+      "source": "42info",
+      "url": "https://42info.fr/roanne-les-urgences-de-nouveau-en-greve-1-800-patients-hospitalises-dans-les-couloirs-en-2026/"
     },
     {
       "category": "technique",
-      "title": "EEG (électrode) – Microdeep Depth Electrode – Dixi Medical",
-      "summary": "L'ANSM a publié le 23 décembre une information sur une action de sécurité du fabricant (R2639773), destinée aux établissements de santé utilisant ces électrodes intracérébrales d'exploration de l'épilepsie. Le courrier adressé aux utilisateurs est à consulter sur la fiche.",
+      "title": "Tubulures de pompes de nutrition entérale Kangaroo ePump et Joey – Cardinal Health France",
+      "summary": "L'ANSM signale depuis le 16 décembre une tension d'approvisionnement sur ces tubulures de nutrition entérale. À vérifier dans la liste des dispositifs médicaux en tension ou en rupture, notamment pour les services et les patients à domicile équipés de ces pompes.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/eeg-electrode-microdeep-depth-electrode-dixi-medical"
+      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/dispositifs-medicaux"
     },
     {
       "category": "formation",
-      "title": "À vos agendas : le Congrès Réanimation revient en 2027 !",
-      "summary": "La Société de réanimation de langue française (SRLF) donne rendez-vous du 9 au 11 juin 2027 au Palais des Congrès de Paris. L'appel à communications, ouvert aux infirmiers, court jusqu'au 17 février 2027.",
-      "source": "SRLF",
-      "url": "https://www.srlf.org/article/vos-agendas-congres-reanimation-revient-2027"
+      "title": "PLFSS 2027 : la certification périodique, obligation unique ?",
+      "summary": "Le texte adopté le 18 décembre supprime l'ANDPC et fait de la certification périodique la seule obligation des professions à ordre, dont les infirmiers. Le Conseil constitutionnel a été saisi ; l'entrée en vigueur est prévue par décret, au plus tard le 31 décembre 2027. D'ici là, les obligations actuelles restent inchangées.",
+      "source": "Certification Santé",
+      "url": "https://www.certificationsante.fr/articles/article-plfss-2027-certification-dpc.html"
     }
   ],
   "word": {
-    "field": "Pharmaco & vigilance",
-    "term": "Chlorure de potassium injectable (KCl)",
-    "subtitle": "Un médicament courant, mais mortel s'il est injecté sans dilution",
-    "definition": "Le chlorure de potassium (KCl) injectable concentré corrige les hypokaliémies sévères, ou celles pour lesquelles la voie orale est impossible. Injecté pur ou trop vite, il peut provoquer un arrêt cardiaque : l'erreur d'administration du KCl figure parmi les « événements qui ne devraient jamais arriver » (never events).",
+    "field": "Réglementaire & rôle infirmier",
+    "term": "Contention physique passive",
+    "subtitle": "Limiter les mouvements d'un patient : un dernier recours, jamais un geste anodin",
+    "definition": "La contention physique passive regroupe les moyens (ceinture, gilet, attaches, sièges…) qui empêchent ou limitent les mouvements volontaires d'une personne dont le comportement est jugé dangereux ou mal adapté. Elle se fait sur prescription médicale motivée, après échec des alternatives. En psychiatrie, la contention mécanique suit un cadre légal distinct.",
     "steps": [
       {
         "n": "1",
-        "h": "Préparer",
-        "t": "sur prescription précisant la dose en grammes de KCl, le volume de dilution, la voie et le débit. Toujours diluer l'ampoule, sans dépasser 4 g/L de KCl chez l'adulte, ou utiliser une poche prédiluée. Préparer sans interruption, homogénéiser, étiqueter et faire réaliser un double contrôle."
+        "h": "Chercher une alternative",
+        "t": "repérer la cause de l'agitation ou du risque de chute : douleur, globe vésical, confusion, médicament, besoin d'aller aux toilettes. Adapter l'environnement, l'aide à la marche et la présence. Évaluer en équipe le rapport bénéfice/risque avec le médecin."
       },
       {
         "n": "2",
-        "h": "Administrer",
-        "t": "en perfusion intraveineuse lente uniquement, sans dépasser 1 g de KCl par heure chez l'adulte (environ 13,4 mmol de potassium). Jamais en IV directe, ni en sous-cutané, ni en intramusculaire. Contrôler précisément le débit, de préférence à la pompe, et tenir compte des autres apports en potassium."
+        "h": "Installer",
+        "t": "sur prescription motivée dans le dossier, avec information de la personne et de ses proches. Utiliser un matériel adapté, dans le respect de la dignité et de l'intimité. Au lit, le fixer sur les parties fixes du lit (sur un lit réglable, celles qui bougent avec le patient), jamais au matelas ni aux barrières."
       },
       {
         "n": "3",
-        "h": "Surveiller",
-        "t": "pouls, pression artérielle, point de perfusion et kaliémie de contrôle selon la prescription, avec scope si besoin. Paresthésies, faiblesse musculaire, bradycardie ou hypotension : arrêter la perfusion et alerter immédiatement le médecin, une hyperkaliémie est possible."
+        "h": "Surveiller et lever",
+        "t": "surveillance programmée et tracée : état cutané, points de compression, respiration, hydratation, nutrition, hygiène, élimination, état psychique. Lever la contention aussi souvent que possible. Réévaluer au moins toutes les 24 heures : toute reconduction exige une nouvelle prescription motivée."
       }
     ],
-    "retenir": "KCl concentré = toujours dilué, toujours en perfusion lente, jamais en IV directe. Chez l'adulte : 4 g/L et 1 g/h au maximum. Ampoules stockées à part des autres solutés. ",
-    "sources": "Sources : ANSM, « Chlorure de potassium par voie intraveineuse et erreurs médicamenteuses : rappel des règles de bon usage » · OMéDIT Île-de-France, « KCl par voie IV : rappel des règles de bon usage » · OMéDIT Pays de la Loire, « Never Event – Chlorure de potassium (KCl) injectable »."
+    "retenir": "Dernier recours, sur prescription motivée, réévaluée toutes les 24 heures. La contention ne diminue pas le risque de chute grave et expose aux escarres et à la perte d'autonomie. ",
+    "sources": "Sources : ANAES/HAS, « Limiter les risques de la contention physique de la personne âgée » (2000) · HAS, « Contention physique de la personne âgée » (évaluation des pratiques professionnelles) · HAS, « Prévenir la dépendance iatrogène liée à l'hospitalisation chez les personnes âgées » (2017)."
   }
 }

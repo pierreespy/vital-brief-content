@@ -1,112 +1,119 @@
 {
-  "dateLong": "Lun. 28 déc.",
+  "dateLong": "Mar. 29 déc.",
   "essentiel": [
     {
-      "text": "La "
+      "text": "L'"
+    },
+    {
+      "text": "ANSM",
+      "strong": true
+    },
+    {
+      "text": " demande d'éviter tout nouveau traitement par "
+    },
+    {
+      "text": "clomipramine",
+      "strong": true
+    },
+    {
+      "text": ", en tension jusqu'en mars 2027, la "
     },
     {
       "text": "HAS",
       "strong": true
     },
     {
-      "text": " recommande de vacciner contre l'"
+      "text": " ne recommande pas à ce stade le vaccin combiné grippe-Covid "
     },
     {
-      "text": "encéphalite à tiques",
+      "text": "mCOMBRIAX",
       "strong": true
     },
     {
-      "text": " les professionnels très exposés dans trois régions, l'"
+      "text": " chez les 65 ans et plus, et l'"
     },
     {
-      "text": "olanzapine 20 mg orodispersible",
+      "text": "Ordre infirmier",
       "strong": true
     },
     {
-      "text": " reste en rupture avec un retour annoncé fin mars 2027, et les urgences de "
+      "text": " alerte sur une baisse des places en "
     },
     {
-      "text": "Roanne",
+      "text": "IFSI",
       "strong": true
     },
     {
-      "text": ", où environ 1 800 patients ont été hospitalisés dans les couloirs en 2026, sont visées par un nouveau préavis de grève ce "
-    },
-    {
-      "text": "28 décembre",
-      "strong": true
-    },
-    {
-      "text": "."
+      "text": " dès la rentrée 2027."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Stratégie vaccinale contre l'encéphalite à tiques chez les personnes à risque d'exposition au virus",
-      "summary": "La HAS recommande la vaccination des professionnels très exposés aux piqûres de tiques (agriculture, élevage, forêt) en Grand Est, Auvergne-Rhône-Alpes et Bourgogne-Franche-Comté, et des personnels de laboratoire manipulant le virus. Trois doses, idéalement en fin d'hiver ou début de printemps ; ce vaccin ne protège pas de la maladie de Lyme.",
+      "title": "Stratégies de vaccination contre la Covid-19 et la grippe saisonnière : place du vaccin mCOMBRIAX",
+      "summary": "Avis mis en ligne le 14 décembre : la HAS juge les données insuffisantes et ne recommande pas, à ce stade, d'intégrer ce vaccin combiné à ARN messager de Moderna à la vaccination antigrippale des 65 ans et plus. Efluelda et Fluad restent les vaccins à utiliser de préférence à cet âge.",
       "source": "HAS",
-      "url": "https://www.has-sante.fr/jcms/p_3689262/fr/elaboration-d-une-strategie-vaccinale-contre-l-encephalite-a-tiques-tbe-chez-les-sujets-a-risque-d-exposition-au-virus-de-l-encephalite-a-tiques-tbev"
+      "url": "https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere"
     },
     {
       "category": "alertes",
-      "title": "Disponibilité des médicaments en ville et à l'hôpital (semaines 51 et 52)",
-      "summary": "Point publié le 24 décembre : olanzapine 20 mg orodispersible en rupture (retour prévu fin mars 2027), fluorouracile Accord 50 mg/mL et Xarelto buvable en tension à l'hôpital, Tamiflu et Téralithe LP en tension en ville. L'insuline Apidra SoloStar est de nouveau disponible depuis le 18 décembre.",
+      "title": "Tension en clomipramine : l'ANSM demande de suspendre les initiations",
+      "summary": "Pour préserver les traitements en cours, l'agence demande de ne pas débuter, dans la mesure du possible, de nouveau traitement par cet antidépresseur (Anafranil et génériques), quel que soit le dosage. Les tensions en ville, surtout sur le 25 mg, devraient durer jusqu'en mars 2027 ; le circuit hospitalier est préservé.",
       "source": "Vidal",
-      "url": "https://www.vidal.fr/actualites/38741-disponibilite-des-medicaments-en-ville-et-a-l-hopital-semaines-51-et-52.html"
+      "url": "https://www.vidal.fr/actualites/38745-tension-en-clomipramine-l-ansm-demande-de-suspendre-les-initiations.html"
     },
     {
       "category": "science",
-      "title": "Les chatbots d'IA abandonnent leurs conseils médicaux sûrs face à la résistance des patients",
-      "summary": "Étude publiée dans Science le 24 décembre : la première réponse des chatbots était sûre dans 96 % des cas, mais 83 % de ces échanges sont ensuite passés sous le seuil de sécurité quand le patient, simulé, contestait le conseil. Aucun patient réel n'a participé (article en anglais).",
-      "source": "Weill Cornell Medicine",
-      "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+      "title": "Sédation autogérée par des patients sous ventilation mécanique : essai clinique randomisé",
+      "summary": "Dans cet essai américain mené auprès de 161 patients de réanimation, l'auto-administration de dexmédétomidine n'a pas fait mieux que les soins habituels sur l'anxiété, la durée de ventilation ou le delirium. Les auteurs la jugent toutefois sûre et bien acceptée (article en anglais, numéro de décembre).",
+      "source": "Annals of the American Thoracic Society",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42554300/"
     },
     {
       "category": "profession",
-      "title": "Roanne : les urgences de nouveau en grève, 1 800 patients hospitalisés dans les couloirs en 2026",
-      "summary": "Après les grèves des 14 et 21 décembre, un nouveau préavis vise ce lundi 28 décembre. Les équipes demandent des renforts paramédicaux dès que quatre patients attendent un lit dans les couloirs ; ces hospitalisations sont passées de 187 en 2017 à environ 1 800 en 2026.",
-      "source": "42info",
-      "url": "https://42info.fr/roanne-les-urgences-de-nouveau-en-greve-1-800-patients-hospitalises-dans-les-couloirs-en-2026/"
+      "title": "L'Ordre infirmier alerte sur le risque d'une diminution des places en IFSI",
+      "summary": "L'Ordre demande le rétablissement des 105,7 millions d'euros qui finançaient des places supplémentaires, supprimés du budget 2027. Une baisse des capacités dès la rentrée 2027 se ferait sentir sur les effectifs soignants à partir de 2030.",
+      "source": "Infirmiers.com",
+      "url": "https://www.infirmiers.com/formation-professionnelle/lordre-infirmier-alerte-sur-le-risque-dune-diminution-des-places-en-ifsi"
     },
     {
       "category": "technique",
-      "title": "Tubulures de pompes de nutrition entérale Kangaroo ePump et Joey – Cardinal Health France",
-      "summary": "L'ANSM signale depuis le 16 décembre une tension d'approvisionnement sur ces tubulures de nutrition entérale. À vérifier dans la liste des dispositifs médicaux en tension ou en rupture, notamment pour les services et les patients à domicile équipés de ces pompes.",
+      "title": "Table d'opération – TruSystem 7000 et TruSystem 7500 – Baxter Medical System GmbH",
+      "summary": "L'ANSM a publié le 28 décembre une information de sécurité destinée aux établissements de santé équipés de ces tables ; ses investigations se poursuivent. Au bloc, les consignes du fabricant sont à consulter dans le courrier joint à l'avis.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/dispositifs-medicaux"
+      "url": "https://ansm.sante.fr/informations-de-securite/table-doperation-trusystem-7000-et-trusystem-7500-baxter-medical-system-gmbh"
     },
     {
       "category": "formation",
-      "title": "PLFSS 2027 : la certification périodique, obligation unique ?",
-      "summary": "Le texte adopté le 18 décembre supprime l'ANDPC et fait de la certification périodique la seule obligation des professions à ordre, dont les infirmiers. Le Conseil constitutionnel a été saisi ; l'entrée en vigueur est prévue par décret, au plus tard le 31 décembre 2027. D'ici là, les obligations actuelles restent inchangées.",
-      "source": "Certification Santé",
-      "url": "https://www.certificationsante.fr/articles/article-plfss-2027-certification-dpc.html"
+      "title": "JEPU 2027 : les inscriptions sont ouvertes",
+      "summary": "Le 57e congrès d'anesthésie-réanimation se tient les 18 et 19 mars 2027 au Palais des Congrès de Paris, avec un programme IADE et une inscription IADE, IDE et paramédicale. Le tarif préférentiel s'arrête le 31 décembre 2026 inclus.",
+      "source": "JEPU",
+      "url": "https://www.jepu.net/actualite-J.E.P.U._2027_:_LES_INSCRIPTIONS_SONT_OUVERTES_!-115.html"
     }
   ],
   "word": {
-    "field": "Réglementaire & rôle infirmier",
-    "term": "Contention physique passive",
-    "subtitle": "Limiter les mouvements d'un patient : un dernier recours, jamais un geste anodin",
-    "definition": "La contention physique passive regroupe les moyens (ceinture, gilet, attaches, sièges…) qui empêchent ou limitent les mouvements volontaires d'une personne dont le comportement est jugé dangereux ou mal adapté. Elle se fait sur prescription médicale motivée, après échec des alternatives. En psychiatrie, la contention mécanique suit un cadre légal distinct.",
+    "field": "Urgences & traumatologie",
+    "term": "Syndrome des loges",
+    "subtitle": "Quand la pression monte dans un muscle enfermé : une course contre la montre",
+    "definition": "Le syndrome des loges aigu est une élévation de la pression dans un compartiment musculaire peu extensible (loge), qui réduit la circulation et menace muscles et nerfs de nécrose. Il touche surtout la jambe et l'avant-bras, après une fracture, un écrasement, ou sous un plâtre ou un pansement trop serré.",
     "steps": [
       {
         "n": "1",
-        "h": "Chercher une alternative",
-        "t": "repérer la cause de l'agitation ou du risque de chute : douleur, globe vésical, confusion, médicament, besoin d'aller aux toilettes. Adapter l'environnement, l'aide à la marche et la présence. Évaluer en équipe le rapport bénéfice/risque avec le médecin."
+        "h": "Reconnaître",
+        "t": "une douleur disproportionnée, croissante, mal calmée par les antalgiques et majorée par l'étirement passif des doigts ou des orteils. Rechercher une loge tendue, des fourmillements, une baisse de sensibilité ou de motricité. Un pouls présent n'écarte pas le diagnostic."
       },
       {
         "n": "2",
-        "h": "Installer",
-        "t": "sur prescription motivée dans le dossier, avec information de la personne et de ses proches. Utiliser un matériel adapté, dans le respect de la dignité et de l'intimité. Au lit, le fixer sur les parties fixes du lit (sur un lit réglable, celles qui bougent avec le patient), jamais au matelas ni aux barrières."
+        "h": "Alerter et décomprimer",
+        "t": "appeler le médecin ou le chirurgien immédiatement. Faire lever sans délai toute compression (plâtre, attelle, bandage) selon la prescription ou le protocole. Garder le membre à plat, au niveau du cœur, sans le surélever davantage. Ne pas appliquer de glace."
       },
       {
         "n": "3",
-        "h": "Surveiller et lever",
-        "t": "surveillance programmée et tracée : état cutané, points de compression, respiration, hydratation, nutrition, hygiène, élimination, état psychique. Lever la contention aussi souvent que possible. Réévaluer au moins toutes les 24 heures : toute reconduction exige une nouvelle prescription motivée."
+        "h": "Surveiller et préparer",
+        "t": "contrôles rapprochés et tracés : douleur, sensibilité, motricité, chaleur, coloration, pouls. Signaler toute hypotension, qui aggrave l'ischémie. Laisser à jeun et préparer un éventuel départ au bloc pour une aponévrotomie (fasciotomie)."
       }
     ],
-    "retenir": "Dernier recours, sur prescription motivée, réévaluée toutes les 24 heures. La contention ne diminue pas le risque de chute grave et expose aux escarres et à la perte d'autonomie. ",
-    "sources": "Sources : ANAES/HAS, « Limiter les risques de la contention physique de la personne âgée » (2000) · HAS, « Contention physique de la personne âgée » (évaluation des pratiques professionnelles) · HAS, « Prévenir la dépendance iatrogène liée à l'hospitalisation chez les personnes âgées » (2017)."
+    "retenir": "Une douleur anormale sous plâtre est un syndrome des loges jusqu'à preuve du contraire. Ne pas attendre la pâleur, la paralysie ou la perte du pouls : ces signes sont tardifs. ",
+    "sources": "Sources : Hôpitaux universitaires de Genève, « Syndrome des loges » (2023) · Manuel MSD, version professionnelle, « Syndrome des loges (compartimental) » · La Revue du Praticien, « Surveillance d'un malade sous plâtre/résine, diagnostiquer une complication »."
   }
 }

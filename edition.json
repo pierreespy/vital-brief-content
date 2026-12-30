@@ -1,119 +1,112 @@
 {
-  "dateLong": "Mar. 29 déc.",
+  "dateLong": "Mer. 30 déc.",
   "essentiel": [
     {
-      "text": "L'"
+      "text": "Le "
+    },
+    {
+      "text": "code de déontologie des infirmiers",
+      "strong": true
+    },
+    {
+      "text": " change ce 30 décembre et cite désormais les "
+    },
+    {
+      "text": "violences et menaces",
+      "strong": true
+    },
+    {
+      "text": " parmi les motifs de refus de soins, l'"
     },
     {
       "text": "ANSM",
       "strong": true
     },
     {
-      "text": " demande d'éviter tout nouveau traitement par "
+      "text": " signale "
     },
     {
-      "text": "clomipramine",
+      "text": "Paxlovid",
       "strong": true
     },
     {
-      "text": ", en tension jusqu'en mars 2027, la "
+      "text": " en rupture à l'hôpital et en tension en ville jusqu'à fin janvier 2027, et les urgences des "
     },
     {
-      "text": "HAS",
+      "text": "Deux-Sèvres",
       "strong": true
     },
     {
-      "text": " ne recommande pas à ce stade le vaccin combiné grippe-Covid "
-    },
-    {
-      "text": "mCOMBRIAX",
-      "strong": true
-    },
-    {
-      "text": " chez les 65 ans et plus, et l'"
-    },
-    {
-      "text": "Ordre infirmier",
-      "strong": true
-    },
-    {
-      "text": " alerte sur une baisse des places en "
-    },
-    {
-      "text": "IFSI",
-      "strong": true
-    },
-    {
-      "text": " dès la rentrée 2027."
+      "text": " sont sous tension, faute de lits d'aval."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Stratégies de vaccination contre la Covid-19 et la grippe saisonnière : place du vaccin mCOMBRIAX",
-      "summary": "Avis mis en ligne le 14 décembre : la HAS juge les données insuffisantes et ne recommande pas, à ce stade, d'intégrer ce vaccin combiné à ARN messager de Moderna à la vaccination antigrippale des 65 ans et plus. Efluelda et Fluad restent les vaccins à utiliser de préférence à cet âge.",
-      "source": "HAS",
-      "url": "https://www.has-sante.fr/jcms/p_4627140/fr/strategies-de-vaccination-contre-la-covid-19-et-la-grippe-saisonniere"
+      "title": "« Mieux protéger les patients et mieux sécuriser l'exercice professionnel » : le nouveau code de déontologie des infirmières est paru",
+      "summary": "Le décret n° 2026-1281 du 26 décembre, publié au Journal officiel du 29, inscrit les violences et menaces parmi les motifs de refus ou d'interruption des soins, hors urgence. L'infirmier doit avertir le patient, prévenir si besoin le prescripteur et transmettre les informations utiles à la suite des soins.",
+      "source": "Concours pluripro",
+      "url": "https://www.concourspluripro.fr/exercice-pluriprofessionnel/metiers/mieux-proteger-les-patients-et-mieux-securiser-lexercice"
     },
     {
       "category": "alertes",
-      "title": "Tension en clomipramine : l'ANSM demande de suspendre les initiations",
-      "summary": "Pour préserver les traitements en cours, l'agence demande de ne pas débuter, dans la mesure du possible, de nouveau traitement par cet antidépresseur (Anafranil et génériques), quel que soit le dosage. Les tensions en ville, surtout sur le 25 mg, devraient durer jusqu'en mars 2027 ; le circuit hospitalier est préservé.",
-      "source": "Vidal",
-      "url": "https://www.vidal.fr/actualites/38745-tension-en-clomipramine-l-ansm-demande-de-suspendre-les-initiations.html"
+      "title": "Paxlovid 150 mg + 100 mg, comprimé pelliculé – [nirmatrelvir, ritonavir]",
+      "summary": "L'antiviral contre la Covid-19 est en rupture à l'hôpital et en tension en ville, selon la fiche ANSM datée du 24 décembre, qui invoque une hausse des ventes. Livraisons contingentées en ville, stock de dépannage d'urgence en ville et à l'hôpital ; retour annoncé fin janvier 2027.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paxlovid-150-mg-100-mg-comprime-pellicule-nirmatrelvir-ritonavir"
     },
     {
       "category": "science",
-      "title": "Sédation autogérée par des patients sous ventilation mécanique : essai clinique randomisé",
-      "summary": "Dans cet essai américain mené auprès de 161 patients de réanimation, l'auto-administration de dexmédétomidine n'a pas fait mieux que les soins habituels sur l'anxiété, la durée de ventilation ou le delirium. Les auteurs la jugent toutefois sûre et bien acceptée (article en anglais, numéro de décembre).",
-      "source": "Annals of the American Thoracic Society",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42554300/"
+      "title": "Effectifs infirmiers en réanimation, mortalité et devenir des patients : revue systématique et méta-analyse",
+      "summary": "Sur 25 études retenues, des effectifs infirmiers plus élevés en réanimation sont associés à une mortalité plus faible, à moins d'infections et d'événements indésirables et à des séjours plus courts. L'ampleur de l'effet varie toutefois nettement d'une étude à l'autre (article en anglais, 18 décembre).",
+      "source": "Journal of Advanced Nursing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212752"
     },
     {
       "category": "profession",
-      "title": "L'Ordre infirmier alerte sur le risque d'une diminution des places en IFSI",
-      "summary": "L'Ordre demande le rétablissement des 105,7 millions d'euros qui finançaient des places supplémentaires, supprimés du budget 2027. Une baisse des capacités dès la rentrée 2027 se ferait sentir sur les effectifs soignants à partir de 2030.",
-      "source": "Infirmiers.com",
-      "url": "https://www.infirmiers.com/formation-professionnelle/lordre-infirmier-alerte-sur-le-risque-dune-diminution-des-places-en-ifsi"
+      "title": "Grippe, Covid, décompensations, manque de lits : les urgences des deux centres hospitaliers des Deux-Sèvres sont sous tension",
+      "summary": "À Faye-l'Abbesse, le Centre hospitalier Nord Deux-Sèvres a activé son plan de mobilisation interne de niveau 1, avec une cellule de crise qui permet notamment de rouvrir des lits de médecine. Les urgences de Niort sont aussi touchées ; les équipes demandent d'appeler le 15 avant de se déplacer.",
+      "source": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sante/hopital/les-urgences-du-centre-hospitalier-de-faye-labbesse-sont-sous-tension-une-cellule-de-crise-a-ete-mise-en-place-6124f568-0366-11f2-9efb-48a3d252f214"
     },
     {
       "category": "technique",
-      "title": "Table d'opération – TruSystem 7000 et TruSystem 7500 – Baxter Medical System GmbH",
-      "summary": "L'ANSM a publié le 28 décembre une information de sécurité destinée aux établissements de santé équipés de ces tables ; ses investigations se poursuivent. Au bloc, les consignes du fabricant sont à consulter dans le courrier joint à l'avis.",
+      "title": "Connecteurs de la gamme Saxxo (rachis) – Orthopaedic & Spine Development",
+      "summary": "L'ANSM a publié le 28 décembre un rappel de lots visant ces connecteurs utilisés en chirurgie du rachis (n° R2639841). Il s'adresse aux pharmacies à usage intérieur ; les lots concernés sont à vérifier dans le courrier du fabricant joint à l'avis.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/table-doperation-trusystem-7000-et-trusystem-7500-baxter-medical-system-gmbh"
+      "url": "https://ansm.sante.fr/informations-de-securite/connecteurs-de-la-gamme-saxxo-rachis-orthopaedic-spine-development"
     },
     {
       "category": "formation",
-      "title": "JEPU 2027 : les inscriptions sont ouvertes",
-      "summary": "Le 57e congrès d'anesthésie-réanimation se tient les 18 et 19 mars 2027 au Palais des Congrès de Paris, avec un programme IADE et une inscription IADE, IDE et paramédicale. Le tarif préférentiel s'arrête le 31 décembre 2026 inclus.",
-      "source": "JEPU",
-      "url": "https://www.jepu.net/actualite-J.E.P.U._2027_:_LES_INSCRIPTIONS_SONT_OUVERTES_!-115.html"
+      "title": "Journée scientifique francophone internationale 2027 : « L'art de soigner autrement »",
+      "summary": "Cette 7e journée consacrée aux soins palliatifs et à la fin de vie se tient en ligne le jeudi 18 mars 2027, de 13 h à 17 h (heure française). Au programme : créativité, pratiques intégratives et innovation. Inscriptions du 11 janvier au 17 mars.",
+      "source": "Plateforme nationale pour la recherche sur la fin de vie",
+      "url": "https://www.plateforme-recherche-findevie.fr/journee-scientifique-francophone-internationale-2027"
     }
   ],
   "word": {
-    "field": "Urgences & traumatologie",
-    "term": "Syndrome des loges",
-    "subtitle": "Quand la pression monte dans un muscle enfermé : une course contre la montre",
-    "definition": "Le syndrome des loges aigu est une élévation de la pression dans un compartiment musculaire peu extensible (loge), qui réduit la circulation et menace muscles et nerfs de nécrose. Il touche surtout la jambe et l'avant-bras, après une fracture, un écrasement, ou sous un plâtre ou un pansement trop serré.",
+    "field": "Transfusion & vigilance",
+    "term": "Surcharge volémique transfusionnelle (TACO)",
+    "subtitle": "Quand la transfusion va trop vite, ou trop loin, pour le cœur",
+    "definition": "Le TACO (transfusion-associated circulatory overload) est un œdème aigu du poumon dû à une surcharge circulatoire, pendant une transfusion ou dans les heures qui suivent. Il touche surtout les patients âgés, hypertendus, cardiaques ou anémiques chroniques, parfois dès un petit nombre de concentrés de globules rouges.",
     "steps": [
       {
         "n": "1",
-        "h": "Reconnaître",
-        "t": "une douleur disproportionnée, croissante, mal calmée par les antalgiques et majorée par l'étirement passif des doigts ou des orteils. Rechercher une loge tendue, des fourmillements, une baisse de sensibilité ou de motricité. Un pouls présent n'écarte pas le diagnostic."
+        "h": "Prévenir",
+        "t": "repérer les patients à risque et les signaler au prescripteur avant de commencer. Transfuser une unité à la fois, au débit prescrit, avec réévaluation entre deux poches. Hors urgence vitale, éviter la transfusion de nuit, quand la surveillance est plus difficile."
       },
       {
         "n": "2",
-        "h": "Alerter et décomprimer",
-        "t": "appeler le médecin ou le chirurgien immédiatement. Faire lever sans délai toute compression (plâtre, attelle, bandage) selon la prescription ou le protocole. Garder le membre à plat, au niveau du cœur, sans le surélever davantage. Ne pas appliquer de glace."
+        "h": "Reconnaître",
+        "t": "dyspnée, toux, tachycardie, baisse de la SpO₂, crépitants. Une pression artérielle qui monte pendant la transfusion est un signal d'alerte. Surveiller de façon rapprochée et poursuivre après la fin de la poche."
       },
       {
         "n": "3",
-        "h": "Surveiller et préparer",
-        "t": "contrôles rapprochés et tracés : douleur, sensibilité, motricité, chaleur, coloration, pouls. Signaler toute hypotension, qui aggrave l'ischémie. Laisser à jeun et préparer un éventuel départ au bloc pour une aponévrotomie (fasciotomie)."
+        "h": "Agir",
+        "t": "arrêter la transfusion, garder la voie veineuse et appeler le médecin immédiatement. Installer le patient assis, jambes pendantes si possible. Oxygène et diurétique selon la prescription ou le protocole. Conserver la poche, tracer et prévenir le correspondant d'hémovigilance."
       }
     ],
-    "retenir": "Une douleur anormale sous plâtre est un syndrome des loges jusqu'à preuve du contraire. Ne pas attendre la pâleur, la paralysie ou la perte du pouls : ces signes sont tardifs. ",
-    "sources": "Sources : Hôpitaux universitaires de Genève, « Syndrome des loges » (2023) · Manuel MSD, version professionnelle, « Syndrome des loges (compartimental) » · La Revue du Praticien, « Surveillance d'un malade sous plâtre/résine, diagnostiquer une complication »."
+    "retenir": "Une gêne respiratoire ou une tension qui grimpe sous transfusion : on arrête d'abord, on appelle ensuite. La surveillance ne s'arrête pas à la fin de la poche. ",
+    "sources": "Sources : ANSM, « Les œdèmes aigus pulmonaires de surcharge post-transfusionnels » (rapport, 2013) · Y. Ozier, « Œdèmes aigus pulmonaires de surcharge post-transfusionnels » (MAPAR) · La Revue du Praticien, « Réactions transfusionnelles »."
   }
 }

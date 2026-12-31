@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Syndrome de sevrage alcoolique (score de Cushman)",
+      "date": "2026-12-31"
+    },
+    {
       "term": "Surcharge volémique transfusionnelle (TACO)",
       "date": "2026-12-30"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Thrombopénie induite par l'héparine (TIH)",
       "date": "2026-11-28"
-    },
-    {
-      "term": "Vérification du positionnement de la sonde nasogastrique",
-      "date": "2026-11-27"
     }
   ]
 }

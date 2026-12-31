@@ -1,22 +1,22 @@
 {
-  "dateLong": "Mer. 30 déc.",
+  "dateLong": "Jeu. 31 déc.",
   "essentiel": [
     {
-      "text": "Le "
+      "text": "Dès demain, 1er janvier, l'"
     },
     {
-      "text": "code de déontologie des infirmiers",
+      "text": "avenant 11",
       "strong": true
     },
     {
-      "text": " change ce 30 décembre et cite désormais les "
+      "text": " permet aux "
     },
     {
-      "text": "violences et menaces",
+      "text": "infirmiers libéraux",
       "strong": true
     },
     {
-      "text": " parmi les motifs de refus de soins, l'"
+      "text": " de facturer en accès direct les pansements de plaies non chirurgicales, l'"
     },
     {
       "text": "ANSM",
@@ -26,87 +26,87 @@
       "text": " signale "
     },
     {
-      "text": "Paxlovid",
+      "text": "Phelinun 200 mg",
       "strong": true
     },
     {
-      "text": " en rupture à l'hôpital et en tension en ville jusqu'à fin janvier 2027, et les urgences des "
+      "text": " (melphalan) en rupture de stock, et la "
     },
     {
-      "text": "Deux-Sèvres",
+      "text": "CGT du CHU de Montpellier",
       "strong": true
     },
     {
-      "text": " sont sous tension, faute de lits d'aval."
+      "text": " appelle à une grève illimitée aux urgences."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "« Mieux protéger les patients et mieux sécuriser l'exercice professionnel » : le nouveau code de déontologie des infirmières est paru",
-      "summary": "Le décret n° 2026-1281 du 26 décembre, publié au Journal officiel du 29, inscrit les violences et menaces parmi les motifs de refus ou d'interruption des soins, hors urgence. L'infirmier doit avertir le patient, prévenir si besoin le prescripteur et transmettre les informations utiles à la suite des soins.",
-      "source": "Concours pluripro",
-      "url": "https://www.concourspluripro.fr/exercice-pluriprofessionnel/metiers/mieux-proteger-les-patients-et-mieux-securiser-lexercice"
+      "title": "Avenant 11 : les nouvelles mesures entrant en vigueur le 1er janvier 2027",
+      "summary": "Les pansements de plaies non chirurgicales deviennent facturables sans prescription (AMI 2,02). S'y ajoutent un bilan annuel pour les plaies à risque de complication ou de récidive (AMI 3,48) et, pour les enfants diabétiques de type 1 sous pompe à insuline, deux actes en milieu scolaire et une majoration de 7 € par déplacement.",
+      "source": "Ameli",
+      "url": "https://www.ameli.fr/infirmier/actualites/avenant-11-les-nouvelles-mesures-entrant-en-vigueur-le-1er-janvier-2027"
     },
     {
       "category": "alertes",
-      "title": "Paxlovid 150 mg + 100 mg, comprimé pelliculé – [nirmatrelvir, ritonavir]",
-      "summary": "L'antiviral contre la Covid-19 est en rupture à l'hôpital et en tension en ville, selon la fiche ANSM datée du 24 décembre, qui invoque une hausse des ventes. Livraisons contingentées en ville, stock de dépannage d'urgence en ville et à l'hôpital ; retour annoncé fin janvier 2027.",
+      "title": "Phelinun 200 mg, poudre et solvant pour solution à diluer pour perfusion – [melphalan]",
+      "summary": "Cet anticancéreux injectable figure en rupture de stock dans la liste des disponibilités de l'ANSM, à la ligne mise à jour le 29 décembre. Aucune date de remise à disposition n'y est indiquée : se rapprocher de la pharmacie hospitalière pour les cures programmées.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paxlovid-150-mg-100-mg-comprime-pellicule-nirmatrelvir-ritonavir"
+      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments"
     },
     {
       "category": "science",
-      "title": "Effectifs infirmiers en réanimation, mortalité et devenir des patients : revue systématique et méta-analyse",
-      "summary": "Sur 25 études retenues, des effectifs infirmiers plus élevés en réanimation sont associés à une mortalité plus faible, à moins d'infections et d'événements indésirables et à des séjours plus courts. L'ampleur de l'effet varie toutefois nettement d'une étude à l'autre (article en anglais, 18 décembre).",
-      "source": "Journal of Advanced Nursing",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212752"
+      "title": "BPCO : deux techniques respiratoires et la position penchée en avant évaluées dans un essai contrôlé randomisé",
+      "summary": "Chez 96 patients atteints de BPCO de stade II-III, gonfler un ballon ou respirer lèvres pincées, trois fois par jour pendant quatre semaines à domicile, est associé à un meilleur rapport VEMS/CVF et à une meilleure capacité d'effort que les soins habituels. Aucune supériorité du ballon n'est démontrée (article en anglais).",
+      "source": "International Journal of Nursing Practice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192962"
     },
     {
       "category": "profession",
-      "title": "Grippe, Covid, décompensations, manque de lits : les urgences des deux centres hospitaliers des Deux-Sèvres sont sous tension",
-      "summary": "À Faye-l'Abbesse, le Centre hospitalier Nord Deux-Sèvres a activé son plan de mobilisation interne de niveau 1, avec une cellule de crise qui permet notamment de rouvrir des lits de médecine. Les urgences de Niort sont aussi touchées ; les équipes demandent d'appeler le 15 avant de se déplacer.",
-      "source": "Ouest-France",
-      "url": "https://www.ouest-france.fr/sante/hopital/les-urgences-du-centre-hospitalier-de-faye-labbesse-sont-sous-tension-une-cellule-de-crise-a-ete-mise-en-place-6124f568-0366-11f2-9efb-48a3d252f214"
+      "title": "La CGT du CHU de Montpellier appelle à une grève illimitée aux urgences à partir de ce mercredi",
+      "summary": "Le préavis vise les paramédicaux des urgences adultes de l'hôpital Lapeyronie. Le syndicat dénonce des attentes de plus de 10 heures, des locaux vétustes et un manque de personnel et de lits. Mouvement surtout symbolique : les soignants continuent de travailler.",
+      "source": "ICI",
+      "url": "https://www.ici.fr/occitanie/herault-34/montpellier/a-montpellier-la-cgt-du-chu-appelle-a-la-greve-aux-urgences-a-partir-du-mercredi-30-decembre-9523912"
     },
     {
       "category": "technique",
-      "title": "Connecteurs de la gamme Saxxo (rachis) – Orthopaedic & Spine Development",
-      "summary": "L'ANSM a publié le 28 décembre un rappel de lots visant ces connecteurs utilisés en chirurgie du rachis (n° R2639841). Il s'adresse aux pharmacies à usage intérieur ; les lots concernés sont à vérifier dans le courrier du fabricant joint à l'avis.",
+      "title": "Fauteuil roulant électrique – Assistance électrique Yomper + avec boîtier de commande EasyGo – Acekare",
+      "summary": "L'ANSM a publié le 30 décembre une information de sécurité sur cette assistance électrique pour fauteuil roulant (n° R2639974). Elle s'adresse notamment aux pharmacies, aux structures de soins de ville et aux prestataires à domicile ; la conduite à tenir est à lire dans le courrier joint à l'avis.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/connecteurs-de-la-gamme-saxxo-rachis-orthopaedic-spine-development"
+      "url": "https://ansm.sante.fr/informations-de-securite/fauteuil-roulant-electrique-assistance-electrique-yomper-avec-boitier-de-commande-easygo-acekare"
     },
     {
       "category": "formation",
-      "title": "Journée scientifique francophone internationale 2027 : « L'art de soigner autrement »",
-      "summary": "Cette 7e journée consacrée aux soins palliatifs et à la fin de vie se tient en ligne le jeudi 18 mars 2027, de 13 h à 17 h (heure française). Au programme : créativité, pratiques intégratives et innovation. Inscriptions du 11 janvier au 17 mars.",
-      "source": "Plateforme nationale pour la recherche sur la fin de vie",
-      "url": "https://www.plateforme-recherche-findevie.fr/journee-scientifique-francophone-internationale-2027"
+      "title": "Rencontres des Infirmiers 2027 : « La réforme infirmière : ce que la loi change, ce que le terrain transforme »",
+      "summary": "Cette première édition nationale se tient le 2 février 2027 à Paris. Au programme : la loi infirmière du 27 juin 2025 et ses effets sur le terrain, des initiatives présentées en trois minutes et un débat sur la profession à l'horizon 2040. Prise en charge OPCO ou ANFH possible.",
+      "source": "Niceo Event",
+      "url": "https://www.niceoevent.com/evenements/rencontres-infirmiers-2027"
     }
   ],
   "word": {
-    "field": "Transfusion & vigilance",
-    "term": "Surcharge volémique transfusionnelle (TACO)",
-    "subtitle": "Quand la transfusion va trop vite, ou trop loin, pour le cœur",
-    "definition": "Le TACO (transfusion-associated circulatory overload) est un œdème aigu du poumon dû à une surcharge circulatoire, pendant une transfusion ou dans les heures qui suivent. Il touche surtout les patients âgés, hypertendus, cardiaques ou anémiques chroniques, parfois dès un petit nombre de concentrés de globules rouges.",
+    "field": "Addictologie & surveillance",
+    "term": "Syndrome de sevrage alcoolique (score de Cushman)",
+    "subtitle": "Quand l'arrêt brutal de l'alcool devient une urgence, parfois au détour d'une hospitalisation",
+    "definition": "Ensemble de signes provoqués par l'arrêt ou la réduction brutale de l'alcool chez une personne dépendante. Il débute quelques heures après le dernier verre et peut se compliquer de convulsions, surtout dans les 48 premières heures, puis de delirium tremens, typiquement vers 48 à 72 heures. Le score de Cushman en mesure la gravité.",
     "steps": [
       {
         "n": "1",
-        "h": "Prévenir",
-        "t": "repérer les patients à risque et les signaler au prescripteur avant de commencer. Transfuser une unité à la fois, au débit prescrit, avec réévaluation entre deux poches. Hors urgence vitale, éviter la transfusion de nuit, quand la surveillance est plus difficile."
+        "h": "Repérer",
+        "t": "demander sans jugement la consommation habituelle, l'heure du dernier verre et les antécédents de convulsions ou de delirium tremens. Y penser devant des tremblements, des sueurs, une tachycardie ou une anxiété chez un patient hospitalisé depuis peu."
       },
       {
         "n": "2",
-        "h": "Reconnaître",
-        "t": "dyspnée, toux, tachycardie, baisse de la SpO₂, crépitants. Une pression artérielle qui monte pendant la transfusion est un signal d'alerte. Surveiller de façon rapprochée et poursuivre après la fin de la poche."
+        "h": "Coter",
+        "t": "le score de Cushman note de 0 à 3 sept items : pouls, pression artérielle systolique, fréquence respiratoire, tremblements, sueurs, agitation et troubles sensoriels. Moins de 7 : état contrôlé ; de 7 à 14 : sevrage modéré ; au-delà de 14 : sevrage sévère. Répéter la cotation selon le protocole du service."
       },
       {
         "n": "3",
         "h": "Agir",
-        "t": "arrêter la transfusion, garder la voie veineuse et appeler le médecin immédiatement. Installer le patient assis, jambes pendantes si possible. Oxygène et diurétique selon la prescription ou le protocole. Conserver la poche, tracer et prévenir le correspondant d'hémovigilance."
+        "t": "alerter le médecin si le score monte, et immédiatement en cas de confusion, d'hallucinations, de fièvre ou de convulsion. Administrer benzodiazépines, vitamine B1 et hydratation selon la prescription, en surveillant conscience et respiration. Installer au calme, dans une pièce éclairée."
       }
     ],
-    "retenir": "Une gêne respiratoire ou une tension qui grimpe sous transfusion : on arrête d'abord, on appelle ensuite. La surveillance ne s'arrête pas à la fin de la poche. ",
-    "sources": "Sources : ANSM, « Les œdèmes aigus pulmonaires de surcharge post-transfusionnels » (rapport, 2013) · Y. Ozier, « Œdèmes aigus pulmonaires de surcharge post-transfusionnels » (MAPAR) · La Revue du Praticien, « Réactions transfusionnelles »."
+    "retenir": "Tremblements, sueurs et tachycardie peu après une admission : penser au sevrage et chercher l'heure du dernier verre. Si un soluté glucosé est prévu, vérifier avec le prescripteur que la vitamine B1 est donnée avant. ",
+    "sources": "Sources : La Revue du Praticien, « Index de Cushman : évaluer la gravité du syndrome de sevrage alcoolique » · SFAR, « Prise en charge du patient alcoolique » (Le Congrès, 2017) · CBIP, Folia Pharmacotherapeutica (mars 2016) · Collège des enseignants de neurologie, « Addiction à l'alcool »."
   }
 }

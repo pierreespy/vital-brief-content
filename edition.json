@@ -1,112 +1,112 @@
 {
-  "dateLong": "Jeu. 31 déc.",
+  "dateLong": "Ven. 1 janv.",
   "essentiel": [
     {
-      "text": "Dès demain, 1er janvier, l'"
+      "text": "Le syndicat "
     },
     {
-      "text": "avenant 11",
+      "text": "Samu-Urgences de France",
       "strong": true
     },
     {
-      "text": " permet aux "
+      "text": " appelle à une grève nationale illimitée à partir du lundi 4 janvier, "
     },
     {
-      "text": "infirmiers libéraux",
+      "text": "Santé publique France",
       "strong": true
     },
     {
-      "text": " de facturer en accès direct les pansements de plaies non chirurgicales, l'"
+      "text": " observe un ralentissement de la "
     },
     {
-      "text": "ANSM",
+      "text": "grippe",
       "strong": true
     },
     {
-      "text": " signale "
+      "text": " en ville mais une "
     },
     {
-      "text": "Phelinun 200 mg",
+      "text": "bronchiolite",
       "strong": true
     },
     {
-      "text": " (melphalan) en rupture de stock, et la "
+      "text": " toujours en hausse, et un "
     },
     {
-      "text": "CGT du CHU de Montpellier",
+      "text": "décret",
       "strong": true
     },
     {
-      "text": " appelle à une grève illimitée aux urgences."
+      "text": " paru le 31 décembre fixe les dotations et pénalités des hôpitaux liées à la pertinence des soins."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Avenant 11 : les nouvelles mesures entrant en vigueur le 1er janvier 2027",
-      "summary": "Les pansements de plaies non chirurgicales deviennent facturables sans prescription (AMI 2,02). S'y ajoutent un bilan annuel pour les plaies à risque de complication ou de récidive (AMI 3,48) et, pour les enfants diabétiques de type 1 sous pompe à insuline, deux actes en milieu scolaire et une majoration de 7 € par déplacement.",
-      "source": "Ameli",
-      "url": "https://www.ameli.fr/infirmier/actualites/avenant-11-les-nouvelles-mesures-entrant-en-vigueur-le-1er-janvier-2027"
+      "title": "Hôpitaux : jusqu'à 2 % des financements de l'Assurance Maladie en pénalité, comment cela fonctionnera-t-il ?",
+      "summary": "Le décret n° 2026-1350 du 29 décembre, paru au Journal officiel du 31, encadre l'incitation financière à la pertinence des soins. Selon ses résultats, un établissement peut recevoir une dotation ou une pénalité, plafonnée à 2 % de ses recettes d'Assurance Maladie. Il a trente jours pour présenter ses observations.",
+      "source": "SanteMatin",
+      "url": "https://www.santematin.fr/hopitaux-pertinence-soins-penalite-financement-decret-1350"
     },
     {
       "category": "alertes",
-      "title": "Phelinun 200 mg, poudre et solvant pour solution à diluer pour perfusion – [melphalan]",
-      "summary": "Cet anticancéreux injectable figure en rupture de stock dans la liste des disponibilités de l'ANSM, à la ligne mise à jour le 29 décembre. Aucune date de remise à disposition n'y est indiquée : se rapprocher de la pharmacie hospitalière pour les cures programmées.",
-      "source": "ANSM",
-      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments"
+      "title": "Grippe : un ralentissement après Noël, mais la bronchiolite continue de progresser",
+      "summary": "Selon le bulletin de Santé publique France du 30 décembre (semaine du 21 au 27), les recours pour grippe baissent en ville et se stabilisent à l'hôpital. La bronchiolite augmente encore, et l'Occitanie passe en phase épidémique : seule la Corse y échappe dans l'Hexagone.",
+      "source": "SanteMatin",
+      "url": "https://www.santematin.fr/grippe-bronchiolite-covid-bilan-national-semaine-52-decembre-2026"
     },
     {
       "category": "science",
-      "title": "BPCO : deux techniques respiratoires et la position penchée en avant évaluées dans un essai contrôlé randomisé",
-      "summary": "Chez 96 patients atteints de BPCO de stade II-III, gonfler un ballon ou respirer lèvres pincées, trois fois par jour pendant quatre semaines à domicile, est associé à un meilleur rapport VEMS/CVF et à une meilleure capacité d'effort que les soins habituels. Aucune supériorité du ballon n'est démontrée (article en anglais).",
-      "source": "International Journal of Nursing Practice",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192962"
+      "title": "Chirurgie cardiaque : une préparation menée par des infirmiers, avec visite de la réanimation en réalité virtuelle, évaluée dans un essai randomisé",
+      "summary": "Dans cet essai chinois monocentrique (194 adultes randomisés, 192 analysés), un temps d'expression guidé et une visite virtuelle avant l'opération sont associés à un meilleur sommeil déclaré et à moins d'anxiété que la visite préopératoire habituelle. L'essai n'était pas en aveugle (article en anglais).",
+      "source": "Journal of Medical Internet Research",
+      "url": "https://www.jmir.org/2026/1/e104655"
     },
     {
       "category": "profession",
-      "title": "La CGT du CHU de Montpellier appelle à une grève illimitée aux urgences à partir de ce mercredi",
-      "summary": "Le préavis vise les paramédicaux des urgences adultes de l'hôpital Lapeyronie. Le syndicat dénonce des attentes de plus de 10 heures, des locaux vétustes et un manque de personnel et de lits. Mouvement surtout symbolique : les soignants continuent de travailler.",
-      "source": "ICI",
-      "url": "https://www.ici.fr/occitanie/herault-34/montpellier/a-montpellier-la-cgt-du-chu-appelle-a-la-greve-aux-urgences-a-partir-du-mercredi-30-decembre-9523912"
+      "title": "Le Samu-Urgences de France appelle à une grève nationale à partir du 4 janvier 2027, sans limitation de durée",
+      "summary": "Le syndicat d'urgentistes dénonce le manque de lits d'hospitalisation et des équipes épuisées. Il réclame l'objectif « zéro patient sur brancard », la reconnaissance de la pénibilité de la médecine d'urgence et davantage d'assistants de régulation et de médecins régulateurs.",
+      "source": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sante/hopital/le-samu-urgences-de-france-appelle-a-une-greve-nationale-a-partir-du-4-janvier-2027-sans-limitation-de-duree-f7523802-04f6-11f2-9efb-48a3d252f214"
     },
     {
       "category": "technique",
-      "title": "Fauteuil roulant électrique – Assistance électrique Yomper + avec boîtier de commande EasyGo – Acekare",
-      "summary": "L'ANSM a publié le 30 décembre une information de sécurité sur cette assistance électrique pour fauteuil roulant (n° R2639974). Elle s'adresse notamment aux pharmacies, aux structures de soins de ville et aux prestataires à domicile ; la conduite à tenir est à lire dans le courrier joint à l'avis.",
+      "title": "Canules de type Yankauer – Cardinal Health",
+      "summary": "Ces canules d'aspiration figurent en tension d'approvisionnement dans la liste des disponibilités de l'ANSM, à la ligne mise à jour le 31 décembre. Aucune date de remise à disposition n'y est indiquée : vérifier les stocks et les alternatives avec la pharmacie ou les achats.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/informations-de-securite/fauteuil-roulant-electrique-assistance-electrique-yomper-avec-boitier-de-commande-easygo-acekare"
+      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/dispositifs-medicaux"
     },
     {
       "category": "formation",
-      "title": "Rencontres des Infirmiers 2027 : « La réforme infirmière : ce que la loi change, ce que le terrain transforme »",
-      "summary": "Cette première édition nationale se tient le 2 février 2027 à Paris. Au programme : la loi infirmière du 27 juin 2025 et ses effets sur le terrain, des initiatives présentées en trois minutes et un débat sur la profession à l'horizon 2040. Prise en charge OPCO ou ANFH possible.",
-      "source": "Niceo Event",
-      "url": "https://www.niceoevent.com/evenements/rencontres-infirmiers-2027"
+      "title": "Journée Infectiologie",
+      "summary": "Organisée par SFAR Jeunes, cette journée se tient le 23 mars 2027 au siège de la SFAR, à Paris (11e). L'accès est annoncé gratuit pour les IDE et IADE titulaires du Pack éducationnel 2027. Les inscriptions ferment une semaine avant ; conditions à vérifier sur la page.",
+      "source": "SFAR",
+      "url": "https://sfar.org/evenement/journee-infectiologie/"
     }
   ],
   "word": {
-    "field": "Addictologie & surveillance",
-    "term": "Syndrome de sevrage alcoolique (score de Cushman)",
-    "subtitle": "Quand l'arrêt brutal de l'alcool devient une urgence, parfois au détour d'une hospitalisation",
-    "definition": "Ensemble de signes provoqués par l'arrêt ou la réduction brutale de l'alcool chez une personne dépendante. Il débute quelques heures après le dernier verre et peut se compliquer de convulsions, surtout dans les 48 premières heures, puis de delirium tremens, typiquement vers 48 à 72 heures. Le score de Cushman en mesure la gravité.",
+    "field": "Gestes & soins respiratoires",
+    "term": "Aspiration endotrachéale",
+    "subtitle": "Désencombrer un patient intubé ou trachéotomisé, au bon moment et sans l'agresser",
+    "definition": "Geste qui consiste à retirer les sécrétions des voies aériennes d'un patient intubé ou trachéotomisé, à l'aide d'une sonde stérile reliée à une source de vide. Utile pour garder la prothèse perméable, il n'est pas anodin : il expose à l'hypoxie, à des troubles du rythme ou de la tension, à des lésions de la muqueuse et à l'infection.",
     "steps": [
       {
         "n": "1",
         "h": "Repérer",
-        "t": "demander sans jugement la consommation habituelle, l'heure du dernier verre et les antécédents de convulsions ou de delirium tremens. Y penser devant des tremblements, des sueurs, une tachycardie ou une anxiété chez un patient hospitalisé depuis peu."
+        "t": "rechercher les signes d'encombrement : toux, sécrétions visibles dans la sonde, bruits anormaux à l'auscultation, agitation, baisse de la SpO₂, courbes du respirateur en dents de scie ou hausse de la pression de crête. C'est la clinique qui guide la fréquence du geste."
       },
       {
         "n": "2",
-        "h": "Coter",
-        "t": "le score de Cushman note de 0 à 3 sept items : pouls, pression artérielle systolique, fréquence respiratoire, tremblements, sueurs, agitation et troubles sensoriels. Moins de 7 : état contrôlé ; de 7 à 14 : sevrage modéré ; au-delà de 14 : sevrage sévère. Répéter la cotation selon le protocole du service."
+        "h": "Aspirer",
+        "t": "expliquer le geste, respecter l'asepsie et préoxygéner 30 à 60 secondes le patient hypoxémique, selon le protocole. Choisir une sonde dont le diamètre ne dépasse pas la moitié de celui de la sonde d'intubation. Descendre sans aspirer ni forcer, puis remonter en aspirant, 15 secondes au maximum. Pas de sérum physiologique en routine."
       },
       {
         "n": "3",
-        "h": "Agir",
-        "t": "alerter le médecin si le score monte, et immédiatement en cas de confusion, d'hallucinations, de fièvre ou de convulsion. Administrer benzodiazépines, vitamine B1 et hydratation selon la prescription, en surveillant conscience et respiration. Installer au calme, dans une pièce éclairée."
+        "h": "Surveiller",
+        "t": "suivre SpO₂, fréquence cardiaque et pression artérielle pendant et après le geste. Arrêter et alerter en cas de désaturation, de trouble du rythme, de saignement ou de sonde impossible à descendre. Tracer l'aspect, la couleur et l'abondance des sécrétions."
       }
     ],
-    "retenir": "Tremblements, sueurs et tachycardie peu après une admission : penser au sevrage et chercher l'heure du dernier verre. Si un soluté glucosé est prévu, vérifier avec le prescripteur que la vitamine B1 est donnée avant. ",
-    "sources": "Sources : La Revue du Praticien, « Index de Cushman : évaluer la gravité du syndrome de sevrage alcoolique » · SFAR, « Prise en charge du patient alcoolique » (Le Congrès, 2017) · CBIP, Folia Pharmacotherapeutica (mars 2016) · Collège des enseignants de neurologie, « Addiction à l'alcool »."
+    "retenir": "Aspirer quand la clinique le demande, avec une sonde assez fine, 15 secondes au plus et sans instillation systématique. Une sonde d'aspiration qui ne descend plus doit faire craindre une obstruction de la prothèse : appeler sans attendre. ",
+    "sources": "Sources : SRLF, fiche pratique IDE « Aspiration endotrachéale » (2020) · Réanimation, dossier paramédical sur l'aspiration endotrachéale (2011) · AARC, « Artificial Airway Suctioning » (Respiratory Care, 2022) · HUG, « Aspiration endotrachéale » (2006)."
   }
 }

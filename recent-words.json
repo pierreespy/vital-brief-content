@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "term": "Aspiration endotrachéale",
+      "date": "2027-01-01"
+    },
+    {
       "term": "Syndrome de sevrage alcoolique (score de Cushman)",
       "date": "2026-12-31"
     },
@@ -115,10 +119,6 @@
     {
       "term": "Contrôle ultime prétransfusionnel (CUPT)",
       "date": "2026-11-29"
-    },
-    {
-      "term": "Thrombopénie induite par l'héparine (TIH)",
-      "date": "2026-11-28"
     }
   ]
 }

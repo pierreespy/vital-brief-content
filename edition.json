@@ -1,112 +1,105 @@
 {
-  "dateLong": "Ven. 1er janv.",
+  "dateLong": "Sam. 2 janv.",
   "essentiel": [
     {
-      "text": "Le syndicat "
+      "text": "Les "
     },
     {
-      "text": "Samu-Urgences de France",
+      "text": "puéricultrices",
       "strong": true
     },
     {
-      "text": " appelle à une grève nationale illimitée à partir du lundi 4 janvier, "
+      "text": " peuvent prescrire des tire-laits à partir d'aujourd'hui, l'"
     },
     {
-      "text": "Santé publique France",
+      "text": "ANSM",
       "strong": true
     },
     {
-      "text": " observe un ralentissement de la "
+      "text": " signale une tension sur le "
     },
     {
-      "text": "grippe",
+      "text": "céfixime",
       "strong": true
     },
     {
-      "text": " en ville mais une "
+      "text": " buvable pour enfants, et la réforme de la "
     },
     {
-      "text": "bronchiolite",
+      "text": "mutuelle des hospitaliers",
       "strong": true
     },
     {
-      "text": " toujours en hausse, et un "
-    },
-    {
-      "text": "décret",
-      "strong": true
-    },
-    {
-      "text": " paru le 31 décembre fixe les dotations et pénalités des hôpitaux liées à la pertinence des soins."
+      "text": " est reportée à 2028, avec une participation transitoire de l'employeur dès 2027."
     }
   ],
   "articles": [
     {
       "category": "reglementaire",
-      "title": "Hôpitaux : jusqu'à 2 % des financements de l'Assurance Maladie en pénalité, comment cela fonctionnera-t-il ?",
-      "summary": "Le décret n° 2026-1350 du 29 décembre, paru au Journal officiel du 31, encadre l'incitation financière à la pertinence des soins. Selon ses résultats, un établissement peut recevoir une dotation ou une pénalité, plafonnée à 2 % de ses recettes d'Assurance Maladie. Il a trente jours pour présenter ses observations.",
+      "title": "Tire-lait : les puéricultrices vont pouvoir en prescrire à leur tour",
+      "summary": "Un arrêté du 24 décembre, paru au Journal officiel du 1er janvier, précise les dispositifs de soutien à l'allaitement que les titulaires du diplôme d'État de puéricultrice peuvent prescrire : tire-laits, consommables et prestations associées. Il entre en vigueur ce 2 janvier.",
       "source": "SanteMatin",
-      "url": "https://www.santematin.fr/hopitaux-pertinence-soins-penalite-financement-decret-1350"
+      "url": "https://www.santematin.fr/tire-lait-prescription-puericultrice-allaitement-2027"
     },
     {
       "category": "alertes",
-      "title": "Grippe : un ralentissement après Noël, mais la bronchiolite continue de progresser",
-      "summary": "Selon le bulletin de Santé publique France du 30 décembre (semaine du 21 au 27), les recours pour grippe baissent en ville et se stabilisent à l'hôpital. La bronchiolite augmente encore, et l'Occitanie passe en phase épidémique : seule la Corse y échappe dans l'Hexagone.",
-      "source": "SanteMatin",
-      "url": "https://www.santematin.fr/grippe-bronchiolite-covid-bilan-national-semaine-52-decembre-2026"
+      "title": "Céfixime enfants 100 mg/5 ml, poudre pour suspension buvable en flacon",
+      "summary": "Cet antibiotique pédiatrique figure en tension d'approvisionnement dans la liste de l'ANSM, à la ligne mise à jour le 31 décembre. Aucune date de remise à disposition n'y est indiquée : se rapprocher du pharmacien ou du prescripteur en cas d'indisponibilité.",
+      "source": "ANSM",
+      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments"
     },
     {
       "category": "science",
-      "title": "Chirurgie cardiaque : une préparation menée par des infirmiers, avec visite de la réanimation en réalité virtuelle, évaluée dans un essai randomisé",
-      "summary": "Dans cet essai chinois monocentrique (194 adultes randomisés, 192 analysés), un temps d'expression guidé et une visite virtuelle avant l'opération sont associés à un meilleur sommeil déclaré et à moins d'anxiété que la visite préopératoire habituelle. L'essai n'était pas en aveugle (article en anglais).",
-      "source": "Journal of Medical Internet Research",
-      "url": "https://www.jmir.org/2026/1/e104655"
+      "title": "Maladie de Parkinson : un programme de soins continus mené par des infirmiers évalué sur la fatigue et la qualité de vie",
+      "summary": "Dans cet essai randomisé de 79 patients, le score de fatigue passe de 66,7 à 55,1 avec le programme, contre 67,2 à 67,6 dans le groupe témoin. L'effet persiste un mois après. Les auteurs rappellent que la portée clinique de cet écart reste à établir (article en anglais).",
+      "source": "Nursing Open",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/nop2.71169"
     },
     {
       "category": "profession",
-      "title": "Le Samu-Urgences de France appelle à une grève nationale à partir du 4 janvier 2027, sans limitation de durée",
-      "summary": "Le syndicat d'urgentistes dénonce le manque de lits d'hospitalisation et des équipes épuisées. Il réclame l'objectif « zéro patient sur brancard », la reconnaissance de la pénibilité de la médecine d'urgence et davantage d'assistants de régulation et de médecins régulateurs.",
-      "source": "Ouest-France",
-      "url": "https://www.ouest-france.fr/sante/hopital/le-samu-urgences-de-france-appelle-a-une-greve-nationale-a-partir-du-4-janvier-2027-sans-limitation-de-duree-f7523802-04f6-11f2-9efb-48a3d252f214"
+      "title": "Mutuelle des hospitaliers : la réforme reportée à 2028, une participation de l'employeur dès 2027",
+      "summary": "La réforme de la complémentaire santé des agents hospitaliers est décalée d'un an, au 1er janvier 2028. En attendant, les employeurs publics hospitaliers doivent rembourser une partie des cotisations à compter du 1er janvier 2027.",
+      "source": "Économie Matin",
+      "url": "https://www.economiematin.fr/mutuelle-fonction-publique-hospitaliere-participation-2027-reforme-2028"
     },
     {
       "category": "technique",
-      "title": "Canules de type Yankauer – Cardinal Health",
-      "summary": "Ces canules d'aspiration figurent en tension d'approvisionnement dans la liste des disponibilités de l'ANSM, à la ligne mise à jour le 31 décembre. Aucune date de remise à disposition n'y est indiquée : vérifier les stocks et les alternatives avec la pharmacie ou les achats.",
+      "title": "Logiciel de planification préopératoire – Blueprint version 4.2.2 et version 4.3.1 – Tornier",
+      "summary": "L'ANSM a publié le 30 décembre une information destinée aux établissements de santé sur ce logiciel de planification chirurgicale. L'action de sécurité, menée par Stryker, porte le n° R2637888 ; les blocs utilisateurs peuvent consulter la fiche et s'adresser au fabricant.",
       "source": "ANSM",
-      "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/dispositifs-medicaux"
+      "url": "https://ansm.sante.fr/informations-de-securite/logiciel-de-planification-preoperatoire-blueprint-version-4-2-2-et-version-4-3-1-tornier"
     },
     {
       "category": "formation",
-      "title": "Journée Infectiologie",
-      "summary": "Organisée par SFAR Jeunes, cette journée se tient le 23 mars 2027 au siège de la SFAR, à Paris (11e). L'accès est annoncé gratuit pour les IDE et IADE titulaires du Pack éducationnel 2027. Les inscriptions ferment une semaine avant ; conditions à vérifier sur la page.",
-      "source": "SFAR",
-      "url": "https://sfar.org/evenement/journee-infectiologie/"
+      "title": "Forum National des Infirmiers Libéraux 2027",
+      "summary": "Le rendez-vous des IDEL se tient les 8 et 9 juin 2027 à La Rochelle. Des ateliers sont annoncés sur l'intelligence artificielle au quotidien, la sécurisation juridique de l'exercice, la démarche qualité au cabinet et les pratiques écoresponsables. Le programme complet reste à paraître.",
+      "source": "FNI",
+      "url": "https://forum.fni.fr/programme/"
     }
   ],
   "word": {
-    "field": "Gestes & soins respiratoires",
-    "term": "Aspiration endotrachéale",
-    "subtitle": "Désencombrer un patient intubé ou trachéotomisé, au bon moment et sans l'agresser",
-    "definition": "Geste qui consiste à retirer les sécrétions des voies aériennes d'un patient intubé ou trachéotomisé, à l'aide d'une sonde stérile reliée à une source de vide. Utile pour garder la prothèse perméable, il n'est pas anodin : il expose à l'hypoxie, à des troubles du rythme ou de la tension, à des lésions de la muqueuse et à l'infection.",
+    "field": "Pharmacologie & vigilance",
+    "term": "Syndrome sérotoninergique",
+    "subtitle": "Quand un excès de sérotonine, souvent lié à une association de médicaments, devient une urgence",
+    "definition": "Réaction toxique due à une stimulation excessive des récepteurs de la sérotonine, après l'introduction, l'augmentation de dose, le surdosage ou l'association de médicaments sérotoninergiques. Elle associe à des degrés variables une agitation ou une confusion, des signes végétatifs (sueurs, tachycardie, fièvre, diarrhée) et une hyperexcitabilité neuromusculaire (tremblements, réflexes vifs, clonus).",
     "steps": [
       {
         "n": "1",
         "h": "Repérer",
-        "t": "rechercher les signes d'encombrement : toux, sécrétions visibles dans la sonde, bruits anormaux à l'auscultation, agitation, baisse de la SpO₂, courbes du respirateur en dents de scie ou hausse de la pression de crête. C'est la clinique qui guide la fréquence du geste."
+        "t": "y penser devant des tremblements, des sueurs, une agitation ou des secousses musculaires apparus dans les 24 heures, souvent dans les 6 heures, suivant un changement de traitement. Le clonus (contractions rythmiques, souvent à la cheville) est un signe très évocateur. Relever tous les produits pris : antidépresseurs, tramadol, linézolide, dextrométhorphane, millepertuis, drogues."
       },
       {
         "n": "2",
-        "h": "Aspirer",
-        "t": "expliquer le geste, respecter l'asepsie et préoxygéner 30 à 60 secondes le patient hypoxémique, selon le protocole. Choisir une sonde dont le diamètre ne dépasse pas la moitié de celui de la sonde d'intubation. Descendre sans aspirer ni forcer, puis remonter en aspirant, 15 secondes au maximum. Pas de sérum physiologique en routine."
+        "h": "Alerter",
+        "t": "prévenir le médecin sans attendre et ne pas administrer la dose suivante du médicament suspect avant son avis. Une hyperthermie, une rigidité ou des troubles de la conscience imposent un appel urgent. Le centre antipoison peut aider à la conduite à tenir."
       },
       {
         "n": "3",
         "h": "Surveiller",
-        "t": "suivre SpO₂, fréquence cardiaque et pression artérielle pendant et après le geste. Arrêter et alerter en cas de désaturation, de trouble du rythme, de saignement ou de sonde impossible à descendre. Tracer l'aspect, la couleur et l'abondance des sécrétions."
+        "t": "suivre température, fréquence cardiaque, pression artérielle, SpO₂, conscience, rigidité et diurèse. Installer au calme, hydrater et refroidir selon prescription. Les benzodiazépines sont le traitement symptomatique usuel ; la cyproheptadine peut être discutée par le médecin. Tracer l'heure des signes et des prises."
       }
     ],
-    "retenir": "Aspirer quand la clinique le demande, avec une sonde assez fine, 15 secondes au plus et sans instillation systématique. Une sonde d'aspiration qui ne descend plus doit faire craindre une obstruction de la prothèse : appeler sans attendre. ",
-    "sources": "Sources : SRLF, fiche pratique IDE « Aspiration endotrachéale » (2020) · Réanimation, dossier paramédical sur l'aspiration endotrachéale (2011) · AARC, « Artificial Airway Suctioning » (Respiratory Care, 2022) · HUG, « Aspiration endotrachéale » (2006)."
+    "retenir": "Tremblements, sueurs et agitation peu après un nouveau médicament sérotoninergique : penser au syndrome, chercher un clonus et alerter. Il s'installe en quelques heures, là où le syndrome malin des neuroleptiques évolue plus lentement, sur plusieurs jours. ",
+    "sources": "Sources : Manuel MSD, édition professionnelle, « Syndrome sérotoninergique » · CBIP, Folia Pharmacotherapeutica (novembre 2025) · Centre Antipoisons belge, « Le syndrome sérotoninergique (pour les professionnels de la santé) »."
   }
 }
